@@ -123,6 +123,72 @@ window.COURSE_LESSONS = [
       "如果摄影机保持不动，这一段还会产生同样的叙事效果吗",
       "剧本中的性格注解怎样才能被观众直接看见"
     ]
+  },
+  {
+    id: "lesson-03",
+    number: "03",
+    title: "镜头目的与画幅比例",
+    subtitle: "从作业修正进入镜头选择",
+    duration: "四课时",
+    focus: "如何让每一个镜头和画幅选择都服务于人物关系、叙事目的和制作成本",
+    summary: "第三次课从上一节遗留的十至十四镜头作业开始，集中处理学生只完成事件和动作、却缺乏人物性格、人物关系与权力差异的问题。随后以《寄生虫》第133至134场为核心，完成文字剧本、学生方案、奉俊昊分镜与最终成片的连续比较，强调镜头的目的性、数量控制和成本意识。后半段进入电影画幅比例及其叙事功能。",
+    route: [
+      { time: "第一课时", title: "检查十至十四镜头作业", text: "回看上一节课遗留的分镜练习。学生普遍能够完成事件和动作，却较少通过位置、距离、视线和镜头选择塑造人物性格、人物关系与权力差异。" },
+      { time: "第二课时", title: "阅读《寄生虫》第133至134场", text: "阅读生日派对段落的文字剧本，从地下室人物持刀走向庭院的行动开始，要求学生判断需要多少镜头，以及应该采用哪些景别、角度和镜头运动。" },
+      { time: "第二课时", title: "二十至二十五分钟分镜设计", text: "学生先独立绘制自己的镜头方案，并继续推想第134场的后续发展。课堂暂不公布导演方案，以保留学生自己的判断过程。" },
+      { time: "第二至三课时", title: "对照奉俊昊分镜", text: "公布第133至134场的导演分镜，比较学生方案与导演方案在镜头数量、信息安排和目的性上的差异，查找多余或意义不明的镜头。" },
+      { time: "第三课时", title: "逐镜头分析最终成片", text: "观看生日派对段落的最终影像，逐个镜头分析导演的选择及作用，把文字剧本、分镜脚本与成片连接起来，并补充分镜作为工作手册和成本控制工具的功能。" },
+      { time: "第三至四课时", title: "电影画幅比例", text: "针对学生徒手画框比例前后不一致的问题，讲解常见画幅的比例与制式，并讨论画幅不只是外框，也会改变空间感、人物关系和观看方式。" },
+      { time: "第四课时", title: "常规与特殊画幅案例", text: "以《山河故人》《布达佩斯大饭店》观察不同时代对应的画幅变化，再以《妈咪》《我不是潘金莲》《鬼魅浮生》讨论特殊画幅的功能及导演选择。" },
+      { time: "课程结尾", title: "再次回到学生作品", text: "利用剩余时间继续查找学生分镜中的问题，把人物关系、镜头目的和画幅一致性重新带回作业修改。" }
+    ],
+    principles: [
+      "人物除了完成动作，是否还通过位置、距离和视线建立了性格与关系",
+      "两个人物之间的权力是否对等，镜头怎样让这种差异被观众看见",
+      "每一个镜头是否承担了清楚的信息、情绪或关系功能",
+      "删去某个镜头之后叙事是否仍然成立，是否存在重复或意义不明的镜头",
+      "分镜如何在拍摄前减少无效镜头和不必要的制作成本",
+      "画幅比例是否保持一致，它的变化是否具有明确的叙事理由"
+    ],
+    cases: [
+      { label: "剧本到成片", name: "《寄生虫》", note: "用第133至134场连续比较文字剧本、学生方案、导演分镜与最终成片，训练镜头目的判断。" },
+      { label: "时代与画幅", name: "《山河故人》《布达佩斯大饭店》", note: "观察画幅随叙事时代变化时，观看范围、空间感和历史质感如何随之改变。" },
+      { label: "特殊画幅", name: "《妈咪》《我不是潘金莲》《鬼魅浮生》", note: "讨论非常规画框怎样限制或重组空间，并参与人物处境、观看心理和叙事形式。" }
+    ],
+    practice: {
+      title: "《寄生虫》第133至134场分镜比较",
+      text: "学生先根据文字剧本设计镜头，再与奉俊昊的分镜及最终成片对照，检查镜头是否必要、人物关系是否可见，以及镜头数量是否克制。",
+      output: "学生分镜草图、导演方案对照与镜头删改判断"
+    },
+    worked: [
+      "从上一节作业的真实问题进入本课，知识点具有明确来源",
+      "文字剧本、学生方案、导演分镜与最终成片形成完整比较链条",
+      "先让学生独立设计再公布导演方案，保留了学生自己的判断过程",
+      "镜头数量与制作成本被引入课堂，使分镜不再只是画面表达工具",
+      "画幅内容回应学生画框比例不一致的具体问题，而不是孤立增加新术语"
+    ],
+    issues: [
+      "学生容易把导演分镜当成唯一正确答案，忽略同一剧本可以有多种有效方案",
+      "二十至二十五分钟较难同时完成阅读、设计和充分说明镜头理由",
+      "逐镜头拉片与画幅比例都需要较多时间，后半段内容密度偏高",
+      "画幅案例数量较多，如果只快速浏览，容易重新变成视觉欣赏",
+      "课程结尾再次回到学生作品的时间有限，修改结果不容易被看见"
+    ],
+    next: [
+      "作业讲评先使用人物性格、人物关系、权力差异和镜头目的四项检查表",
+      "公布导演分镜前，要求学生为每个镜头写一句保留理由",
+      "比较导演方案时使用信息、人物、关系、节奏和成本五个维度，不以相似程度评分",
+      "画幅部分保留两个完整主案例，其余影片作为快速对照，减少案例拥挤",
+      "提供统一比例的分镜画框模板，并要求整份作业保持同一画幅",
+      "课程结尾要求每位学生至少删改两个镜头，并写出修改前后的判断变化"
+    ],
+    questions: [
+      "这两个人在画面里真的发生了关系，还是只是同时出现",
+      "这个镜头除了完成动作，还让观众知道了什么",
+      "如果删掉这个镜头，信息、人物关系或情绪会损失什么",
+      "导演的分镜为什么更少，少掉的内容去了哪里",
+      "这个画幅只是形式选择，还是改变了人物所处的空间和观众的感受"
+    ]
   }
 ];
 
@@ -135,22 +201,22 @@ window.COURSE_KNOWLEDGE = {
     practice: "学生练习"
   },
   global: {
-    height: 720,
+    height: 900,
     nodes: [
-      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 8, lessons: ["lesson-01", "lesson-02"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、空间和观看顺序。" },
+      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 7, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
 
       { id: "intent", label: "表达意图", type: "concept", x: 12, y: 25, lessons: ["lesson-01"], description: "先明确作品想表达什么，以及希望观众获得什么感受。" },
-      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 25, lessons: ["lesson-01", "lesson-02"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、空间与镜头。" },
-      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 25, lessons: ["lesson-01", "lesson-02"], description: "使用景别、角度、机位、运动和调度建立镜头之间的叙事关系。" },
-      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 25, lessons: ["lesson-01", "lesson-02"], description: "通过拉片、机位图、自查和课堂讲评判断镜头是否真正有效。" },
+      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
+      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
+      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
 
       { id: "theme", label: "主题", type: "concept", x: 7, y: 43, lessons: ["lesson-01"], description: "故事最想讨论的经验、处境或问题，是后续选择场景与镜头的依据。" },
       { id: "emotion", label: "观众情绪", type: "concept", x: 17, y: 43, lessons: ["lesson-01"], description: "明确希望观众在整体叙述或具体场景中感受到什么。" },
       { id: "narrative-priority", label: "叙事优先", type: "concept", x: 7, y: 60, lessons: ["lesson-01"], description: "讨论分镜时优先判断故事是否清楚，而不是单独追求画面的漂亮和完整。" },
       { id: "information-choice", label: "信息取舍", type: "concept", x: 17, y: 60, lessons: ["lesson-01"], description: "保留帮助叙述的画面元素，删去不影响故事理解和情绪的内容。" },
 
-      { id: "text-script", label: "文字剧本", type: "concept", x: 30, y: 43, lessons: ["lesson-01", "lesson-02"], description: "用文字描述事件、人物、动作和意图，是视觉设计开始前的信息来源。" },
-      { id: "storyboard-script", label: "分镜剧本", type: "concept", x: 42, y: 43, lessons: ["lesson-01"], description: "用画面顺序、景别、角度、动作和镜头说明把文字转化为可拍摄的方案。" },
+      { id: "text-script", label: "文字剧本", type: "concept", x: 30, y: 43, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "用文字描述事件、人物、动作和意图，是视觉设计开始前的信息来源。" },
+      { id: "storyboard-script", label: "分镜剧本", type: "concept", x: 42, y: 43, lessons: ["lesson-01", "lesson-03"], description: "用画面顺序、景别、角度、动作和镜头说明把文字转化为可拍摄的方案。" },
       { id: "scene-action", label: "场景与动作", type: "concept", x: 30, y: 60, lessons: ["lesson-01"], description: "把迷茫、压迫或期待等抽象体验落到具体地点、人物行为和可见细节中。" },
       { id: "script-annotation", label: "剧本注解", type: "concept", x: 42, y: 60, lessons: ["lesson-02"], description: "对人物性格、状态和表演方式的补充说明，需要继续转化为姿态、速度、目光和构图。" },
 
@@ -163,14 +229,22 @@ window.COURSE_KNOWLEDGE = {
       { id: "breakdown", label: "逐镜头拉片", type: "method", x: 81, y: 43, lessons: ["lesson-02"], description: "逐个镜头暂停、记录与判断，观察每次变化如何推动信息和关系。" },
       { id: "camera-map", label: "机位图", type: "method", x: 92, y: 43, lessons: ["lesson-01", "lesson-02"], description: "用平面图记录摄影机、人物和空间关系，使调度分析变得可见。" },
       { id: "self-check", label: "作品自查", type: "method", x: 81, y: 60, lessons: ["lesson-02"], description: "用新知识回看旧作品，检查景别、角度、运动、调度与叙事作用。" },
-      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 60, lessons: ["lesson-01", "lesson-02"], description: "根据表达、情绪、场景、镜头必要性和信息取舍讨论学生作品。" },
+      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 60, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
 
-      { id: "case-yi-yi", label: "《一一》", type: "case", x: 8, y: 89, lessons: ["lesson-01"], description: "用于观察导演如何预先设计机位、人物和空间关系。" },
-      { id: "case-ran", label: "《乱》", type: "case", x: 22, y: 89, lessons: ["lesson-01"], description: "用于观察分镜中的色彩、构图和人物运动如何进入最终影像。" },
-      { id: "case-parasite", label: "《寄生虫》", type: "case", x: 36, y: 89, lessons: ["lesson-02"], description: "用于讨论人物性格注解如何转化为可见的表演与镜头。" },
-      { id: "case-paths", label: "《光荣之路》", type: "case", x: 51, y: 89, lessons: ["lesson-02"], description: "通过庭审戏分析固定空间中的机位变化、演员调度与权力关系。" },
-      { id: "practice-minute", label: "一分钟故事", type: "practice", x: 70, y: 89, lessons: ["lesson-01"], description: "在一分钟内完成主题、情绪、场景与行动的基本叙事。" },
-      { id: "practice-shots", label: "十至十四镜头", type: "practice", x: 89, y: 89, lessons: ["lesson-02"], description: "把给定情境补充完整，再用有限镜头组织景别、角度和人物调度。" }
+      { id: "character-relations", label: "人物关系与权力", type: "concept", x: 29, y: 75, lessons: ["lesson-03"], description: "通过位置、距离、视线、景别和角度，让人物性格及权力差异进入画面。" },
+      { id: "shot-purpose", label: "镜头目的性", type: "concept", x: 45, y: 75, lessons: ["lesson-03"], description: "每一个镜头都应承担清楚的信息、情绪、人物或关系功能。" },
+      { id: "aspect-ratio", label: "画幅比例", type: "concept", x: 64, y: 75, lessons: ["lesson-03"], description: "画幅既是统一的制作制式，也会改变空间感、人物处境和观看方式。" },
+      { id: "shot-economy", label: "镜头经济性", type: "concept", x: 80, y: 75, lessons: ["lesson-03"], description: "用必要且克制的镜头完成叙事，减少无效设计和不必要的制作成本。" },
+      { id: "scheme-comparison", label: "剧本分镜成片比较", type: "method", x: 92, y: 75, lessons: ["lesson-03"], description: "连续比较文字剧本、学生方案、导演分镜与成片，追踪视觉判断如何形成。" },
+
+      { id: "case-yi-yi", label: "《一一》", type: "case", x: 8, y: 88, lessons: ["lesson-01"], description: "用于观察导演如何预先设计机位、人物和空间关系。" },
+      { id: "case-ran", label: "《乱》", type: "case", x: 22, y: 88, lessons: ["lesson-01"], description: "用于观察分镜中的色彩、构图和人物运动如何进入最终影像。" },
+      { id: "case-parasite", label: "《寄生虫》", type: "case", x: 36, y: 88, lessons: ["lesson-02", "lesson-03"], description: "从人物性格注解进一步进入第133至134场，比较文字剧本、导演分镜与最终成片。" },
+      { id: "case-paths", label: "《光荣之路》", type: "case", x: 50, y: 88, lessons: ["lesson-02"], description: "通过庭审戏分析固定空间中的机位变化、演员调度与权力关系。" },
+      { id: "case-ratio", label: "画幅案例组", type: "case", x: 65, y: 88, lessons: ["lesson-03"], description: "通过《山河故人》《布达佩斯大饭店》《妈咪》《我不是潘金莲》《鬼魅浮生》讨论画幅的叙事功能。" },
+      { id: "practice-minute", label: "一分钟故事", type: "practice", x: 82, y: 88, lessons: ["lesson-01"], description: "在一分钟内完成主题、情绪、场景与行动的基本叙事。" },
+      { id: "practice-shots", label: "十至十四镜头", type: "practice", x: 38, y: 97, lessons: ["lesson-02", "lesson-03"], description: "把给定情境补充完整，再用有限镜头组织景别、角度和人物调度。" },
+      { id: "practice-scenes", label: "第133至134场", type: "practice", x: 62, y: 97, lessons: ["lesson-03"], description: "从文字剧本独立设计镜头，再与导演分镜和成片比较、删改。" }
     ],
     edges: [
       ["storytelling", "intent"], ["storytelling", "translation"], ["storytelling", "shot-organization"], ["storytelling", "analysis"],
@@ -178,8 +252,11 @@ window.COURSE_KNOWLEDGE = {
       ["translation", "text-script"], ["translation", "storyboard-script"], ["translation", "scene-action"], ["translation", "script-annotation"],
       ["shot-organization", "shot-size"], ["shot-organization", "angle"], ["shot-organization", "camera-movement"], ["shot-organization", "camera-position"], ["shot-organization", "blocking"],
       ["analysis", "breakdown"], ["analysis", "camera-map"], ["analysis", "self-check"], ["analysis", "class-critique"],
+      ["translation", "character-relations"], ["shot-organization", "shot-purpose"], ["shot-organization", "aspect-ratio"], ["analysis", "shot-economy"], ["analysis", "scheme-comparison"],
       ["case-yi-yi", "camera-position"], ["case-ran", "camera-movement"], ["case-parasite", "script-annotation"], ["case-paths", "breakdown"], ["case-paths", "camera-map"],
-      ["practice-minute", "information-choice"], ["practice-minute", "class-critique"], ["practice-shots", "blocking"], ["practice-shots", "self-check"]
+      ["case-parasite", "scheme-comparison"], ["case-ratio", "aspect-ratio"],
+      ["practice-minute", "information-choice"], ["practice-minute", "class-critique"], ["practice-shots", "blocking"], ["practice-shots", "self-check"],
+      ["practice-scenes", "shot-purpose"], ["practice-scenes", "scheme-comparison"], ["practice-scenes", "shot-economy"]
     ]
   },
   lessons: {
@@ -222,6 +299,29 @@ window.COURSE_KNOWLEDGE = {
         ["l2-core", "l2-text"], ["l2-core", "l2-size"], ["l2-core", "l2-angle"], ["l2-core", "l2-movement"], ["l2-core", "l2-blocking"],
         ["l2-text", "l2-note"], ["l2-note", "l2-parasite"], ["l2-size", "l2-paths"], ["l2-angle", "l2-paths"], ["l2-blocking", "l2-paths"],
         ["l2-paths", "l2-breakdown"], ["l2-breakdown", "l2-map"], ["l2-map", "l2-practice"], ["l2-blocking", "l2-practice"]
+      ]
+    },
+    "lesson-03": {
+      height: 540,
+      nodes: [
+        { id: "l3-core", label: "镜头和画幅怎样服务叙事", type: "core", x: 50, y: 8, description: "第三次课从人物关系、镜头目的、成本和画幅四方面检查视觉选择。" },
+        { id: "l3-homework", label: "学生作业问题", type: "method", x: 9, y: 31, description: "从只完成动作、人物彼此孤立的分镜中提取本课问题。" },
+        { id: "l3-relation", label: "人物关系与权力", type: "concept", x: 29, y: 31, description: "通过位置、距离、视线、景别和角度塑造人物关系。" },
+        { id: "l3-purpose", label: "镜头目的性", type: "concept", x: 50, y: 31, description: "说明每一个镜头为信息、人物、情绪或关系承担什么功能。" },
+        { id: "l3-economy", label: "镜头数量与成本", type: "concept", x: 71, y: 31, description: "删除重复和无明确作用的镜头，使拍摄方案更克制。" },
+        { id: "l3-ratio", label: "画幅比例", type: "concept", x: 91, y: 31, description: "保持画框制式一致，并理解比例如何改变空间和观看感受。" },
+        { id: "l3-script", label: "第133至134场剧本", type: "case", x: 12, y: 58, description: "学生从文字信息开始形成自己的镜头方案。" },
+        { id: "l3-design", label: "学生分镜方案", type: "practice", x: 34, y: 58, description: "在公布导演方案前独立完成镜头数量、景别和角度设计。" },
+        { id: "l3-director", label: "奉俊昊分镜", type: "case", x: 56, y: 58, description: "对照导演方案，检查镜头的目的性、克制程度和信息安排。" },
+        { id: "l3-film", label: "最终成片拉片", type: "method", x: 78, y: 58, description: "逐镜头观察分镜设想如何进入最终影像。" },
+        { id: "l3-ratio-cases", label: "画幅案例组", type: "case", x: 89, y: 84, description: "比较时代画幅变化与特殊画幅对空间和人物处境的影响。" },
+        { id: "l3-revise", label: "删改两个镜头", type: "practice", x: 33, y: 85, description: "回到学生作品，用新的判断标准完成可见的修改。" }
+      ],
+      edges: [
+        ["l3-core", "l3-homework"], ["l3-core", "l3-relation"], ["l3-core", "l3-purpose"], ["l3-core", "l3-economy"], ["l3-core", "l3-ratio"],
+        ["l3-homework", "l3-relation"], ["l3-relation", "l3-revise"], ["l3-purpose", "l3-script"], ["l3-script", "l3-design"],
+        ["l3-design", "l3-director"], ["l3-director", "l3-film"], ["l3-film", "l3-economy"], ["l3-purpose", "l3-economy"],
+        ["l3-ratio", "l3-ratio-cases"], ["l3-film", "l3-revise"]
       ]
     }
   }

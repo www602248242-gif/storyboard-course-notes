@@ -8,6 +8,7 @@
   const count = document.getElementById("lesson-count");
   const courseGraphContainer = document.getElementById("course-knowledge-graph");
   const courseGraphDetail = document.getElementById("course-knowledge-detail");
+  const lessonFilterControls = document.getElementById("lesson-filter-controls");
 
   count.textContent = `${lessons.length} 次课`;
 
@@ -27,7 +28,16 @@
   function lessonName(id) {
     const lesson = lessons.find(item => item.id === id);
     if (!lesson) return id;
-    const labels = { "01": "第一次课", "02": "第二次课" };
+    const labels = {
+      "01": "第一次课",
+      "02": "第二次课",
+      "03": "第三次课",
+      "04": "第四次课",
+      "05": "第五次课",
+      "06": "第六次课",
+      "07": "第七次课",
+      "08": "第八次课"
+    };
     return labels[lesson.number] || `第${Number(lesson.number)}次课`;
   }
 
@@ -220,6 +230,13 @@
       if (window.matchMedia("(max-width: 760px)").matches) content.scrollIntoView({ behavior: "smooth", block: "start" });
     });
     nav.appendChild(button);
+
+    const filterButton = document.createElement("button");
+    filterButton.className = "lesson-filter";
+    filterButton.type = "button";
+    filterButton.dataset.lessonFilter = lesson.id;
+    filterButton.textContent = lessonName(lesson.id);
+    lessonFilterControls?.appendChild(filterButton);
   });
 
   printButton.addEventListener("click", () => window.print());

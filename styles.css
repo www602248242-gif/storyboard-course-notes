@@ -113,11 +113,11 @@ button { color: inherit; }
 .knowledge-detail .detail-tip { margin: auto 0 0; padding-top: 1.5rem; color: #9eabb8; font-size: .78rem; }
 .network-hint { margin: .65rem 0 0; color: var(--muted); font-size: .8rem; }
 .section-intro { margin: -1rem 0 1.2rem 8.5rem; max-width: 44rem; color: var(--muted); }
-.lesson-knowledge-shell { grid-template-columns: minmax(0, 1fr) 240px; }
+.lesson-knowledge-shell { grid-template-columns: 1fr; }
 .lesson-knowledge-shell .knowledge-stage { min-width: 760px; }
 .lesson-knowledge-shell .knowledge-node { width: 116px; }
 .lesson-knowledge-shell .knowledge-node.node-core { width: 188px; }
-.lesson-knowledge-shell .knowledge-detail { min-height: 220px; }
+.lesson-knowledge-shell .knowledge-detail { min-height: 180px; }
 
 .archive-layout { width: min(calc(100% - 2rem), var(--max)); margin: 3rem auto 0; display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 2.3rem; align-items: start; }
 .lesson-index { position: sticky; top: 1rem; border-top: 5px solid var(--ink); padding-top: 1rem; }
