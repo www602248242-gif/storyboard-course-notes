@@ -189,6 +189,53 @@ window.COURSE_LESSONS = [
       "导演的分镜为什么更少，少掉的内容去了哪里",
       "这个画幅只是形式选择，还是改变了人物所处的空间和观众的感受"
     ]
+  },
+  {
+    id: "lesson-04",
+    number: "04",
+    title: "复杂调度与运动镜头",
+    subtitle: "从照片分镜到人物跟拍与出场分析",
+    duration: "四课时",
+    focus: "如何用分镜表达演员走位、摄影机运动与构图变化？",
+    summary: "第四次课从复杂调度的讲解和照片分镜练习开始。第二课时介绍分镜头设计 App 的使用，并点评课堂作业。第三课时用《闪灵》片段观察摄影机如何跟随运动中的人物，再进行第二次照片分镜练习。第四课时分析《七武士》的开场，以及勘兵卫首次出场段落的分镜与调度。",
+    route: [
+      { time: "第一课时", title: "复杂调度讲解与照片分镜练习一", text: "讲解演员走位和摄影机运动如何共同改变构图。随后以照片为起点，学生绘制第一组复杂调度分镜，将静态画面延展为连续的行动与观看过程。" },
+      { time: "第二课时", title: "分镜头设计 App 介绍与课堂作业点评", text: "介绍几种分镜头设计 App 的使用方法，随后回看并点评课堂分镜作业。" },
+      { time: "第三课时", title: "《闪灵》人物跟拍与照片分镜练习二", text: "观看《闪灵》片段，观察摄影机如何随人物移动，以及运动中的人物、画框与空间如何发生变化。随后以照片为起点，进行第二次复杂镜头分镜练习。" },
+      { time: "第四课时", title: "《七武士》开场与勘兵卫出场", text: "先分析影片开场如何交代空间和情境，再分析勘兵卫首次出场段落的分镜与调度，观察人物行动、机位选择和镜头顺序如何共同建立观众对角色的第一印象。" }
+    ],
+    principles: [
+      "画运动分镜时，分别标明演员怎么走、摄影机怎么动，以及构图在哪个节点发生变化。",
+      "分析跟拍时，观察摄影机与人物的相对位置，以及人物行动如何带出新的空间信息。",
+      "分析人物出场时，可以追踪观众何时注意到角色、看见了什么行动，又怎样由此形成第一印象。"
+    ],
+    cases: [
+      { label: "人物跟拍", name: "《闪灵》", note: "观察摄影机跟随运动中的人物时，人物与画框的关系如何变化，空间又如何随行动逐步展开。" },
+      { label: "开场分析", name: "《七武士》开场", note: "从开场的镜头顺序观察空间与情境如何交代，梳理观众获得信息的先后。" },
+      { label: "出场调度", name: "《七武士》勘兵卫首次出场", note: "从分镜与调度入手，观察人物行动、机位和其他人物的反应怎样共同塑造角色的第一印象。" }
+    ],
+    practice: {
+      title: "两次从照片出发的复杂调度分镜练习",
+      text: "练习一安排在复杂调度讲解之后，练习二安排在《闪灵》跟拍分析之后。两次都以照片为起点，将静态画面转化为可读的镜头与调度方案。",
+      output: "两组照片分镜练习草图"
+    },
+    worked: [
+      "两次照片练习分别安排在概念讲解和跟拍案例之后，便于回看学生如何将课堂观察转化为分镜。",
+      "课堂从绘制分镜进入作业点评，再通过影片观察运动与调度，给学生提供了绘制、观看和比较的机会。"
+    ],
+    issues: [
+      "待复核两次练习中演员走位、机位方向和摄影机路线的标注是否清楚。",
+      "待对照学生两次练习，查看人物跟拍的观察是否体现在第二次方案里。"
+    ],
+    next: [
+      "可选取同一位学生的两次草图并排讲评，指出一个具体的构图变化或路线调整。",
+      "可把《闪灵》的跟拍与《七武士》的出场调度作为两种观察任务，分别标记摄影机与人物的相对位置，以及观众获得人物信息的顺序。"
+    ],
+    questions: [
+      "照片中的人物开始行动以后，摄影机从哪里看，接下来要跟向哪里？",
+      "《闪灵》的跟拍让我们在什么时候才看见新的空间？",
+      "《七武士》通过勘兵卫的哪些行动和周围人的反应，让观众认识这个角色？"
+    ]
   }
 ];
 
@@ -201,14 +248,14 @@ window.COURSE_KNOWLEDGE = {
     practice: "学生练习"
   },
   global: {
-    height: 900,
+    height: 1010,
     nodes: [
-      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 7, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
+      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 7, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
 
       { id: "intent", label: "表达意图", type: "concept", x: 12, y: 25, lessons: ["lesson-01"], description: "先明确作品想表达什么，以及希望观众获得什么感受。" },
-      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
-      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
-      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
+      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
+      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
+      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
 
       { id: "theme", label: "主题", type: "concept", x: 7, y: 43, lessons: ["lesson-01"], description: "故事最想讨论的经验、处境或问题，是后续选择场景与镜头的依据。" },
       { id: "emotion", label: "观众情绪", type: "concept", x: 17, y: 43, lessons: ["lesson-01"], description: "明确希望观众在整体叙述或具体场景中感受到什么。" },
@@ -222,14 +269,14 @@ window.COURSE_KNOWLEDGE = {
 
       { id: "shot-size", label: "景别", type: "concept", x: 55, y: 43, lessons: ["lesson-02"], description: "控制观众看到的信息范围、人物距离和情绪强度。" },
       { id: "angle", label: "角度", type: "concept", x: 65, y: 43, lessons: ["lesson-02"], description: "摄影机观看人物与空间的位置，会改变力量关系和观众判断。" },
-      { id: "camera-movement", label: "摄像机运动", type: "concept", x: 55, y: 60, lessons: ["lesson-02"], description: "摄影机移动应具有叙事必要性，而不是只增加形式变化。" },
+      { id: "camera-movement", label: "摄像机运动", type: "concept", x: 55, y: 60, lessons: ["lesson-02", "lesson-04"], description: "摄影机移动应具有叙事必要性，而不是只增加形式变化。" },
       { id: "camera-position", label: "机位", type: "concept", x: 65, y: 60, lessons: ["lesson-01", "lesson-02"], description: "摄影机在空间中的具体位置，决定观众从哪里理解人物、事件与空间。" },
-      { id: "blocking", label: "演员与车辆调度", type: "concept", x: 60, y: 76, lessons: ["lesson-02"], description: "人物、车辆和摄影机在空间中的位置与运动共同构成场面调度。" },
+      { id: "blocking", label: "演员与车辆调度", type: "concept", x: 60, y: 76, lessons: ["lesson-02", "lesson-04"], description: "人物、车辆和摄影机在空间中的位置与运动共同构成场面调度。" },
 
       { id: "breakdown", label: "逐镜头拉片", type: "method", x: 81, y: 43, lessons: ["lesson-02"], description: "逐个镜头暂停、记录与判断，观察每次变化如何推动信息和关系。" },
       { id: "camera-map", label: "机位图", type: "method", x: 92, y: 43, lessons: ["lesson-01", "lesson-02"], description: "用平面图记录摄影机、人物和空间关系，使调度分析变得可见。" },
       { id: "self-check", label: "作品自查", type: "method", x: 81, y: 60, lessons: ["lesson-02"], description: "用新知识回看旧作品，检查景别、角度、运动、调度与叙事作用。" },
-      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 60, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
+      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 60, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
 
       { id: "character-relations", label: "人物关系与权力", type: "concept", x: 29, y: 75, lessons: ["lesson-03"], description: "通过位置、距离、视线、景别和角度，让人物性格及权力差异进入画面。" },
       { id: "shot-purpose", label: "镜头目的性", type: "concept", x: 45, y: 75, lessons: ["lesson-03"], description: "每一个镜头都应承担清楚的信息、情绪、人物或关系功能。" },
@@ -244,7 +291,10 @@ window.COURSE_KNOWLEDGE = {
       { id: "case-ratio", label: "画幅案例组", type: "case", x: 65, y: 88, lessons: ["lesson-03"], description: "通过《山河故人》《布达佩斯大饭店》《妈咪》《我不是潘金莲》《鬼魅浮生》讨论画幅的叙事功能。" },
       { id: "practice-minute", label: "一分钟故事", type: "practice", x: 82, y: 88, lessons: ["lesson-01"], description: "在一分钟内完成主题、情绪、场景与行动的基本叙事。" },
       { id: "practice-shots", label: "十至十四镜头", type: "practice", x: 38, y: 97, lessons: ["lesson-02", "lesson-03"], description: "把给定情境补充完整，再用有限镜头组织景别、角度和人物调度。" },
-      { id: "practice-scenes", label: "第133至134场", type: "practice", x: 62, y: 97, lessons: ["lesson-03"], description: "从文字剧本独立设计镜头，再与导演分镜和成片比较、删改。" }
+      { id: "practice-scenes", label: "第133至134场", type: "practice", x: 62, y: 97, lessons: ["lesson-03"], description: "从文字剧本独立设计镜头，再与导演分镜和成片比较、删改。" },
+      { id: "case-shining", label: "《闪灵》跟拍", type: "case", x: 10, y: 97, lessons: ["lesson-04"], description: "通过人物跟拍观察摄影机与人物的相对位置及空间变化。" },
+      { id: "case-seven-samurai", label: "《七武士》", type: "case", x: 23, y: 97, lessons: ["lesson-04"], description: "分析开场和勘兵卫首次出场的分镜与调度。" },
+      { id: "practice-photo-blocking", label: "照片调度分镜", type: "practice", x: 84, y: 97, lessons: ["lesson-04"], description: "两次以照片为起点，把静态构图转化为演员与摄影机的运动设计。" }
     ],
     edges: [
       ["storytelling", "intent"], ["storytelling", "translation"], ["storytelling", "shot-organization"], ["storytelling", "analysis"],
@@ -256,7 +306,9 @@ window.COURSE_KNOWLEDGE = {
       ["case-yi-yi", "camera-position"], ["case-ran", "camera-movement"], ["case-parasite", "script-annotation"], ["case-paths", "breakdown"], ["case-paths", "camera-map"],
       ["case-parasite", "scheme-comparison"], ["case-ratio", "aspect-ratio"],
       ["practice-minute", "information-choice"], ["practice-minute", "class-critique"], ["practice-shots", "blocking"], ["practice-shots", "self-check"],
-      ["practice-scenes", "shot-purpose"], ["practice-scenes", "scheme-comparison"], ["practice-scenes", "shot-economy"]
+      ["practice-scenes", "shot-purpose"], ["practice-scenes", "scheme-comparison"], ["practice-scenes", "shot-economy"],
+      ["camera-movement", "case-shining"], ["blocking", "case-seven-samurai"], ["translation", "practice-photo-blocking"],
+      ["blocking", "practice-photo-blocking"], ["class-critique", "practice-photo-blocking"]
     ]
   },
   lessons: {
@@ -322,6 +374,23 @@ window.COURSE_KNOWLEDGE = {
         ["l3-homework", "l3-relation"], ["l3-relation", "l3-revise"], ["l3-purpose", "l3-script"], ["l3-script", "l3-design"],
         ["l3-design", "l3-director"], ["l3-director", "l3-film"], ["l3-film", "l3-economy"], ["l3-purpose", "l3-economy"],
         ["l3-ratio", "l3-ratio-cases"], ["l3-film", "l3-revise"]
+      ]
+    },
+    "lesson-04": {
+      height: 500,
+      nodes: [
+        { id: "l4-core", label: "复杂调度与运动镜头", type: "core", x: 50, y: 9, description: "用分镜表达演员走位、摄影机运动与构图变化。" },
+        { id: "l4-blocking", label: "演员与摄影机调度", type: "concept", x: 14, y: 35, description: "分别观察人物怎么走、摄影机怎么动，以及两者如何改变构图。" },
+        { id: "l4-app", label: "分镜 App 与作业点评", type: "method", x: 38, y: 35, description: "介绍分镜头设计 App，并在同一课时点评课堂作业。" },
+        { id: "l4-shining", label: "《闪灵》跟拍", type: "case", x: 62, y: 35, description: "观察镜头如何跟随人物，以及跟拍过程中空间如何展开。" },
+        { id: "l4-seven", label: "《七武士》开场", type: "case", x: 86, y: 35, description: "分析开场镜头如何交代空间和情境。" },
+        { id: "l4-practice-1", label: "照片分镜练习一", type: "practice", x: 14, y: 70, description: "在复杂调度讲解后，以照片为起点绘制分镜。" },
+        { id: "l4-practice-2", label: "照片分镜练习二", type: "practice", x: 62, y: 70, description: "在人物跟拍案例分析后，再根据照片设计运动镜头。" },
+        { id: "l4-kambei", label: "勘兵卫首次出场", type: "case", x: 86, y: 70, description: "分析人物行动、摄影机位置与镜头顺序如何共同组织出场。" }
+      ],
+      edges: [
+        ["l4-core", "l4-blocking"], ["l4-core", "l4-app"], ["l4-core", "l4-shining"], ["l4-core", "l4-seven"],
+        ["l4-blocking", "l4-practice-1"], ["l4-practice-1", "l4-app"], ["l4-shining", "l4-practice-2"], ["l4-seven", "l4-kambei"]
       ]
     }
   }
