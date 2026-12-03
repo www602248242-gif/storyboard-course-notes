@@ -117,6 +117,31 @@
     };
   }
 
+  function renderReadingTable(headers, rows) {
+    return `<div class="reading-table-scroll" tabindex="0" role="region" aria-label="${escapeHtml(headers.join("、"))}">
+      <table class="reading-table">
+        <thead><tr>${headers.map(header => `<th scope="col">${escapeHtml(header)}</th>`).join("")}</tr></thead>
+        <tbody>${rows.map(([label, ...cells]) => `<tr>
+          <th scope="row">${escapeHtml(label)}</th>
+          ${cells.map(cell => `<td>${escapeHtml(cell)}</td>`).join("")}
+        </tr>`).join("")}</tbody>
+      </table>
+    </div>`;
+  }
+
+  function renderReading(reading) {
+    if (!reading) return "";
+    return `<section class="content-section" aria-labelledby="reading-title">
+      <div class="section-heading"><p>TEXTBOOK</p><h2 id="reading-title">${escapeHtml(reading.title)}</h2></div>
+      <p class="section-intro">${escapeHtml(reading.source)}</p>
+      ${renderReadingTable(["分析问题", "叙事判断", "影像化示例"], reading.rows)}
+      <h3>用光线安排信息揭示</h3>
+      <p>${escapeHtml(reading.light)}</p>
+      <h3>镜头选择与叙事作用</h3>
+      ${renderReadingTable(["镜头选择", "叙事问题"], reading.choices)}
+    </section>`;
+  }
+
   function renderLesson(lesson) {
     const route = lesson.route.map(item => `
       <li class="route-item">
@@ -171,6 +196,8 @@
         <div class="section-heading"><p>CASES</p><h2>案例在课堂中的作用</h2></div>
         <div class="case-grid">${cases}</div>
       </section>
+
+      ${renderReading(lesson.reading)}
 
       <section class="practice-panel">
         <div>

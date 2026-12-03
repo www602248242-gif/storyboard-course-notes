@@ -151,6 +151,16 @@ button { color: inherit; }
 .route-time { margin: 0; color: var(--blue); font-size: .83rem; font-weight: 800; }
 .route-item h3 { margin: 0; font-size: 1.12rem; }
 .route-item div p { margin: .35rem 0 0; color: var(--muted); }
+.reading-table-scroll { overflow-x: auto; }
+.reading-table-scroll:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.reading-table { width: 100%; min-width: 36rem; border-collapse: collapse; }
+.reading-table th, .reading-table td { padding: .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.reading-table thead th { background: var(--paper); }
+.reading-table tbody th { width: 24%; }
+@media print {
+  .reading-table { min-width: 0; }
+  .reading-table tr { break-inside: avoid; }
+}
 .numbered-list { margin: 0; padding: 0; list-style: none; counter-reset: principle; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .numbered-list li { counter-increment: principle; background: var(--white); padding: 1.2rem; min-height: 120px; }
 .numbered-list li::before { content: "0" counter(principle); display: block; color: var(--blue); font-weight: 900; font-size: .78rem; margin-bottom: .6rem; }

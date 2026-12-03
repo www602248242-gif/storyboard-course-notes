@@ -236,6 +236,76 @@ window.COURSE_LESSONS = [
       "《闪灵》的跟拍让我们在什么时候才看见新的空间？",
       "《七武士》通过勘兵卫的哪些行动和周围人的反应，让观众认识这个角色？"
     ]
+  },
+  {
+    id: "lesson-05",
+    number: "05",
+    title: "从文字到分镜",
+    subtitle: "人物欲望、信息揭示与影像化表达",
+    duration: "两组案例",
+    focus: "人物想知道什么？观众应该在什么时候知道？怎样把这些信息放进画面？",
+    summary: "第五次课以「德蕾赴灯塔」练习三次分镜设计。学生先读情境画初稿，再回答叙事分析问题并修订，最后把分析写成可拍摄的行动，再改一版分镜。随后把这套方法用于《孔雀》的两场戏，从朗读剧本、分析、绘制和讲评，一直做到与原片对照。",
+    route: [
+      { time: "灯塔案例 · 第一稿", title: "只读情境，先独立画一版", text: "夜里，德蕾开车去灯塔，与一名素未谋面的男人交换有关丈夫的情报。丈夫声称自己在出差。男人出示的照片显示，丈夫出现的地点与他说的不一致，德蕾这才发现自己受了骗。学生先依据这段情境独立设计，保留初稿。" },
+      { time: "灯塔案例 · 第二稿", title: "回答叙事问题，修订初稿", text: "分析场景的目的、德蕾想要什么、她实际在做什么、她下车后看到什么，以及她期待的答案与实际发现有何差别。再决定观众什么时候得知哪些信息、应该有什么感受。回答这些问题后，回到初稿修改镜头与信息顺序。" },
+      { time: "灯塔案例 · 第三稿", title: "先写成可拍的行为，再画一版", text: "把人物心理转写成可见的行动。课堂以德蕾想查证丈夫是否背叛她为例，先从准备开车去灯塔赴约着手。若她希望谎言的原因与自己无关，可以设计她用手指反复摆弄准备用来录音的手机，无意间划到全家福。学生先写出影像化描述，再用它修改原来的分镜。" },
+      { time: "灯塔案例 · 回看", title: "对照三稿，找出思路怎么变了", text: "在三稿中找出实际发生变化的画面、动作或信息顺序，再追问变化来自哪个叙事判断，或哪一条影像化描述。" },
+      { time: "《孔雀》· 读剧本与分析", title: "朗读两场戏，找出行动与情绪转折", text: "姐姐提着鼓鼓囊囊的军挎去办事处找男伞兵，看到他正和两姐妹开心地打乒乓球，生气地离开。到了桥上，她把买来的烟和酒扔下桥。学生先阅读、朗读课堂选用的原文剧本，再分析姐姐此行的目的、目睹的场面，以及桥上的动作如何接续前一场。" },
+      { time: "《孔雀》· 绘制与讲评", title: "自主设想画面，检验几种分镜方案", text: "学生根据文字完成自己的分镜。画完后，结合课堂提供的不同拍法进行作业指导，检验镜头方案与表达主旨、人物性格和人物小传是否匹配。" },
+      { time: "《孔雀》· 原片对照", title: "最后播放原片，与自己的分镜比照", text: "对照成片的办事处和桥上两个段落，观察镜头怎样交代姐姐所见、怎样带出她的反应，以及丢掉烟酒的动作怎样承接前一场。" }
+    ],
+    principles: [
+      "把人物的行动和欲望分别写出来，再比较她希望知道的事与实际知道的事。",
+      "用分镜安排观众得知信息的时机，并据此设计期待、同情或担忧。",
+      "把抽象分析落实到动作、道具、空间、光线或声音，修订后回看有哪些具体变化。"
+    ],
+    cases: [
+      { label: "教材案例 · 三次分镜", name: "德蕾赴灯塔", note: "来自史蒂文·卡茨《电影镜头设计：从构思到银幕》（后浪出品，25周年纪念版）第五章第5.6节「场景描述」。" },
+      { label: "电影案例 · 剧本与原片", name: "《孔雀》", note: "选取姐姐在办事处目睹打乒乓球，以及她在桥上丢掉烟酒的两场戏，比较不同拍法怎样组织人物行动和情绪转折。" }
+    ],
+    reading: {
+      title: "教材补充｜德蕾赴灯塔",
+      source: "据史蒂文·卡茨《电影镜头设计：从构思到银幕》（后浪出品，25周年纪念版）第五章第5.6节「场景描述」及课堂补充教材图片整理。",
+      rows: [
+        ["这场戏要完成什么？", "德蕾已经产生怀疑，决定主动调查丈夫。", "让她身子前倾、迎风前行，用身体的用力表现查证的决心。"],
+        ["主角想要什么？", "她希望证实丈夫没有撒谎，仍更愿意相信丈夫。", "她拿着手机准备私下录下谈话，以便保留线人的说法。"],
+        ["她下车后首先看见什么？", "一个从未见过的人，以及偏僻隔绝的会面地点。", "从停车处到线人身边还有一段路。远处的人被巨大的灯塔衬得很小。"],
+        ["她希望得到怎样的答案？", "即使丈夫撒谎，她也希望原因与自己无关。", "课堂转写示例是在摆弄录音手机时误划到全家福，把这种期待放进动作和道具里。"],
+        ["她实际发现了什么？", "照片戳破了出差说辞。教材进一步设定为丈夫过着双重生活，婚姻只是掩护。", "线人展示照片，把人物获得的消息变成观众能够看见的证据。"],
+        ["观众需要知道什么？何时知道？", "德蕾会主动应对丈夫，但继续追查可能带来危险。", "在看过照片之后，安排她向线人索要照片。观众由此看到她打算采取下一步行动。"],
+        ["希望观众有什么感受？", "同情德蕾，同时担心她接下来的行动。", "教材提出让她在会面中出现一个小失误，短暂显露她的脆弱。"]
+      ],
+      light: "教材设想用帽衫、墨镜和夜色遮住线人的面貌，并让原本被描述为废弃的灯塔仍有探照灯在旋转。光束大约每隔10至15秒扫过，短暂照亮两人。导演可以在这几秒里给德蕾一次看清线人的机会。明暗交替像在同一个镜头内部划出节拍，决定观众何时能看见关键信息。相同的分析方法也可用于色彩、机位、视点、配乐和音效。",
+      choices: [
+        ["摄影机放在哪里？", "观众从谁的视点看这件事？"],
+        ["用什么景别？", "观众与被摄对象保持怎样的距离？"],
+        ["从什么角度拍？", "角度让观众与被摄对象形成怎样的关系？"],
+        ["这里剪切还是移动摄影机？", "是否需要让观众比较两个视点？"]
+      ]
+    },
+    practice: {
+      title: "三稿对照与《孔雀》剧本分镜",
+      text: "灯塔练习对照三稿，找出一项改动及其依据。《孔雀》练习从剧本出发自行设计，在讲评后对照成片，检查镜头选择怎样影响人物与情绪的表达。",
+      output: "灯塔分镜三稿与改动回看，《孔雀》两场戏的分镜草图与原片对照"
+    },
+    worked: [
+      "保留灯塔练习初稿，为比较叙事分析与影像化转写各自带来的改动提供依据。",
+      "将《孔雀》原片放在学生绘制和讲评之后，给学生留下先形成自己方案的时间。"
+    ],
+    issues: [
+      "待结合学生三稿，核对人物欲望与信息顺序的分析具体改变了哪些画面。",
+      "待回看《孔雀》草图，确认办事处的目睹与桥上的行动在分镜中如何衔接。"
+    ],
+    next: [
+      "讲评时可请学生并列展示同一镜头改动前后的画面，并补上一句叙事理由。",
+      "看完《孔雀》后，可请学生选一个自己愿意保留的镜头，说清它怎样表现姐姐的性格或情绪。"
+    ],
+    questions: [
+      "德蕾希望听到什么答案？照片实际上让她知道了什么？",
+      "德蕾下车后先看见什么？观众和她同时知道吗？",
+      "如果先让观众看到全家福，再看到线人手中的照片，观众会怎样理解德蕾的期待？",
+      "从乒乓球桌到桥上，哪个画面或动作能帮助观众理解姐姐为什么扔掉烟酒？"
+    ]
   }
 ];
 
@@ -248,22 +318,22 @@ window.COURSE_KNOWLEDGE = {
     practice: "学生练习"
   },
   global: {
-    height: 1010,
+    height: 1120,
     nodes: [
-      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 7, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
+      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 7, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
 
       { id: "intent", label: "表达意图", type: "concept", x: 12, y: 25, lessons: ["lesson-01"], description: "先明确作品想表达什么，以及希望观众获得什么感受。" },
-      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
-      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
-      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
+      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
+      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
+      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
 
       { id: "theme", label: "主题", type: "concept", x: 7, y: 43, lessons: ["lesson-01"], description: "故事最想讨论的经验、处境或问题，是后续选择场景与镜头的依据。" },
       { id: "emotion", label: "观众情绪", type: "concept", x: 17, y: 43, lessons: ["lesson-01"], description: "明确希望观众在整体叙述或具体场景中感受到什么。" },
       { id: "narrative-priority", label: "叙事优先", type: "concept", x: 7, y: 60, lessons: ["lesson-01"], description: "讨论分镜时优先判断故事是否清楚，而不是单独追求画面的漂亮和完整。" },
       { id: "information-choice", label: "信息取舍", type: "concept", x: 17, y: 60, lessons: ["lesson-01"], description: "保留帮助叙述的画面元素，删去不影响故事理解和情绪的内容。" },
 
-      { id: "text-script", label: "文字剧本", type: "concept", x: 30, y: 43, lessons: ["lesson-01", "lesson-02", "lesson-03"], description: "用文字描述事件、人物、动作和意图，是视觉设计开始前的信息来源。" },
-      { id: "storyboard-script", label: "分镜剧本", type: "concept", x: 42, y: 43, lessons: ["lesson-01", "lesson-03"], description: "用画面顺序、景别、角度、动作和镜头说明把文字转化为可拍摄的方案。" },
+      { id: "text-script", label: "文字剧本", type: "concept", x: 30, y: 43, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-05"], description: "用文字描述事件、人物、动作和意图，是视觉设计开始前的信息来源。" },
+      { id: "storyboard-script", label: "分镜剧本", type: "concept", x: 42, y: 43, lessons: ["lesson-01", "lesson-03", "lesson-05"], description: "用画面顺序、景别、角度、动作和镜头说明把文字转化为可拍摄的方案。" },
       { id: "scene-action", label: "场景与动作", type: "concept", x: 30, y: 60, lessons: ["lesson-01"], description: "把迷茫、压迫或期待等抽象体验落到具体地点、人物行为和可见细节中。" },
       { id: "script-annotation", label: "剧本注解", type: "concept", x: 42, y: 60, lessons: ["lesson-02"], description: "对人物性格、状态和表演方式的补充说明，需要继续转化为姿态、速度、目光和构图。" },
 
@@ -276,25 +346,28 @@ window.COURSE_KNOWLEDGE = {
       { id: "breakdown", label: "逐镜头拉片", type: "method", x: 81, y: 43, lessons: ["lesson-02"], description: "逐个镜头暂停、记录与判断，观察每次变化如何推动信息和关系。" },
       { id: "camera-map", label: "机位图", type: "method", x: 92, y: 43, lessons: ["lesson-01", "lesson-02"], description: "用平面图记录摄影机、人物和空间关系，使调度分析变得可见。" },
       { id: "self-check", label: "作品自查", type: "method", x: 81, y: 60, lessons: ["lesson-02"], description: "用新知识回看旧作品，检查景别、角度、运动、调度与叙事作用。" },
-      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 60, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
+      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 60, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
 
       { id: "character-relations", label: "人物关系与权力", type: "concept", x: 29, y: 75, lessons: ["lesson-03"], description: "通过位置、距离、视线、景别和角度，让人物性格及权力差异进入画面。" },
-      { id: "shot-purpose", label: "镜头目的性", type: "concept", x: 45, y: 75, lessons: ["lesson-03"], description: "每一个镜头都应承担清楚的信息、情绪、人物或关系功能。" },
+      { id: "shot-purpose", label: "镜头目的性", type: "concept", x: 45, y: 75, lessons: ["lesson-03", "lesson-05"], description: "每一个镜头都应承担清楚的信息、情绪、人物或关系功能。" },
       { id: "aspect-ratio", label: "画幅比例", type: "concept", x: 64, y: 75, lessons: ["lesson-03"], description: "画幅既是统一的制作制式，也会改变空间感、人物处境和观看方式。" },
       { id: "shot-economy", label: "镜头经济性", type: "concept", x: 80, y: 75, lessons: ["lesson-03"], description: "用必要且克制的镜头完成叙事，减少无效设计和不必要的制作成本。" },
-      { id: "scheme-comparison", label: "剧本分镜成片比较", type: "method", x: 92, y: 75, lessons: ["lesson-03"], description: "连续比较文字剧本、学生方案、导演分镜与成片，追踪视觉判断如何形成。" },
+      { id: "scheme-comparison", label: "剧本分镜成片比较", type: "method", x: 92, y: 75, lessons: ["lesson-03", "lesson-05"], description: "连续比较文字剧本、学生方案、导演分镜与成片，追踪视觉判断如何形成。" },
 
-      { id: "case-yi-yi", label: "《一一》", type: "case", x: 8, y: 88, lessons: ["lesson-01"], description: "用于观察导演如何预先设计机位、人物和空间关系。" },
-      { id: "case-ran", label: "《乱》", type: "case", x: 22, y: 88, lessons: ["lesson-01"], description: "用于观察分镜中的色彩、构图和人物运动如何进入最终影像。" },
-      { id: "case-parasite", label: "《寄生虫》", type: "case", x: 36, y: 88, lessons: ["lesson-02", "lesson-03"], description: "从人物性格注解进一步进入第133至134场，比较文字剧本、导演分镜与最终成片。" },
-      { id: "case-paths", label: "《光荣之路》", type: "case", x: 50, y: 88, lessons: ["lesson-02"], description: "通过庭审戏分析固定空间中的机位变化、演员调度与权力关系。" },
-      { id: "case-ratio", label: "画幅案例组", type: "case", x: 65, y: 88, lessons: ["lesson-03"], description: "通过《山河故人》《布达佩斯大饭店》《妈咪》《我不是潘金莲》《鬼魅浮生》讨论画幅的叙事功能。" },
-      { id: "practice-minute", label: "一分钟故事", type: "practice", x: 82, y: 88, lessons: ["lesson-01"], description: "在一分钟内完成主题、情绪、场景与行动的基本叙事。" },
-      { id: "practice-shots", label: "十至十四镜头", type: "practice", x: 38, y: 97, lessons: ["lesson-02", "lesson-03"], description: "把给定情境补充完整，再用有限镜头组织景别、角度和人物调度。" },
-      { id: "practice-scenes", label: "第133至134场", type: "practice", x: 62, y: 97, lessons: ["lesson-03"], description: "从文字剧本独立设计镜头，再与导演分镜和成片比较、删改。" },
-      { id: "case-shining", label: "《闪灵》跟拍", type: "case", x: 10, y: 97, lessons: ["lesson-04"], description: "通过人物跟拍观察摄影机与人物的相对位置及空间变化。" },
-      { id: "case-seven-samurai", label: "《七武士》", type: "case", x: 23, y: 97, lessons: ["lesson-04"], description: "分析开场和勘兵卫首次出场的分镜与调度。" },
-      { id: "practice-photo-blocking", label: "照片调度分镜", type: "practice", x: 84, y: 97, lessons: ["lesson-04"], description: "两次以照片为起点，把静态构图转化为演员与摄影机的运动设计。" }
+      { id: "case-yi-yi", label: "《一一》", type: "case", x: 8, y: 83, lessons: ["lesson-01"], description: "用于观察导演如何预先设计机位、人物和空间关系。" },
+      { id: "case-ran", label: "《乱》", type: "case", x: 22, y: 83, lessons: ["lesson-01"], description: "用于观察分镜中的色彩、构图和人物运动如何进入最终影像。" },
+      { id: "case-parasite", label: "《寄生虫》", type: "case", x: 36, y: 83, lessons: ["lesson-02", "lesson-03"], description: "从人物性格注解进一步进入第133至134场，比较文字剧本、导演分镜与最终成片。" },
+      { id: "case-paths", label: "《光荣之路》", type: "case", x: 50, y: 83, lessons: ["lesson-02"], description: "通过庭审戏分析固定空间中的机位变化、演员调度与权力关系。" },
+      { id: "case-ratio", label: "画幅案例组", type: "case", x: 65, y: 83, lessons: ["lesson-03"], description: "通过《山河故人》《布达佩斯大饭店》《妈咪》《我不是潘金莲》《鬼魅浮生》讨论画幅的叙事功能。" },
+      { id: "practice-minute", label: "一分钟故事", type: "practice", x: 82, y: 83, lessons: ["lesson-01"], description: "在一分钟内完成主题、情绪、场景与行动的基本叙事。" },
+      { id: "practice-shots", label: "十至十四镜头", type: "practice", x: 38, y: 89, lessons: ["lesson-02", "lesson-03"], description: "把给定情境补充完整，再用有限镜头组织景别、角度和人物调度。" },
+      { id: "practice-scenes", label: "第133至134场", type: "practice", x: 62, y: 89, lessons: ["lesson-03"], description: "从文字剧本独立设计镜头，再与导演分镜和成片比较、删改。" },
+      { id: "case-shining", label: "《闪灵》跟拍", type: "case", x: 10, y: 89, lessons: ["lesson-04"], description: "通过人物跟拍观察摄影机与人物的相对位置及空间变化。" },
+      { id: "case-seven-samurai", label: "《七武士》", type: "case", x: 23, y: 89, lessons: ["lesson-04"], description: "分析开场和勘兵卫首次出场的分镜与调度。" },
+      { id: "practice-photo-blocking", label: "照片调度分镜", type: "practice", x: 84, y: 89, lessons: ["lesson-04"], description: "两次以照片为起点，把静态构图转化为演员与摄影机的运动设计。" },
+      { id: "case-lighthouse", label: "德蕾赴灯塔", type: "case", x: 15, y: 96, lessons: ["lesson-05"], description: "从人物欲望与观众的信息顺序出发设计画面。" },
+      { id: "practice-three-drafts", label: "分镜三稿对照", type: "practice", x: 50, y: 96, lessons: ["lesson-05"], description: "对照初稿、叙事分析修订稿和影像化转写修订稿。" },
+      { id: "case-peacock", label: "《孔雀》两场戏", type: "case", x: 86, y: 96, lessons: ["lesson-05"], description: "先读剧本、画分镜并讲评，最后与原片对照。" }
     ],
     edges: [
       ["storytelling", "intent"], ["storytelling", "translation"], ["storytelling", "shot-organization"], ["storytelling", "analysis"],
@@ -308,7 +381,9 @@ window.COURSE_KNOWLEDGE = {
       ["practice-minute", "information-choice"], ["practice-minute", "class-critique"], ["practice-shots", "blocking"], ["practice-shots", "self-check"],
       ["practice-scenes", "shot-purpose"], ["practice-scenes", "scheme-comparison"], ["practice-scenes", "shot-economy"],
       ["camera-movement", "case-shining"], ["blocking", "case-seven-samurai"], ["translation", "practice-photo-blocking"],
-      ["blocking", "practice-photo-blocking"], ["class-critique", "practice-photo-blocking"]
+      ["blocking", "practice-photo-blocking"], ["class-critique", "practice-photo-blocking"],
+      ["shot-purpose", "case-lighthouse"], ["case-lighthouse", "practice-three-drafts"], ["storyboard-script", "practice-three-drafts"],
+      ["text-script", "case-peacock"], ["scheme-comparison", "case-peacock"]
     ]
   },
   lessons: {
@@ -391,6 +466,26 @@ window.COURSE_KNOWLEDGE = {
       edges: [
         ["l4-core", "l4-blocking"], ["l4-core", "l4-app"], ["l4-core", "l4-shining"], ["l4-core", "l4-seven"],
         ["l4-blocking", "l4-practice-1"], ["l4-practice-1", "l4-app"], ["l4-shining", "l4-practice-2"], ["l4-seven", "l4-kambei"]
+      ]
+    },
+    "lesson-05": {
+      height: 530,
+      nodes: [
+        { id: "l5-core", label: "从文字到分镜", type: "core", x: 50, y: 9, description: "确定叙事目的、人物欲望与观众获得信息的时机，再落实为可拍的画面。" },
+        { id: "l5-lighthouse", label: "德蕾赴灯塔", type: "case", x: 30, y: 29, description: "通过三稿比较叙事分析和影像化描述对分镜的影响。" },
+        { id: "l5-peacock", label: "《孔雀》两场戏", type: "case", x: 78, y: 29, description: "从办事处到桥上，用两场戏检验人物和情绪的表达。" },
+        { id: "l5-first", label: "只读情境画初稿", type: "practice", x: 12, y: 52, description: "先独立画一版，留作课后回看和课堂比对。" },
+        { id: "l5-analysis", label: "叙事问答后修订", type: "method", x: 31, y: 52, description: "区分人物想要的、实际做的、希望知道的和最后发现的事。" },
+        { id: "l5-visual", label: "影像化转写再修订", type: "practice", x: 51, y: 52, description: "把叙事判断写进可拍摄的动作、空间和光线，再修订分镜。" },
+        { id: "l5-compare", label: "对照三稿", type: "method", x: 31, y: 82, description: "用三稿追踪哪些叙事判断改变了分镜。" },
+        { id: "l5-read", label: "读剧本与人物分析", type: "method", x: 78, y: 49, description: "分析姐姐此行的目的、目睹的场景和离开后的行动。" },
+        { id: "l5-draw", label: "独立绘制与讲评", type: "practice", x: 78, y: 68, description: "比较几种镜头安排，检验它们与表达主旨及人物性格的关系。" },
+        { id: "l5-film", label: "观看原片并对照", type: "method", x: 78, y: 87, description: "在作业讲评之后看片，对照成片怎样呈现同一个情绪转折。" }
+      ],
+      edges: [
+        ["l5-core", "l5-lighthouse"], ["l5-core", "l5-peacock"],
+        ["l5-lighthouse", "l5-first"], ["l5-first", "l5-analysis"], ["l5-analysis", "l5-visual"], ["l5-visual", "l5-compare"],
+        ["l5-peacock", "l5-read"], ["l5-read", "l5-draw"], ["l5-draw", "l5-film"]
       ]
     }
   }
