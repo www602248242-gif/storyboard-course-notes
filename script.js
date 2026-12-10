@@ -142,6 +142,26 @@
     </section>`;
   }
 
+  function renderActivities(lesson) {
+    const items = lesson.activities.map(activity => `
+      <li class="route-item">
+        <p class="route-time">${escapeHtml(activity.stage)}</p>
+        <div>
+          <h3>${escapeHtml(activity.title)}</h3>
+          <p>${escapeHtml(activity.action)}</p>
+          ${activity.options ? renderList(activity.options, "activity-options") : ""}
+          <dl class="activity-evidence">
+            <dt>观察与产出</dt><dd>${escapeHtml(activity.evidence)}</dd>
+          </dl>
+        </div>
+      </li>`).join("");
+    return `<section class="content-section activity-section" aria-labelledby="activities-title">
+      <div class="section-heading"><p>ACTIVITIES</p><h2 id="activities-title">课堂活动设计</h2></div>
+      ${lesson.activityNote ? `<p class="section-intro">${escapeHtml(lesson.activityNote)}</p>` : ""}
+      <ol class="route-list activity-list">${items}</ol>
+    </section>`;
+  }
+
   function renderLesson(lesson) {
     const route = lesson.route.map(item => `
       <li class="route-item">
@@ -172,6 +192,8 @@
         <span>${escapeHtml(lesson.duration)}</span>
       </section>
 
+      ${renderActivities(lesson)}
+
       <section class="content-section lesson-network-section" aria-labelledby="lesson-network-title">
         <div class="section-heading"><p>KNOWLEDGE NETWORK</p><h2 id="lesson-network-title">本课知识网络</h2></div>
         <p class="section-intro">从核心问题出发，查看概念、影片案例、课堂方法与学生练习之间的连接。</p>
@@ -192,10 +214,10 @@
         ${renderList(lesson.principles, "numbered-list")}
       </section>
 
-      <section class="content-section">
+      ${cases ? `<section class="content-section">
         <div class="section-heading"><p>CASES</p><h2>案例在课堂中的作用</h2></div>
         <div class="case-grid">${cases}</div>
-      </section>
+      </section>` : ""}
 
       ${renderReading(lesson.reading)}
 
@@ -213,10 +235,10 @@
         <article><p class="section-kicker caution">不足与原因</p>${renderList(lesson.issues)}</article>
       </section>
 
-      <section class="content-section next-section">
+      ${lesson.next.length ? `<section class="content-section next-section">
         <div class="section-heading"><p>NEXT ITERATION</p><h2>下次授课直接调整</h2></div>
         ${renderList(lesson.next, "check-list")}
-      </section>
+      </section>` : ""}
 
       <section class="question-section">
         <p class="eyebrow">CLASSROOM QUESTIONS</p>
@@ -299,5 +321,7 @@
   });
 
   const initialId = window.location.hash.replace("#", "");
-  setActiveLesson(initialId || lessons[0]?.id, false);
+  const linkedLesson = lessons.find(lesson => lesson.id === initialId);
+  setActiveLesson(linkedLesson?.id || lessons[0]?.id, false);
+  if (linkedLesson) window.requestAnimationFrame(() => content.scrollIntoView({ block: "start" }));
 })();

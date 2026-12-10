@@ -15,6 +15,11 @@ window.COURSE_LESSONS = [
       { time: "转化案例", title: "我的奥德赛时期", text: "把二十岁到三十岁之间的迷茫转化为食堂、图书馆和人群流动等具体场景，建立“主题—情绪—场景—动作—镜头—删减”的转化路径。" },
       { time: "课堂实践", title: "一分钟故事", text: "观看今敏《早上好》和新海诚《猫的集会》等一分钟作品；学生用一课时写一分钟剧情脚本，再用一课时展示、讨论与评价。" }
     ],
+    activities: [
+      { stage: "案例观察", title: "用导演案例认识分镜", action: "结合《一一》的机位图看人物与摄影机的位置，再把《乱》的分镜和成片片段对照，观察色彩、构图与动作。", evidence: "能指出一处机位或构图安排，以及它帮助观众理解的信息。" },
+      { stage: "独立创作 · 一课时", title: "写一个一分钟故事", action: "看完一分钟作品后，参照「我的奥德赛时期」示范，先确定主题和观众情绪，再选取可见的场景与行动写成短脚本。", evidence: "一分钟剧情脚本。检查主题能否通过具体的场景和行动被看见。" },
+      { stage: "展示讲评 · 一课时", title: "交流脚本与取舍理由", action: "展示一分钟脚本，讨论表达、情绪、场景和镜头设想，辨认哪些内容应保留、哪些可以省略。", evidence: "能说明一个场景或动作在故事里承担的作用。" }
+    ],
     principles: [
       "这个故事真正想表达什么",
       "希望观众在整体叙述或具体场景中获得什么情绪",
@@ -76,6 +81,11 @@ window.COURSE_LESSONS = [
       { time: "第三课时", title: "《光荣之路》庭审戏完整观看", text: "从影片约第四十四分钟开始，先完整观看持续约十至十五分钟的庭审段落，建立对人物、空间和叙事进程的整体认识。" },
       { time: "第三至四课时", title: "逐镜头拉片与机位图", text: "第二遍逐镜头暂停讲解，同时绘制机位图，分析摄影机位置、演员调度和每一次变化与叙事之间的关系。" },
       { time: "最后半课时", title: "十至十四镜头练习", text: "提供一段基础情境，由学生补充和完善人物关系及事件，再尝试完成十至十四个镜头的分镜设计。" }
+    ],
+    activities: [
+      { stage: "旧作自查", title: "用分镜要素检查一分钟作品", action: "回看上次课的脚本或分镜，逐项检查景别、角度、摄影机运动和演员调度是否已经纳入设计。", evidence: "指出原方案里一处已有的镜头选择，或一处需要补充的问题。" },
+      { stage: "跟随示范", title: "《光荣之路》庭审戏拉片与机位图", action: "先完整看片建立空间认识，再跟随教师逐镜停看与画图，将成片中的机位、演员位置与行动一一对应。", evidence: "在机位图上找到对应位置，能解释一次机位或调度变化的叙事作用。" },
+      { stage: "情境设计 · 最后半课时", title: "把给定情境设计成十至十四镜头", action: "补足人物关系与事件，再安排镜头顺序、景别、角度与人物调度。课堂先做构思和草图，后续延伸到作业讲评。", evidence: "补充后的情境、镜头列表与关键镜头草图。" }
     ],
     principles: [
       "不同景别分别承担什么信息与情绪功能",
@@ -142,6 +152,12 @@ window.COURSE_LESSONS = [
       { time: "第四课时", title: "常规与特殊画幅案例", text: "以《山河故人》《布达佩斯大饭店》观察不同时代对应的画幅变化，再以《妈咪》《我不是潘金莲》《鬼魅浮生》讨论特殊画幅的功能及导演选择。" },
       { time: "课程结尾", title: "再次回到学生作品", text: "利用剩余时间继续查找学生分镜中的问题，把人物关系、镜头目的和画幅一致性重新带回作业修改。" }
     ],
+    activities: [
+      { stage: "作业讲评", title: "回看十至十四镜头练习", action: "检查人物是否只做了动作，并从站位、距离、视线等细节辨认人物性格、关系和权力差异。", evidence: "能指认一个关系表达不足的镜头，并说明问题出在哪里。" },
+      { stage: "限时绘制 · 约20至25分钟", title: "根据《寄生虫》第133至134场设计分镜", action: "先读剧本，再独立决定镜头数量、景别、角度和运动，并设想第134场的后续发展。", evidence: "学生独立绘制的分镜草图，可供之后比较。" },
+      { stage: "案例对照", title: "比较学生方案、奉俊昊分镜与成片", action: "从相同文字出发，对照三种画面呈现，找出信息何时出现、哪些镜头重复，以及删改后会对人物关系或节奏造成什么影响。", evidence: "能为一处镜头保留或删改给出依据。" },
+      { stage: "画幅观察与回看", title: "从影片画幅回到自己的分镜", action: "比较常规和特殊画幅案例怎样改变可见空间，再回看自己的分镜画框是否一致。", evidence: "能指出一处画框比例问题，或解释一种画幅选择的具体作用。" }
+    ],
     principles: [
       "人物除了完成动作，是否还通过位置、距离和视线建立了性格与关系",
       "两个人物之间的权力是否对等，镜头怎样让这种差异被观众看见",
@@ -204,6 +220,12 @@ window.COURSE_LESSONS = [
       { time: "第三课时", title: "《闪灵》人物跟拍与照片分镜练习二", text: "观看《闪灵》片段，观察摄影机如何随人物移动，以及运动中的人物、画框与空间如何发生变化。随后以照片为起点，进行第二次复杂镜头分镜练习。" },
       { time: "第四课时", title: "《七武士》开场与勘兵卫出场", text: "先分析影片开场如何交代空间和情境，再分析勘兵卫首次出场段落的分镜与调度，观察人物行动、机位选择和镜头顺序如何共同建立观众对角色的第一印象。" }
     ],
+    activities: [
+      { stage: "第一课时 · 绘制", title: "照片分镜练习一", action: "在复杂调度讲解后，以指定照片为起点，设想演员怎么走、摄影机怎么动，把连续变化画成关键画格。", evidence: "第一组照片分镜草图，能读出行动和构图如何变化。" },
+      { stage: "第二课时 · 工具与讲评", title: "看分镜 App 示范，回看课堂作业", action: "跟随分镜工具介绍，随后对照课堂作业讨论照片到运动分镜的处理方式。", evidence: "讲评时辨认人物走位、机位方向或构图说明中的一个具体问题。" },
+      { stage: "第三课时 · 观片与绘制", title: "《闪灵》人物跟拍与照片分镜练习二", action: "观察摄影机与运动人物的相对位置，以及空间如何随跟拍展开。随后以照片为起点，再绘制一组复杂调度分镜。", evidence: "第二组照片分镜草图，便于回看两次练习对运动的处理。" },
+      { stage: "第四课时 · 案例分析", title: "《七武士》开场与勘兵卫出场", action: "追踪开场如何建立空间，并观察勘兵卫出场时的行动、机位、镜头顺序和其他人的反应。", evidence: "能指出一个镜头如何帮助观众认识这个角色。" }
+    ],
     principles: [
       "画运动分镜时，分别标明演员怎么走、摄影机怎么动，以及构图在哪个节点发生变化。",
       "分析跟拍时，观察摄影机与人物的相对位置，以及人物行动如何带出新的空间信息。",
@@ -253,6 +275,13 @@ window.COURSE_LESSONS = [
       { time: "《孔雀》· 读剧本与分析", title: "朗读两场戏，找出行动与情绪转折", text: "姐姐提着鼓鼓囊囊的军挎去办事处找男伞兵，看到他正和两姐妹开心地打乒乓球，生气地离开。到了桥上，她把买来的烟和酒扔下桥。学生先阅读、朗读课堂选用的原文剧本，再分析姐姐此行的目的、目睹的场面，以及桥上的动作如何接续前一场。" },
       { time: "《孔雀》· 绘制与讲评", title: "自主设想画面，检验几种分镜方案", text: "学生根据文字完成自己的分镜。画完后，结合课堂提供的不同拍法进行作业指导，检验镜头方案与表达主旨、人物性格和人物小传是否匹配。" },
       { time: "《孔雀》· 原片对照", title: "最后播放原片，与自己的分镜比照", text: "对照成片的办事处和桥上两个段落，观察镜头怎样交代姐姐所见、怎样带出她的反应，以及丢掉烟酒的动作怎样承接前一场。" }
+    ],
+    activities: [
+      { stage: "灯塔案例 · 第一稿", title: "只读情境，独立画分镜", action: "读完德蕾夜赴灯塔的情境后先独立绘制，留一份初稿供后面比较。", evidence: "保留尚未经过集中分析的第一稿。" },
+      { stage: "灯塔案例 · 第二稿", title: "回答叙事问题后修订", action: "分辨场景目的、人物欲望、实际行动和新获得的信息，再确定观众应何时知道什么、产生何种感受。", evidence: "基于叙事判断调整了镜头或信息顺序的第二稿。" },
+      { stage: "灯塔案例 · 第三稿", title: "把心理转写成可拍的行为", action: "先用可见、可听的细节写出人物意图，再改一次分镜。将三稿并排，标出一项改动及其理由。", evidence: "影像化描述、第三稿与三稿对照。" },
+      { stage: "《孔雀》· 读、画、评", title: "独立绘制办事处与桥上两场戏", action: "朗读并分析剧本，辨认姐姐的目标、所见和情绪转折。自主绘制后参与作业指导，判断方案是否符合主旨与人物性格。", evidence: "两场戏的分镜草图，以及一项能说明理由的镜头选择。" },
+      { stage: "《孔雀》· 原片对照", title: "对照同一情节的不同拍法", action: "最后观看原片，比较导演和学生各自怎样安排姐姐所见、人物反应及桥上行动。", evidence: "能说清一处处理差异造成的叙事效果。" }
     ],
     principles: [
       "把人物的行动和欲望分别写出来，再比较她希望知道的事与实际知道的事。",
@@ -306,6 +335,164 @@ window.COURSE_LESSONS = [
       "如果先让观众看到全家福，再看到线人手中的照片，观众会怎样理解德蕾的期待？",
       "从乒乓球桌到桥上，哪个画面或动作能帮助观众理解姐姐为什么扔掉烟酒？"
     ]
+  },
+  {
+    id: "lesson-06",
+    number: "06",
+    title: "学生拉片练习与发表",
+    subtitle: "由学生逐镜观察并介绍自己的分析",
+    duration: "学生发表",
+    focus: "怎样指着具体的画面说明一个镜头为什么这样拍？",
+    summary: "第六次课安排学生拉片练习和课堂发表。学生通过分析片段，练习把对镜头的观察转化为可以和同学交流的判断。",
+    route: [
+      { time: "片段分析", title: "学生拉片练习", text: "学生围绕片段展开逐镜观察，整理自己对镜头的分析。" },
+      { time: "课堂发表", title: "学生展示拉片分析", text: "由学生讲述自己的拉片观察和对镜头安排的理解。" }
+    ],
+    activityNote: "拉片练习与学生发表已记录。片单、分组、时长和讲评情况待补记，观察要点可供再次开展活动时使用。",
+    activities: [
+      { stage: "拉片练习", title: "从画面记录到镜头分析", action: "逐镜观察片段，梳理景别、机位、人物动作或镜头之间的变化，找到自己想重点说明的画面。", evidence: "练习把一个具体的镜头选择与它交代的信息或产生的感受联系起来。" },
+      { stage: "学生发表", title: "用片段中的证据讲清判断", action: "在课堂上介绍自己的拉片分析。先指明镜头或画面，再说明看到了什么，并解释自己的判断。", evidence: "学生的拉片发表，可据片段复核所用的画面依据。" }
+    ],
+    principles: [
+      "先描述看得见的画面变化，再解释变化如何推动信息、人物关系或情绪。",
+      "发表时给出可以回看的镜头位置，方便其他人检验分析。"
+    ],
+    cases: [],
+    practice: {
+      title: "片段拉片与口头发表",
+      text: "从逐镜观察中选择具体的画面或切点，组织成一段有依据的课堂说明。",
+      output: "学生拉片分析与课堂发表"
+    },
+    worked: [
+      "拉片和发表安排在同一次课，学生有机会把逐镜观察转化为自己的叙述。"
+    ],
+    issues: [
+      "待补学生发表材料与课堂讲评记录，再复核分析的具体表现。"
+    ],
+    next: [],
+    questions: [
+      "你依据哪个镜头作出这个判断？",
+      "这个机位或切点改变了观众对人物、空间或事件的哪一项理解？"
+    ]
+  },
+  {
+    id: "lesson-07",
+    number: "07",
+    title: "人物造型设计",
+    subtitle: "从角色的生活、身体变化和世界观出发",
+    duration: "四课时",
+    focus: "观众第一次看见一个人物时，可以从什么视觉线索读出其身份、状态与生活处境？",
+    summary: "第七次课从《瞬息全宇宙》片头的 Evelyn 入手，先观察人物，再用 AI 做造型改造并在云班课分享。随后通过《雄狮少年》两部作品看成长怎样改变体态，再以《疯狂的麦克斯4：狂暴之路》讨论虚构世界对服装、妆容和道具的影响。课末布置「如何表现贫穷」的人物造型作业。",
+    route: [
+      { time: "人物观察", title: "从片头的 Evelyn 推断角色处境", text: "看杨紫琼饰演的 Evelyn 初次出现时的环境、衣着、发型、体态与精神状态。讨论人物大概是什么身份和年龄、看起来疲惫焦虑还是轻松愉快，以及画面中的哪些细节支持判断。" },
+      { time: "课堂练习", title: "AI 改造人物造型，云班课分享", text: "用教师提供的图像，设想人物生活变得更幸福或更富足时会呈现怎样的外形。学生用 AI 尝试造型变化，并在云班课分享生成结果。" },
+      { time: "设计依据", title: "从服装设计师的采访回看人物", text: "结合 Shirley Kurata 的访谈，追问一家华裔洗衣店的经营者会去哪里买衣服、工作时穿什么更方便。用花衬衫、马甲等造型细节讨论唐人街的日常衣着、实用性和舒适度。" },
+      { time: "角色成长", title: "对照阿娟在两部《雄狮少年》中的造型", text: "借助课堂使用的角色设定集，比较阿娟在第一部和第二部中的体态、肌肉和身体轮廓。从成长、训练、时间和生活状态寻找变化的依据，也讨论季节、经历与性格怎样影响造型。" },
+      { time: "虚构世界", title: "分析末日设定下的服饰、妆容和交通工具", text: "在《疯狂的麦克斯4：狂暴之路》中观察弗瑞奥萨与不死老乔的差异。结合风沙与磨损讨论耐磨布料、尘土感妆容，以及弗瑞奥萨机械臂与背心等服装的关系。课堂还用她上半脸的黑色妆面讨论如何强调角色的刚毅，并分享以不同年代车型元素组合的实体车辆设计。" },
+      { time: "作业布置", title: "怎样用人物造型表现贫穷", text: "从四个课堂情境中选一个，也可以自设角色。联系衣着、身体状态、道具和居住环境，为人物的经济处境找出可见的线索。" }
+    ],
+    activities: [
+      { stage: "观察与提问", title: "读 Evelyn 的第一印象", action: "从片头截帧观察服装、发型、神态、姿势和环境。先说自己看见了什么，再解释为什么认为此人有某种身份、情绪或生活处境。", evidence: "用至少一项具体的画面线索支持人物判断。" },
+      { stage: "AI 练习与分享", title: "改造同一角色的外形", action: "基于教师给出的图像，选择「过得更幸福」或「拥有更多财富」作为改造方向。调整服装、妆发、体态、配饰或环境，并在云班课分享。", evidence: "原图与造型改造图，可对照哪些细节让新设定变得可读。" },
+      { stage: "案例对照", title: "为外形变化找生活依据", action: "结合造型师访谈思考 Evelyn 的职业及购物习惯，对照阿娟两部作品中的身体变化，再从末日世界的风沙和资源条件解释弗瑞奥萨等人的造型。", evidence: "能将一个设计选择和人物的职业、成长、活动需要或所处环境对应起来。" },
+      { stage: "作业布置", title: "围绕「贫穷」设计一个人物", action: "从下面四题自选其一，也可以自拟人物。设计人物外形和可能身处的环境，考虑两者可以提供怎样的生活线索。", evidence: "人物造型与环境设想。说明衣着、道具或空间如何共同呈现此人的具体经济处境。", options: [
+        "A．在机场栖身的老人，衣着依然讲究。",
+        "B．衣着光鲜、打扮时髦的年轻人，住在堆满垃圾的房间里。",
+        "C．刚刚失业的中年人收到银行贷款的还款提醒。",
+        "D．一天打三份工的少年疲惫地回到地下室出租屋，继续画漫画。"
+      ] }
+    ],
+    principles: [
+      "造型可以从服装与材质、发型与妆容、体型与体态、道具与配饰，以及人物所处环境着手。",
+      "把外形与年龄、职业、兴趣、经历、劳动习惯、精神状态、生活方式、个人审美和经济状况联系起来。",
+      "角色的造型会随时间、季节、成长和处境变化。虚构角色也需要有服装材料、气候、资源或行动方式等设定依据。"
+    ],
+    cases: [
+      { label: "日常生活与身份", name: "《瞬息全宇宙》", note: "从 Evelyn 的花衬衫、马甲、妆发和生活空间看身份与状态，再结合服装设计师对购物地点和工作服实用性的考虑。" },
+      { label: "成长与体态变化", name: "《雄狮少年》《雄狮少年2》", note: "对照设定图中阿娟前后的体型、体态和肌肉表现，讨论哪些变化能从角色经历中找到依据。" },
+      { label: "世界观怎样进入造型", name: "《疯狂的麦克斯4：狂暴之路》", note: "比较弗瑞奥萨和不死老乔的服装、妆容与造型，再看由不同时代的汽车元素组合而成的实体车辆。" }
+    ],
+    practice: {
+      title: "角色改造与人物造型作业",
+      text: "课堂用 AI 改造 Evelyn 的形象并分享。作业从经济处境出发，选择或自拟人物，构思相应的外形、道具和生活环境。",
+      output: "云班课造型改造图与人物造型作业方案"
+    },
+    worked: [
+      "从人物片头印象进入 AI 改造，课堂可以对照同一角色的视觉线索在改造前后如何变化。",
+      "日常着装、角色成长与虚构世界三个案例，分别提供了不同的造型依据。"
+    ],
+    issues: [
+      "待结合学生分享的改造图，复核生成结果是否让观众读出了预设的生活变化。",
+      "作业讲评可留意衣着、空间和职业线索能否交代人物的具体处境。"
+    ],
+    next: [
+      "讲评时可给原图与改造图并列展示，追问哪一项改动改变了对人物的理解。",
+      "可用第八次课的房间平面图和物品线索，继续检查「贫穷」题的场景设定。"
+    ],
+    questions: [
+      "你第一眼读到人物的哪一项信息？它来自服装、体态、道具还是环境？",
+      "这个人物平时在哪里买衣服？她的工作对衣服的材料和剪裁有什么要求？",
+      "阿娟的身体变化能让人推断出他经历了什么？",
+      "衣着仍然体面的人，怎样通过他的处境让观众看见经济压力？"
+    ]
+  },
+  {
+    id: "lesson-08",
+    number: "08",
+    title: "场景设计与人物空间",
+    subtitle: "从自己的房间进入电影空间和角色视点",
+    duration: "四课时",
+    focus: "房间如何留下居住者的生活痕迹？角色当下的情绪和处境怎样影响他所看见的空间？",
+    summary: "第八次课从学生自己的房间出发，回忆并绘制平面图，记录物品的摆放与来历，在云班课分享。随后用平面图和文字描述让 AI 生成 2.5D 视图，再以真实房间检验描述的准确性。电影房间、动画设定稿和视频分析把练习延伸到场景的叙事作用与人物的主观视点。",
+    route: [
+      { time: "个人观察", title: "先画自己居住的房间", text: "回忆房间的平面关系，列出主要物品，标注它们摆在哪里，并回忆其中有代表性的物品从何而来。" },
+      { time: "分享比较", title: "通过物品与布置阅读居住者", text: "在云班课上对照学生的平面图和房间特点。玩偶、镜子、化妆品、玩具和收藏物、宠物用品或姐妹同住的布局等，都提供了关于个人习惯、兴趣和共同生活关系的线索。" },
+      { time: "AI 练习", title: "按平面与描述生成房间的 2.5D 视图", text: "把平面图和房间特点作为输入，观察 AI 能否相对准确还原房间。发现位置、物件或局部细节偏差时，回查平面标注与文字表述，再修正提示词。" },
+      { time: "电影房间", title: "从家具、陈设与色彩认识角色", text: "比较古斯塔夫狭窄整洁的房间、未麻朴素温馨的小房间、艾米莉色彩鲜明的房间，以及《世界上最糟糕的人》中明亮简洁、摆有书和植物的空间。" },
+      { time: "动画场景设定", title: "从《雄狮少年2》的设计稿看角色处境", text: "比较阿娟在上海约五平方米的出租单间与张瓦特家中带有九十年代特征的布置。观察面积、家具、年代感和物品如何提供角色生活的背景。" },
+      { time: "主客观空间", title: "从房间的客观布局进入角色的观看", text: "结合新海诚作品的场景示例与「切片计划」的房间分析，讨论人物的处境、心情和观看位置如何影响空间的呈现。课堂视频涉及《她》《春光乍泄》《水形物语》，用房间承担的叙事作用收束讨论。" }
+    ],
+    activities: [
+      { stage: "独立绘制", title: "画房间平面图并追踪物品来历", action: "先回忆自己居住的房间，再标出门窗、家具与有辨识度的物品位置。为部分物品补记来源或保留理由。", evidence: "房间平面图和物品清单，可让别人读出摆放位置及生活痕迹。" },
+      { stage: "云班课分享", title: "从同学的房间找人物线索", action: "对照不同房间里的陈设、收藏、宠物用品与同住布局，说明一项空间特征可能与哪一种习惯、兴趣或关系有关。", evidence: "从能指认的物品或布局出发，给出一项有依据的人物推断。" },
+      { stage: "AI 还原与校对", title: "把平面图与文字转成 2.5D 视图", action: "用平面图和文字生成房间视图，再和实际房间对照，检查家具相对位置、重要道具和空间细节。遇到偏差时，补清图面或提示词。", evidence: "平面图、描述和生成视图，能够指出一处偏差以及下一步如何修正。" },
+      { stage: "案例辨读", title: "比较空间里的生活痕迹与角色视点", action: "用电影房间和动画设定稿读出身份、生活状态及年代。再结合影片和视频分析，讨论情节中人物站在哪里、带着怎样的情绪看这个空间。", evidence: "能分别指出一个客观空间细节和一种由角色视点改变的呈现方式。" }
+    ],
+    principles: [
+      "平面图交代空间关系，物品的摆放、使用和来历可以暗示人物习惯、关系及后续情节。",
+      "用生成图对照自己熟悉的房间，可以发现平面标注或语言描述里遗漏了哪些信息。",
+      "场景设计同时涉及客观布局与角色当下的主观感受。构图、视点、颜色和光线可以改变同一空间的叙事作用。"
+    ],
+    cases: [
+      { label: "房间与职业身份", name: "《布达佩斯大饭店》", note: "课堂把古斯塔夫房间的狭窄、整洁与他的酒店经理身份放在一起阅读。" },
+      { label: "房间与生活状态", name: "《未麻的部屋》", note: "从朴素而温馨的小房间观察未麻在东京的日常生活，以及私人空间与偶像身份之间的关系。" },
+      { label: "颜色与人物气质", name: "《天使爱美丽》", note: "用跳跃的色彩和陈设观察艾米莉的活力与想象力如何投射到房间。" },
+      { label: "陈设与个人趣味", name: "《世界上最糟糕的人》", note: "从书籍、植物和明亮简洁的北欧式陈设，讨论房间怎样传递居住者的日常与审美。" },
+      { label: "动画场景设定稿", name: "《雄狮少年2》", note: "对照阿娟在上海的狭小出租屋和张瓦特家中带九十年代气息的布置。" },
+      { label: "角色眼中的空间", name: "新海诚场景示例与「切片计划」房间分析", note: "结合《她》（Her）、《春光乍泄》和《水形物语》的房间，观察同一类空间可以承担不同的情绪和叙事作用。" }
+    ],
+    practice: {
+      title: "我的房间平面图与 2.5D 还原",
+      text: "先回忆并画图，列出物品、位置与来源，再通过 AI 视图回查描述。用自己对房间的了解评估生成图的准确性。",
+      output: "房间平面图、物品清单、云班课分享、2.5D 视图及还原对照"
+    },
+    worked: [
+      "学生熟悉自己的房间，可以使用已有的空间记忆来检验生成结果。",
+      "从个人物品的来历进入电影空间，使道具和陈设具有具体的生活依据。"
+    ],
+    issues: [
+      "待查看学生平面图与 2.5D 视图，复核偏差来自位置标注、细节描述，还是生成结果。",
+      "案例分析中可继续核对学生是否能把角色的主观感受落实到具体的观察位置、构图、光线或色彩。"
+    ],
+    next: [
+      "可并列展示平面图、提示词与生成视图，标出一处房间还原的偏差和修正方法。",
+      "可把上次课的角色放进一个有生活线索的房间，检查人物造型与场景信息是否相互支持。"
+    ],
+    questions: [
+      "房间里的哪一件东西最能说明谁住在这里？它为什么放在那里？",
+      "如果 AI 把床、门窗或物件摆错，你会先修改平面图上的哪一处标记，还是补写一句描述？",
+      "角色在心境变化前后看同一个房间，构图、光线或颜色可以怎样变？"
+    ]
   }
 ];
 
@@ -318,56 +505,64 @@ window.COURSE_KNOWLEDGE = {
     practice: "学生练习"
   },
   global: {
-    height: 1120,
+    height: 1400,
     nodes: [
-      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 7, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
+      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 5.6, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-07", "lesson-08"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
 
-      { id: "intent", label: "表达意图", type: "concept", x: 12, y: 25, lessons: ["lesson-01"], description: "先明确作品想表达什么，以及希望观众获得什么感受。" },
-      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
-      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
-      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 25, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
+      { id: "intent", label: "表达意图", type: "concept", x: 12, y: 20, lessons: ["lesson-01"], description: "先明确作品想表达什么，以及希望观众获得什么感受。" },
+      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 20, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-07", "lesson-08"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
+      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 20, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
+      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 20, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-08"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
 
-      { id: "theme", label: "主题", type: "concept", x: 7, y: 43, lessons: ["lesson-01"], description: "故事最想讨论的经验、处境或问题，是后续选择场景与镜头的依据。" },
-      { id: "emotion", label: "观众情绪", type: "concept", x: 17, y: 43, lessons: ["lesson-01"], description: "明确希望观众在整体叙述或具体场景中感受到什么。" },
-      { id: "narrative-priority", label: "叙事优先", type: "concept", x: 7, y: 60, lessons: ["lesson-01"], description: "讨论分镜时优先判断故事是否清楚，而不是单独追求画面的漂亮和完整。" },
-      { id: "information-choice", label: "信息取舍", type: "concept", x: 17, y: 60, lessons: ["lesson-01"], description: "保留帮助叙述的画面元素，删去不影响故事理解和情绪的内容。" },
+      { id: "theme", label: "主题", type: "concept", x: 7, y: 34.4, lessons: ["lesson-01"], description: "故事最想讨论的经验、处境或问题，是后续选择场景与镜头的依据。" },
+      { id: "emotion", label: "观众情绪", type: "concept", x: 17, y: 34.4, lessons: ["lesson-01"], description: "明确希望观众在整体叙述或具体场景中感受到什么。" },
+      { id: "narrative-priority", label: "叙事优先", type: "concept", x: 7, y: 48, lessons: ["lesson-01"], description: "讨论分镜时优先判断故事是否清楚，而不是单独追求画面的漂亮和完整。" },
+      { id: "information-choice", label: "信息取舍", type: "concept", x: 17, y: 48, lessons: ["lesson-01"], description: "保留帮助叙述的画面元素，删去不影响故事理解和情绪的内容。" },
 
-      { id: "text-script", label: "文字剧本", type: "concept", x: 30, y: 43, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-05"], description: "用文字描述事件、人物、动作和意图，是视觉设计开始前的信息来源。" },
-      { id: "storyboard-script", label: "分镜剧本", type: "concept", x: 42, y: 43, lessons: ["lesson-01", "lesson-03", "lesson-05"], description: "用画面顺序、景别、角度、动作和镜头说明把文字转化为可拍摄的方案。" },
-      { id: "scene-action", label: "场景与动作", type: "concept", x: 30, y: 60, lessons: ["lesson-01"], description: "把迷茫、压迫或期待等抽象体验落到具体地点、人物行为和可见细节中。" },
-      { id: "script-annotation", label: "剧本注解", type: "concept", x: 42, y: 60, lessons: ["lesson-02"], description: "对人物性格、状态和表演方式的补充说明，需要继续转化为姿态、速度、目光和构图。" },
+      { id: "text-script", label: "文字剧本", type: "concept", x: 30, y: 34.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-05"], description: "用文字描述事件、人物、动作和意图，是视觉设计开始前的信息来源。" },
+      { id: "storyboard-script", label: "分镜剧本", type: "concept", x: 42, y: 34.4, lessons: ["lesson-01", "lesson-03", "lesson-05"], description: "用画面顺序、景别、角度、动作和镜头说明把文字转化为可拍摄的方案。" },
+      { id: "scene-action", label: "场景与动作", type: "concept", x: 30, y: 48, lessons: ["lesson-01"], description: "把迷茫、压迫或期待等抽象体验落到具体地点、人物行为和可见细节中。" },
+      { id: "script-annotation", label: "剧本注解", type: "concept", x: 42, y: 48, lessons: ["lesson-02"], description: "对人物性格、状态和表演方式的补充说明，需要继续转化为姿态、速度、目光和构图。" },
 
-      { id: "shot-size", label: "景别", type: "concept", x: 55, y: 43, lessons: ["lesson-02"], description: "控制观众看到的信息范围、人物距离和情绪强度。" },
-      { id: "angle", label: "角度", type: "concept", x: 65, y: 43, lessons: ["lesson-02"], description: "摄影机观看人物与空间的位置，会改变力量关系和观众判断。" },
-      { id: "camera-movement", label: "摄像机运动", type: "concept", x: 55, y: 60, lessons: ["lesson-02", "lesson-04"], description: "摄影机移动应具有叙事必要性，而不是只增加形式变化。" },
-      { id: "camera-position", label: "机位", type: "concept", x: 65, y: 60, lessons: ["lesson-01", "lesson-02"], description: "摄影机在空间中的具体位置，决定观众从哪里理解人物、事件与空间。" },
-      { id: "blocking", label: "演员与车辆调度", type: "concept", x: 60, y: 76, lessons: ["lesson-02", "lesson-04"], description: "人物、车辆和摄影机在空间中的位置与运动共同构成场面调度。" },
+      { id: "shot-size", label: "景别", type: "concept", x: 55, y: 34.4, lessons: ["lesson-02"], description: "控制观众看到的信息范围、人物距离和情绪强度。" },
+      { id: "angle", label: "角度", type: "concept", x: 65, y: 34.4, lessons: ["lesson-02"], description: "摄影机观看人物与空间的位置，会改变力量关系和观众判断。" },
+      { id: "camera-movement", label: "摄像机运动", type: "concept", x: 55, y: 48, lessons: ["lesson-02", "lesson-04"], description: "摄影机移动应具有叙事必要性，而不是只增加形式变化。" },
+      { id: "camera-position", label: "机位", type: "concept", x: 65, y: 48, lessons: ["lesson-01", "lesson-02"], description: "摄影机在空间中的具体位置，决定观众从哪里理解人物、事件与空间。" },
+      { id: "blocking", label: "演员与车辆调度", type: "concept", x: 60, y: 60.8, lessons: ["lesson-02", "lesson-04"], description: "人物、车辆和摄影机在空间中的位置与运动共同构成场面调度。" },
 
-      { id: "breakdown", label: "逐镜头拉片", type: "method", x: 81, y: 43, lessons: ["lesson-02"], description: "逐个镜头暂停、记录与判断，观察每次变化如何推动信息和关系。" },
-      { id: "camera-map", label: "机位图", type: "method", x: 92, y: 43, lessons: ["lesson-01", "lesson-02"], description: "用平面图记录摄影机、人物和空间关系，使调度分析变得可见。" },
-      { id: "self-check", label: "作品自查", type: "method", x: 81, y: 60, lessons: ["lesson-02"], description: "用新知识回看旧作品，检查景别、角度、运动、调度与叙事作用。" },
-      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 60, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
+      { id: "breakdown", label: "逐镜头拉片", type: "method", x: 81, y: 34.4, lessons: ["lesson-02", "lesson-06"], description: "逐个镜头暂停、记录与判断，观察每次变化如何推动信息和关系。" },
+      { id: "camera-map", label: "机位图", type: "method", x: 92, y: 34.4, lessons: ["lesson-01", "lesson-02"], description: "用平面图记录摄影机、人物和空间关系，使调度分析变得可见。" },
+      { id: "self-check", label: "作品自查", type: "method", x: 81, y: 48, lessons: ["lesson-02"], description: "用新知识回看旧作品，检查景别、角度、运动、调度与叙事作用。" },
+      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 48, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
 
-      { id: "character-relations", label: "人物关系与权力", type: "concept", x: 29, y: 75, lessons: ["lesson-03"], description: "通过位置、距离、视线、景别和角度，让人物性格及权力差异进入画面。" },
-      { id: "shot-purpose", label: "镜头目的性", type: "concept", x: 45, y: 75, lessons: ["lesson-03", "lesson-05"], description: "每一个镜头都应承担清楚的信息、情绪、人物或关系功能。" },
-      { id: "aspect-ratio", label: "画幅比例", type: "concept", x: 64, y: 75, lessons: ["lesson-03"], description: "画幅既是统一的制作制式，也会改变空间感、人物处境和观看方式。" },
-      { id: "shot-economy", label: "镜头经济性", type: "concept", x: 80, y: 75, lessons: ["lesson-03"], description: "用必要且克制的镜头完成叙事，减少无效设计和不必要的制作成本。" },
-      { id: "scheme-comparison", label: "剧本分镜成片比较", type: "method", x: 92, y: 75, lessons: ["lesson-03", "lesson-05"], description: "连续比较文字剧本、学生方案、导演分镜与成片，追踪视觉判断如何形成。" },
+      { id: "character-relations", label: "人物关系与权力", type: "concept", x: 29, y: 60, lessons: ["lesson-03"], description: "通过位置、距离、视线、景别和角度，让人物性格及权力差异进入画面。" },
+      { id: "shot-purpose", label: "镜头目的性", type: "concept", x: 45, y: 60, lessons: ["lesson-03", "lesson-05"], description: "每一个镜头都应承担清楚的信息、情绪、人物或关系功能。" },
+      { id: "aspect-ratio", label: "画幅比例", type: "concept", x: 64, y: 60, lessons: ["lesson-03"], description: "画幅既是统一的制作制式，也会改变空间感、人物处境和观看方式。" },
+      { id: "shot-economy", label: "镜头经济性", type: "concept", x: 80, y: 60, lessons: ["lesson-03"], description: "用必要且克制的镜头完成叙事，减少无效设计和不必要的制作成本。" },
+      { id: "scheme-comparison", label: "剧本分镜成片比较", type: "method", x: 92, y: 60, lessons: ["lesson-03", "lesson-05"], description: "连续比较文字剧本、学生方案、导演分镜与成片，追踪视觉判断如何形成。" },
 
-      { id: "case-yi-yi", label: "《一一》", type: "case", x: 8, y: 83, lessons: ["lesson-01"], description: "用于观察导演如何预先设计机位、人物和空间关系。" },
-      { id: "case-ran", label: "《乱》", type: "case", x: 22, y: 83, lessons: ["lesson-01"], description: "用于观察分镜中的色彩、构图和人物运动如何进入最终影像。" },
-      { id: "case-parasite", label: "《寄生虫》", type: "case", x: 36, y: 83, lessons: ["lesson-02", "lesson-03"], description: "从人物性格注解进一步进入第133至134场，比较文字剧本、导演分镜与最终成片。" },
-      { id: "case-paths", label: "《光荣之路》", type: "case", x: 50, y: 83, lessons: ["lesson-02"], description: "通过庭审戏分析固定空间中的机位变化、演员调度与权力关系。" },
-      { id: "case-ratio", label: "画幅案例组", type: "case", x: 65, y: 83, lessons: ["lesson-03"], description: "通过《山河故人》《布达佩斯大饭店》《妈咪》《我不是潘金莲》《鬼魅浮生》讨论画幅的叙事功能。" },
-      { id: "practice-minute", label: "一分钟故事", type: "practice", x: 82, y: 83, lessons: ["lesson-01"], description: "在一分钟内完成主题、情绪、场景与行动的基本叙事。" },
-      { id: "practice-shots", label: "十至十四镜头", type: "practice", x: 38, y: 89, lessons: ["lesson-02", "lesson-03"], description: "把给定情境补充完整，再用有限镜头组织景别、角度和人物调度。" },
-      { id: "practice-scenes", label: "第133至134场", type: "practice", x: 62, y: 89, lessons: ["lesson-03"], description: "从文字剧本独立设计镜头，再与导演分镜和成片比较、删改。" },
-      { id: "case-shining", label: "《闪灵》跟拍", type: "case", x: 10, y: 89, lessons: ["lesson-04"], description: "通过人物跟拍观察摄影机与人物的相对位置及空间变化。" },
-      { id: "case-seven-samurai", label: "《七武士》", type: "case", x: 23, y: 89, lessons: ["lesson-04"], description: "分析开场和勘兵卫首次出场的分镜与调度。" },
-      { id: "practice-photo-blocking", label: "照片调度分镜", type: "practice", x: 84, y: 89, lessons: ["lesson-04"], description: "两次以照片为起点，把静态构图转化为演员与摄影机的运动设计。" },
-      { id: "case-lighthouse", label: "德蕾赴灯塔", type: "case", x: 15, y: 96, lessons: ["lesson-05"], description: "从人物欲望与观众的信息顺序出发设计画面。" },
-      { id: "practice-three-drafts", label: "分镜三稿对照", type: "practice", x: 50, y: 96, lessons: ["lesson-05"], description: "对照初稿、叙事分析修订稿和影像化转写修订稿。" },
-      { id: "case-peacock", label: "《孔雀》两场戏", type: "case", x: 86, y: 96, lessons: ["lesson-05"], description: "先读剧本、画分镜并讲评，最后与原片对照。" }
+      { id: "case-yi-yi", label: "《一一》", type: "case", x: 8, y: 66.4, lessons: ["lesson-01"], description: "用于观察导演如何预先设计机位、人物和空间关系。" },
+      { id: "case-ran", label: "《乱》", type: "case", x: 22, y: 66.4, lessons: ["lesson-01"], description: "用于观察分镜中的色彩、构图和人物运动如何进入最终影像。" },
+      { id: "case-parasite", label: "《寄生虫》", type: "case", x: 36, y: 66.4, lessons: ["lesson-02", "lesson-03"], description: "从人物性格注解进一步进入第133至134场，比较文字剧本、导演分镜与最终成片。" },
+      { id: "case-paths", label: "《光荣之路》", type: "case", x: 50, y: 66.4, lessons: ["lesson-02"], description: "通过庭审戏分析固定空间中的机位变化、演员调度与权力关系。" },
+      { id: "case-ratio", label: "画幅案例组", type: "case", x: 65, y: 66.4, lessons: ["lesson-03"], description: "通过《山河故人》《布达佩斯大饭店》《妈咪》《我不是潘金莲》《鬼魅浮生》讨论画幅的叙事功能。" },
+      { id: "practice-minute", label: "一分钟故事", type: "practice", x: 82, y: 66.4, lessons: ["lesson-01"], description: "在一分钟内完成主题、情绪、场景与行动的基本叙事。" },
+      { id: "practice-shots", label: "十至十四镜头", type: "practice", x: 38, y: 71.2, lessons: ["lesson-02", "lesson-03"], description: "把给定情境补充完整，再用有限镜头组织景别、角度和人物调度。" },
+      { id: "practice-scenes", label: "第133至134场", type: "practice", x: 62, y: 71.2, lessons: ["lesson-03"], description: "从文字剧本独立设计镜头，再与导演分镜和成片比较、删改。" },
+      { id: "case-shining", label: "《闪灵》跟拍", type: "case", x: 10, y: 71.2, lessons: ["lesson-04"], description: "通过人物跟拍观察摄影机与人物的相对位置及空间变化。" },
+      { id: "case-seven-samurai", label: "《七武士》", type: "case", x: 23, y: 71.2, lessons: ["lesson-04"], description: "分析开场和勘兵卫首次出场的分镜与调度。" },
+      { id: "practice-photo-blocking", label: "照片调度分镜", type: "practice", x: 84, y: 71.2, lessons: ["lesson-04"], description: "两次以照片为起点，把静态构图转化为演员与摄影机的运动设计。" },
+      { id: "case-lighthouse", label: "德蕾赴灯塔", type: "case", x: 15, y: 76.8, lessons: ["lesson-05"], description: "从人物欲望与观众的信息顺序出发设计画面。" },
+      { id: "practice-three-drafts", label: "分镜三稿对照", type: "practice", x: 50, y: 76.8, lessons: ["lesson-05"], description: "对照初稿、叙事分析修订稿和影像化转写修订稿。" },
+      { id: "case-peacock", label: "《孔雀》两场戏", type: "case", x: 86, y: 76.8, lessons: ["lesson-05"], description: "先读剧本、画分镜并讲评，最后与原片对照。" },
+      { id: "student-shot-analysis", label: "学生拉片发表", type: "practice", x: 15, y: 86, lessons: ["lesson-06"], description: "学生做拉片练习，并用画面证据介绍自己的分析。" },
+      { id: "character-design", label: "人物造型", type: "concept", x: 37, y: 86, lessons: ["lesson-07"], description: "从衣着、妆发、体态和道具读身份、生活与角色成长。" },
+      { id: "space-design", label: "房间的生活痕迹", type: "concept", x: 60, y: 86, lessons: ["lesson-08"], description: "通过空间布局、物品位置和使用线索表现居住者。" },
+      { id: "subjective-space", label: "角色的主观空间", type: "concept", x: 83, y: 86, lessons: ["lesson-08"], description: "用视点、情绪和处境改变同一空间在叙事中的呈现。" },
+      { id: "case-eeaao", label: "Evelyn 的造型", type: "case", x: 15, y: 96, lessons: ["lesson-07"], description: "从《瞬息全宇宙》片头辨认人物，可用服装设计师的访谈回看造型依据。" },
+      { id: "practice-ai-character", label: "AI 造型改造", type: "practice", x: 37, y: 96, lessons: ["lesson-07"], description: "按新的角色处境调整造型，在云班课分享并比较线索。" },
+      { id: "practice-room-plan", label: "房间平面图", type: "practice", x: 60, y: 96, lessons: ["lesson-08"], description: "从自己的房间出发，标注物品的位置和来历。" },
+      { id: "practice-room-view", label: "2.5D 房间还原", type: "practice", x: 83, y: 96, lessons: ["lesson-08"], description: "将 AI 生成视图与实际房间对照，检查平面图和语言描述。" }
     ],
     edges: [
       ["storytelling", "intent"], ["storytelling", "translation"], ["storytelling", "shot-organization"], ["storytelling", "analysis"],
@@ -383,7 +578,11 @@ window.COURSE_KNOWLEDGE = {
       ["camera-movement", "case-shining"], ["blocking", "case-seven-samurai"], ["translation", "practice-photo-blocking"],
       ["blocking", "practice-photo-blocking"], ["class-critique", "practice-photo-blocking"],
       ["shot-purpose", "case-lighthouse"], ["case-lighthouse", "practice-three-drafts"], ["storyboard-script", "practice-three-drafts"],
-      ["text-script", "case-peacock"], ["scheme-comparison", "case-peacock"]
+      ["text-script", "case-peacock"], ["scheme-comparison", "case-peacock"],
+      ["breakdown", "student-shot-analysis"], ["translation", "character-design"],
+      ["character-design", "case-eeaao"], ["case-eeaao", "practice-ai-character"],
+      ["translation", "space-design"], ["space-design", "subjective-space"],
+      ["space-design", "practice-room-plan"], ["practice-room-plan", "practice-room-view"]
     ]
   },
   lessons: {
@@ -486,6 +685,56 @@ window.COURSE_KNOWLEDGE = {
         ["l5-core", "l5-lighthouse"], ["l5-core", "l5-peacock"],
         ["l5-lighthouse", "l5-first"], ["l5-first", "l5-analysis"], ["l5-analysis", "l5-visual"], ["l5-visual", "l5-compare"],
         ["l5-peacock", "l5-read"], ["l5-read", "l5-draw"], ["l5-draw", "l5-film"]
+      ]
+    },
+    "lesson-06": {
+      height: 380,
+      nodes: [
+        { id: "l6-core", label: "学生拉片发表", type: "core", x: 50, y: 13, description: "学生围绕具体片段开展拉片练习并发表分析。" },
+        { id: "l6-watch", label: "逐镜观察", type: "method", x: 22, y: 50, description: "观察景别、机位、人物调度或相邻镜头间的变化。" },
+        { id: "l6-evidence", label: "选择画面依据", type: "method", x: 50, y: 50, description: "用具体镜头支撑对信息、空间或人物的判断。" },
+        { id: "l6-present", label: "课堂发表", type: "practice", x: 78, y: 50, description: "向同学介绍镜头的安排和自己的分析。" }
+      ],
+      edges: [
+        ["l6-core", "l6-watch"], ["l6-watch", "l6-evidence"], ["l6-evidence", "l6-present"]
+      ]
+    },
+    "lesson-07": {
+      height: 510,
+      nodes: [
+        { id: "l7-core", label: "人物造型设计", type: "core", x: 50, y: 9, description: "把身份、状态、成长和社会处境落实到可见的外形与生活环境。" },
+        { id: "l7-first", label: "身份与第一印象", type: "concept", x: 18, y: 31, description: "从服装、发型、体态、道具和环境中找视觉线索。" },
+        { id: "l7-change", label: "时间与体态变化", type: "concept", x: 50, y: 31, description: "判断训练、成长和生活方式怎样作用于角色身体。" },
+        { id: "l7-world", label: "虚构世界的条件", type: "concept", x: 82, y: 31, description: "根据气候、资源与行动方式推导材质、妆容和道具。" },
+        { id: "l7-evelyn", label: "《瞬息全宇宙》", type: "case", x: 18, y: 56, description: "从 Evelyn 的衣着和工作环境阅读身份，并回看服装设计师如何调研。" },
+        { id: "l7-ajuan", label: "阿娟造型对照", type: "case", x: 50, y: 56, description: "用《雄狮少年》两部的设定图比较体态与肌肉变化。" },
+        { id: "l7-madmax", label: "《狂暴之路》", type: "case", x: 82, y: 56, description: "观察末日背景怎样进入服装、妆容及车辆设计。" },
+        { id: "l7-ai", label: "AI 改造与分享", type: "practice", x: 24, y: 82, description: "设想生活更幸福或更富足时的外形，比较原图与生成图。" },
+        { id: "l7-poverty", label: "「贫穷」造型作业", type: "practice", x: 68, y: 82, description: "从四个情境中自选或自拟人物，用外形和环境表现具体经济处境。" }
+      ],
+      edges: [
+        ["l7-core", "l7-first"], ["l7-core", "l7-change"], ["l7-core", "l7-world"],
+        ["l7-first", "l7-evelyn"], ["l7-change", "l7-ajuan"], ["l7-world", "l7-madmax"],
+        ["l7-evelyn", "l7-ai"], ["l7-ai", "l7-poverty"], ["l7-ajuan", "l7-poverty"], ["l7-madmax", "l7-poverty"]
+      ]
+    },
+    "lesson-08": {
+      height: 510,
+      nodes: [
+        { id: "l8-core", label: "场景设计与人物空间", type: "core", x: 50, y: 9, description: "从房间的客观布局、居住者的生活痕迹与角色的主观视点理解场景叙事。" },
+        { id: "l8-plan", label: "自己的房间平面图", type: "practice", x: 15, y: 32, description: "标出物品位置，回忆来历与使用方式。" },
+        { id: "l8-objects", label: "物品与生活痕迹", type: "concept", x: 40, y: 32, description: "通过可见物件观察兴趣、生活习惯与同住关系。" },
+        { id: "l8-viewpoint", label: "角色的主观视点", type: "concept", x: 77, y: 32, description: "从角色的情绪、处境与观看位置决定场景怎么呈现。" },
+        { id: "l8-ai", label: "AI 生成 2.5D 视图", type: "practice", x: 15, y: 57, description: "将平面与文字转译为视图，对照实际房间检查偏差。" },
+        { id: "l8-rooms", label: "电影角色的房间", type: "case", x: 40, y: 57, description: "观察电影房间如何用面积、陈设、色彩表达居住者。" },
+        { id: "l8-films", label: "房间的叙事作用", type: "case", x: 77, y: 57, description: "从新海诚场景示例和房间视频分析理解空间如何呈现情绪和关系。" },
+        { id: "l8-correct", label: "对照并修正描述", type: "method", x: 15, y: 83, description: "核查生成图与原有空间的差异，再调整图面标注或提示词。" },
+        { id: "l8-lion", label: "《雄狮少年2》设定稿", type: "case", x: 52, y: 83, description: "比较阿娟出租屋与张瓦特家的布局与年代感。" }
+      ],
+      edges: [
+        ["l8-core", "l8-plan"], ["l8-core", "l8-objects"], ["l8-core", "l8-viewpoint"],
+        ["l8-plan", "l8-objects"], ["l8-plan", "l8-ai"], ["l8-ai", "l8-correct"],
+        ["l8-objects", "l8-rooms"], ["l8-rooms", "l8-lion"], ["l8-viewpoint", "l8-films"]
       ]
     }
   }

@@ -151,6 +151,16 @@ button { color: inherit; }
 .route-time { margin: 0; color: var(--blue); font-size: .83rem; font-weight: 800; }
 .route-item h3 { margin: 0; font-size: 1.12rem; }
 .route-item div p { margin: .35rem 0 0; color: var(--muted); }
+.course-jump { display: inline-flex; margin-top: .75rem; text-decoration: none; }
+#course-directory, #lesson-content { scroll-margin-top: 1rem; }
+.activity-section { padding-top: .9rem; }
+.activity-list .route-time { font-size: .875rem; }
+.activity-list .route-item:last-child { padding-bottom: .25rem; }
+.activity-evidence { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .65rem; margin: .75rem 0 0; }
+.activity-evidence dt { color: var(--blue); font-weight: 750; }
+.activity-evidence dd { margin: 0; }
+.activity-options { margin: .7rem 0 0; padding-left: 1.2rem; }
+.activity-options li + li { margin-top: .25rem; }
 .reading-table-scroll { overflow-x: auto; }
 .reading-table-scroll:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .reading-table { width: 100%; min-width: 36rem; border-collapse: collapse; }
@@ -254,6 +264,8 @@ footer { width: min(calc(100% - 2rem), var(--max)); margin: 0 auto; padding: 1.5
   .archive-layout { display: block; width: 100%; margin: 0; }
   .lesson-content { box-shadow: none; border: 0; padding: 0; }
   .content-section, .practice-panel, .question-section { break-inside: avoid; }
+  .activity-section { break-inside: auto; }
+  .activity-list > li { break-inside: avoid; }
   .lesson-network-section { display: none; }
   .focus-panel, .question-section { background: white; color: black; border: 2px solid black; }
   .case-grid { grid-template-columns: repeat(3, 1fr); }
