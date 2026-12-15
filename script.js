@@ -148,6 +148,205 @@
     return item.url ? `<a class="case-link" href="${escapeHtml(item.url)}">${escapeHtml(item.linkText)}</a>` : "";
   }
 
+  function initCaseDirectory() {
+    const directory = document.getElementById("case-directory");
+    const results = document.getElementById("case-directory-results");
+    const count = document.getElementById("case-directory-count");
+    const feedback = document.getElementById("case-directory-feedback");
+    const search = document.getElementById("case-directory-search");
+    const lessonFilter = document.getElementById("case-directory-lesson");
+    const viewButtons = [...directory.querySelectorAll("[data-case-view]")];
+    const addButton = document.getElementById("case-entry-add");
+    const editor = document.getElementById("case-editor");
+    const editorTitle = document.getElementById("case-editor-title");
+    const form = document.getElementById("case-entry-form");
+    const titleField = document.getElementById("case-entry-title");
+    const statusField = document.getElementById("case-entry-status");
+    const lessonField = document.getElementById("case-entry-lesson");
+    const noteField = document.getElementById("case-entry-note");
+    const cancelButton = document.getElementById("case-entry-cancel");
+    const removeButton = document.getElementById("case-entry-remove");
+    const storageKey = "storyboard-course-notes:case-entries";
+    const grouped = new Map();
+    const gaps = [];
+    let activeView = "covered";
+    let editingId = "";
+    let editorTrigger = addButton;
+
+    function addGap(item, lessonId) {
+      gaps.push({ title: item.name, uses: [{ ...item, lessonId }], badge: "课堂记录待补" });
+    }
+
+    lessons.forEach(lesson => {
+      const lessonId = lesson.id;
+      lesson.cases.forEach(item => {
+        const title = item.work || item.name;
+        if (!grouped.has(title)) grouped.set(title, { title, uses: [] });
+        grouped.get(title).uses.push({ ...item, lessonId });
+        if (item.needsDetails) addGap(item, lessonId);
+      });
+      if (lesson.caseNote) addGap({ name: lesson.title, note: lesson.caseNote }, lessonId);
+    });
+
+    const options = lessons.map(lesson =>
+      `<option value="${escapeHtml(lesson.id)}">${escapeHtml(lessonName(lesson.id))}</option>`
+    ).join("");
+    [lessonField, lessonFilter].forEach(select => select.insertAdjacentHTML("beforeend", options));
+
+    function readEntries() {
+      try {
+        const entries = JSON.parse(window.localStorage.getItem(storageKey) || "[]");
+        return Array.isArray(entries)
+          ? entries.filter(entry => typeof entry?.id === "string" && typeof entry.title === "string")
+          : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveEntries(entries) {
+      try {
+        window.localStorage.setItem(storageKey, JSON.stringify(entries));
+        return true;
+      } catch {
+        feedback.textContent = "浏览器未能保存这次修改。";
+        return false;
+      }
+    }
+
+    function renderDirectoryCase(row) {
+      const courseIds = [...new Set(row.uses.map(use => use.lessonId).filter(Boolean))];
+      const descriptions = row.uses.filter(use => use.label || use.note || use.lessonId || use.url);
+      return `<details class="directory-case">
+        <summary>
+          <strong>${escapeHtml(row.title)}</strong>
+          <span class="directory-case-meta">
+            ${courseIds.map(id => `<span>${escapeHtml(lessonName(id))}</span>`).join("")}
+            ${row.badge ? `<span class="directory-case-badge">${escapeHtml(row.badge)}</span>` : ""}
+          </span>
+        </summary>
+        <div class="directory-case-body">
+          ${descriptions.map(use => `
+            <div class="directory-case-use">
+              ${use.label ? `<p class="directory-case-label">${escapeHtml(use.label)}</p>` : ""}
+              ${use.name !== row.title ? `<strong>${escapeHtml(use.name)}</strong>` : ""}
+              ${use.note ? `<p>${escapeHtml(use.note)}</p>` : ""}
+              <div class="directory-case-links">
+                ${use.lessonId ? `<a href="#${escapeHtml(use.lessonId)}">查看${escapeHtml(lessonName(use.lessonId))}</a>` : ""}
+                ${renderCaseLink(use)}
+              </div>
+            </div>`).join("")}
+          ${row.entry ? `<button class="map-control directory-case-edit" type="button" data-case-edit="${escapeHtml(row.entry.id)}">编辑补录</button>` : ""}
+        </div>
+      </details>`;
+    }
+
+    function renderDirectory() {
+      const manual = readEntries().filter(entry => entry.status === activeView).map(entry => ({
+        title: entry.title,
+        uses: [{ name: entry.title, lessonId: entry.lessonId, note: entry.note }],
+        badge: "我的补录",
+        entry
+      }));
+      const rows = activeView === "covered" ? [...manual, ...grouped.values()] : [...manual, ...gaps];
+      const course = lessonFilter.value;
+      const keywords = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const matches = rows.flatMap(row => {
+        const uses = row.uses.filter(use => !course || use.lessonId === course);
+        if (!uses.length) return [];
+        const text = [row.title, ...uses.flatMap(use => [use.name, use.label, use.note, lessonName(use.lessonId)])]
+          .join(" ").toLowerCase();
+        return keywords.every(word => text.includes(word)) ? [{ ...row, uses }] : [];
+      });
+      const records = matches.reduce((total, row) => total + row.uses.length, 0);
+      count.textContent = activeView === "covered"
+        ? `${matches.length} 项案例与资源 · ${records} 条记录`
+        : `${matches.length} 项待补充`;
+      const firstPage = matches.slice(0, 12).map(renderDirectoryCase).join("");
+      const remaining = matches.slice(12).map(renderDirectoryCase).join("");
+      results.innerHTML = firstPage || '<p class="case-directory-empty">当前没有符合条件的案例。</p>';
+      if (remaining) {
+        results.insertAdjacentHTML("beforeend", `<details class="directory-case-more">
+          <summary>其余 ${matches.length - 12} 项</summary>${remaining}
+        </details>`);
+      }
+    }
+
+    function setView(view) {
+      activeView = view;
+      viewButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.caseView === view)));
+      renderDirectory();
+    }
+
+    function openEditor(entry, trigger) {
+      feedback.textContent = "";
+      editorTrigger = trigger;
+      editingId = entry?.id || "";
+      editorTitle.textContent = editingId ? "编辑补录" : "补录案例";
+      titleField.value = entry?.title || "";
+      statusField.value = entry?.status || "pending";
+      lessonField.value = entry?.lessonId || lessonFilter.value;
+      noteField.value = entry?.note || "";
+      removeButton.hidden = !editingId;
+      editor.hidden = false;
+      addButton.setAttribute("aria-expanded", "true");
+      titleField.focus();
+    }
+
+    function closeEditor(target) {
+      editor.hidden = true;
+      addButton.setAttribute("aria-expanded", "false");
+      (target.isConnected ? target : addButton).focus();
+    }
+
+    addButton.addEventListener("click", () => {
+      if (editor.hidden) openEditor(null, addButton);
+      else titleField.focus();
+    });
+    cancelButton.addEventListener("click", () => closeEditor(editorTrigger));
+    viewButtons.forEach(button => button.addEventListener("click", () => setView(button.dataset.caseView)));
+    search.addEventListener("input", renderDirectory);
+    lessonFilter.addEventListener("change", renderDirectory);
+    window.addEventListener("storage", event => {
+      if (event.key === storageKey || event.key === null) renderDirectory();
+    });
+    results.addEventListener("click", event => {
+      const button = event.target.closest("[data-case-edit]");
+      if (!button) return;
+      const entry = readEntries().find(item => item.id === button.dataset.caseEdit);
+      if (entry) openEditor(entry, button);
+    });
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      const title = titleField.value.trim();
+      if (!title) {
+        titleField.value = "";
+        titleField.reportValidity();
+        return;
+      }
+      const entry = {
+        id: editingId || window.crypto.randomUUID(),
+        title,
+        status: statusField.value,
+        lessonId: lessonField.value,
+        note: noteField.value.trim()
+      };
+      if (!saveEntries([entry, ...readEntries().filter(item => item.id !== entry.id)])) return;
+      search.value = "";
+      lessonFilter.value = "";
+      setView(entry.status);
+      closeEditor(addButton);
+      feedback.textContent = "案例已保存。";
+    });
+    removeButton.addEventListener("click", () => {
+      if (!editingId || !saveEntries(readEntries().filter(entry => entry.id !== editingId))) return;
+      closeEditor(addButton);
+      renderDirectory();
+      feedback.textContent = "补录已移除。";
+    });
+    renderDirectory();
+  }
+
   function renderActivityDetails(activity) {
     return `<p>${escapeHtml(activity.action)}</p>
       ${activity.options ? renderList(activity.options, "activity-options") : ""}
@@ -416,6 +615,7 @@
 
   let networkTypeFilter = "all";
   let networkLessonFilter = "all";
+  initCaseDirectory();
   initCourseMap();
   const courseGraphApi = renderKnowledgeGraph(courseGraphContainer, courseGraphDetail, knowledge.global, { showLessonMeta: true });
 

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="分镜头设计课程的实际授课记录、课堂复盘与下次调整方案">
   <title>分镜头设计 教学复盘档案</title>
-  <link rel="stylesheet" href="styles.css?v=course-map">
+  <link rel="stylesheet" href="styles.css?v=case-directory">
 </head>
 <body>
   <a class="skip-link" href="#lesson-content">跳到课程内容</a>
@@ -28,6 +28,7 @@
         <p class="hero-intro">保存每次课实际发生的讲授路线、课堂练习与教师判断。它不是理想化教案，而是下一轮授课可以直接参照和继续修订的工作记录。</p>
         <div class="course-jumps">
           <a class="quiet-button course-jump" href="#knowledge-overview">查看课程图谱</a>
+          <a class="quiet-button course-jump" href="#case-directory">查看案例目录</a>
           <a class="quiet-button course-jump" href="#course-directory">查看各课课堂活动</a>
         </div>
       </div>
@@ -96,6 +97,62 @@
       </details>
     </section>
 
+    <section class="knowledge-overview case-directory" id="case-directory" aria-labelledby="case-directory-title">
+      <div class="knowledge-overview-heading">
+        <h2 id="case-directory-title">案例目录</h2>
+        <p>查找课堂讲过或引用过的作品、片段与资料。展开案例可回看它在哪些课里出现、每次讲了什么。</p>
+      </div>
+
+      <div class="case-directory-panel">
+        <div class="case-directory-toolbar">
+          <div class="control-group" role="group" aria-label="案例记录范围">
+            <button class="map-control" type="button" data-case-view="covered" aria-pressed="true" aria-controls="case-directory-results">已讲与引用</button>
+            <button class="map-control" type="button" data-case-view="pending" aria-pressed="false" aria-controls="case-directory-results">待补充</button>
+          </div>
+          <button class="case-directory-primary" type="button" id="case-entry-add" aria-controls="case-editor" aria-expanded="false">补录案例</button>
+        </div>
+
+        <p class="case-directory-feedback" id="case-directory-feedback" role="status"></p>
+        <section class="case-editor" id="case-editor" aria-labelledby="case-editor-title" hidden>
+          <h3 id="case-editor-title">补录案例</h3>
+          <form id="case-entry-form">
+            <div class="case-editor-fields">
+              <label for="case-entry-title">案例名称<input id="case-entry-title" name="title" required></label>
+              <label for="case-entry-status">状态
+                <select id="case-entry-status" name="status">
+                  <option value="pending">待补充</option>
+                  <option value="covered">已讲与引用</option>
+                </select>
+              </label>
+              <label for="case-entry-lesson">对应课次
+                <select id="case-entry-lesson" name="lesson">
+                  <option value="">暂不关联课次</option>
+                </select>
+              </label>
+            </div>
+            <label for="case-entry-note">片段或讲解重点<textarea id="case-entry-note" name="note" rows="3"></textarea></label>
+            <div class="case-editor-actions">
+              <button class="case-directory-primary" type="submit">保存</button>
+              <button class="map-control" type="button" id="case-entry-cancel">取消</button>
+              <button class="map-control case-editor-remove" type="button" id="case-entry-remove" hidden>移除补录</button>
+              <p>补录保存在当前浏览器。</p>
+            </div>
+          </form>
+        </section>
+
+        <div class="case-directory-query">
+          <label for="case-directory-search">搜索案例
+            <input id="case-directory-search" type="search" placeholder="片名、片段或讲解关键词">
+          </label>
+          <label for="case-directory-lesson">课次
+            <select id="case-directory-lesson"><option value="">全部课次</option></select>
+          </label>
+        </div>
+        <p class="case-directory-count" id="case-directory-count" role="status"></p>
+        <div id="case-directory-results"></div>
+      </div>
+    </section>
+
     <section class="archive-layout" id="course-directory" aria-label="课程复盘浏览区">
       <aside class="lesson-index" aria-label="课程目录">
         <p class="index-title">课程目录</p>
@@ -134,7 +191,7 @@
     <p>后续课次可继续追加，不改动既有记录。</p>
   </footer>
 
-  <script src="data.js?v=lessons-09-10"></script>
-  <script src="script.js?v=lessons-09-10"></script>
+  <script src="data.js?v=case-directory"></script>
+  <script src="script.js?v=case-directory"></script>
 </body>
 </html>
