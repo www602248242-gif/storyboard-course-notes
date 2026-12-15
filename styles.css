@@ -85,6 +85,82 @@ button { color: inherit; }
 .network-filter:hover, .network-filter:focus-visible, .lesson-filter:hover, .lesson-filter:focus-visible { border-color: var(--blue); color: var(--blue); }
 .network-filter.active, .lesson-filter.active { background: var(--ink); border-color: var(--ink); color: white; }
 
+.course-jumps { display: flex; flex-wrap: wrap; gap: 0 .55rem; }
+.map-controls, .map-view-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.map-controls { justify-content: space-between; gap: .65rem 1.5rem; margin: 1.8rem 0 .5rem; }
+.map-view-controls label { color: var(--muted); font-size: .86rem; font-weight: 750; }
+.map-control { border: 1px solid var(--line); background: var(--white); padding: .48rem .75rem; font: inherit; font-size: .9rem; color: var(--ink); cursor: pointer; }
+select.map-control { font-size: 1rem; }
+.map-control[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--white); }
+.map-control:hover { border-color: var(--blue); }
+.map-control:focus-visible, .map-unit summary:focus-visible,
+.lesson-network-section summary:focus-visible, .knowledge-concepts > summary:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.map-status { margin: .55rem 0 .9rem; color: var(--muted); font-size: .9rem; }
+.course-map { display: grid; gap: .5rem; }
+.map-unit { border: 1px solid var(--line); background: var(--white); min-width: 0; }
+.map-unit[hidden], .map-branch[hidden] { display: none; }
+.map-unit > summary {
+  display: grid;
+  grid-template-columns: 2.15rem minmax(0, 1fr) auto .75rem;
+  align-items: center;
+  gap: .65rem;
+  padding: .7rem 1rem;
+  list-style: none;
+  cursor: pointer;
+}
+.map-unit > summary::-webkit-details-marker { display: none; }
+.map-unit > summary::after {
+  content: "";
+  width: .5rem;
+  height: .5rem;
+  border: solid var(--blue);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  justify-self: center;
+}
+.map-unit[open] > summary::after { transform: translateY(.2rem) rotate(225deg); }
+.map-unit > summary:hover { background: #f8faff; }
+.map-unit-number { color: var(--blue); font-size: .85rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.map-unit-count { color: var(--muted); font-size: .82rem; }
+.map-unit-body { padding: .9rem 1rem 1rem; border-top: 1px solid var(--line); }
+.map-branches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+  align-items: start;
+  gap: .85rem;
+}
+.map-branch {
+  --branch-border: #a5baf0;
+  padding: .8rem;
+  min-width: 0;
+  border-top: 3px solid var(--blue);
+  background: #eff4ff;
+}
+.map-branch[data-map-branch="case"] { --branch-border: #d2b66d; border-color: #c39322; background: #fcf6e8; }
+.map-branch h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .65rem; margin: 0; font-size: 1rem; }
+.map-branch h3 span { color: var(--muted); font-size: .78rem; font-weight: 500; }
+.map-nodes { display: grid; gap: .35rem; margin: .6rem 0 0 .25rem; border-left: 1px solid var(--branch-border); padding: 0 0 0 .8rem; list-style: none; }
+.map-nodes > li { position: relative; min-width: 0; }
+.map-nodes > li::before { content: ""; position: absolute; top: 1.12rem; left: -.8rem; width: .8rem; border-top: 1px solid var(--branch-border); }
+.map-node { border: 1px solid var(--branch-border); background: var(--white); }
+.map-node summary { padding: .43rem .65rem; cursor: pointer; line-height: 1.5; overflow-wrap: anywhere; }
+.map-node summary::marker { color: var(--blue); font-size: .8em; }
+.map-node summary:hover, .map-node[open] > summary { background: #f8faff; color: var(--blue-dark); }
+.map-node-detail { padding: .55rem .65rem .7rem; border-top: 1px solid var(--line); font-size: .92rem; overflow-wrap: anywhere; }
+.map-node-detail p { margin: 0; }
+.map-node-detail .map-node-label { margin-bottom: .25rem; color: var(--blue-dark); font-size: .8rem; font-weight: 750; }
+.map-node-detail .activity-evidence { display: block; margin-top: .55rem; }
+.map-node-detail .case-link { display: inline-block; margin-top: .5rem; color: var(--blue-dark); }
+.map-note { margin: .4rem 0 0; color: var(--muted); font-size: .87rem; }
+.map-lesson-link { display: inline-block; margin-top: .75rem; color: var(--blue-dark); font-size: .9rem; text-underline-offset: .2em; }
+.knowledge-concepts { margin-top: 1rem; border: 1px solid var(--line); padding: .7rem .9rem; }
+.knowledge-concepts > summary { cursor: pointer; color: var(--blue-dark); font-weight: 750; }
+.knowledge-concepts[open] > summary { margin-bottom: .75rem; }
+.knowledge-concepts .network-controls { margin-top: .55rem; }
+
 .knowledge-shell { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 1rem; align-items: stretch; }
 .knowledge-canvas { min-width: 0; overflow-x: auto; overscroll-behavior-inline: contain; border: 1px solid var(--line); background-color: #fbfcfd; background-image: linear-gradient(rgba(33, 85, 205, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(33, 85, 205, .045) 1px, transparent 1px); background-size: 32px 32px; }
 .knowledge-stage { position: relative; min-width: 900px; height: var(--graph-height); overflow: hidden; }
@@ -152,7 +228,7 @@ button { color: inherit; }
 .route-item h3 { margin: 0; font-size: 1.12rem; }
 .route-item div p { margin: .35rem 0 0; color: var(--muted); }
 .course-jump { display: inline-flex; margin-top: .75rem; text-decoration: none; }
-#course-directory, #lesson-content { scroll-margin-top: 1rem; }
+#course-directory, #lesson-content, .lesson-heading { scroll-margin-top: 1rem; }
 .activity-section { padding-top: .9rem; }
 .activity-list .route-time { font-size: .875rem; }
 .activity-list .route-item:last-child { padding-bottom: .25rem; }
@@ -236,6 +312,10 @@ footer { width: min(calc(100% - 2rem), var(--max)); margin: 0 auto; padding: 1.5
   .hero-meta div + div { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
   .knowledge-overview { margin-top: 3rem; }
   .knowledge-overview-heading h2 { font-size: clamp(2rem, 10vw, 3.2rem); }
+  .map-unit > summary { grid-template-columns: 1.6rem minmax(0, 1fr) .75rem; gap: .15rem .65rem; padding: .65rem .8rem; }
+  .map-unit-count { grid-row: 2; grid-column: 2 / 4; }
+  .map-unit > summary::after { grid-row: 1; grid-column: 3; }
+  .map-unit-body { padding: .7rem; }
   .network-controls { justify-content: flex-start; }
   .control-group { width: 100%; }
   .knowledge-stage { min-width: 920px; }

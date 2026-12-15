@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="分镜头设计课程的实际授课记录、课堂复盘与下次调整方案">
   <title>分镜头设计 教学复盘档案</title>
-  <link rel="stylesheet" href="styles.css?v=lesson-09">
+  <link rel="stylesheet" href="styles.css?v=course-map">
 </head>
 <body>
   <a class="skip-link" href="#lesson-content">跳到课程内容</a>
@@ -26,7 +26,10 @@
         <p class="eyebrow">STORYBOARD COURSE NOTES</p>
         <h1 id="page-title">分镜头设计<br>教学复盘档案</h1>
         <p class="hero-intro">保存每次课实际发生的讲授路线、课堂练习与教师判断。它不是理想化教案，而是下一轮授课可以直接参照和继续修订的工作记录。</p>
-        <a class="quiet-button course-jump" href="#course-directory">查看各课课堂活动</a>
+        <div class="course-jumps">
+          <a class="quiet-button course-jump" href="#knowledge-overview">查看课程图谱</a>
+          <a class="quiet-button course-jump" href="#course-directory">查看各课课堂活动</a>
+        </div>
       </div>
       <div class="hero-visual" aria-label="由文本转化为分镜再进入课堂的示意图">
         <div class="visual-label">TEXT</div>
@@ -48,30 +51,49 @@
       <div class="knowledge-overview-heading">
         <div>
           <p class="eyebrow">COURSE KNOWLEDGE MAP</p>
-          <h2 id="knowledge-title">已经讲过的知识，如何连接成一张网</h2>
+          <h2 id="knowledge-title">课程知识图谱</h2>
         </div>
-        <p>从“用分镜讲故事”出发，查看概念、案例与课堂练习之间的关系。选择课次或节点类型，可以突出当前需要回看的部分。</p>
+        <p>展开课次可查找影片片段、教材、教程和课堂活动。点击条目可查看案例的讲解用途、活动步骤和课堂产出。</p>
       </div>
 
-      <div class="network-controls" aria-label="知识网络筛选">
-        <div class="control-group" aria-label="按节点类型筛选">
-          <span>节点</span>
-          <button class="network-filter active" type="button" data-network-filter="all">全部</button>
-          <button class="network-filter" type="button" data-network-filter="concept">概念</button>
-          <button class="network-filter" type="button" data-network-filter="case">案例</button>
-          <button class="network-filter" type="button" data-network-filter="practice">练习</button>
+      <div class="map-controls">
+        <div class="control-group" role="group" aria-label="按内容筛选">
+          <button class="map-control" type="button" data-map-filter="all" aria-pressed="true">全部</button>
+          <button class="map-control" type="button" data-map-filter="case" aria-pressed="false">案例与资源</button>
+          <button class="map-control" type="button" data-map-filter="activity" aria-pressed="false">课堂活动</button>
         </div>
-        <div class="control-group" id="lesson-filter-controls" aria-label="按课次筛选">
-          <span>课次</span>
-          <button class="lesson-filter active" type="button" data-lesson-filter="all">全部课次</button>
+        <div class="map-view-controls">
+          <label for="course-map-lesson">课次</label>
+          <select id="course-map-lesson" class="map-control">
+            <option value="all">全部课次</option>
+          </select>
+          <button class="map-control" id="course-map-toggle" type="button">展开全部课次</button>
         </div>
       </div>
+      <p id="course-map-status" class="map-status" role="status"></p>
+      <div class="course-map" id="course-map"></div>
 
-      <div class="knowledge-shell global-knowledge-shell">
-        <div class="knowledge-canvas" id="course-knowledge-graph" aria-label="分镜头设计课程知识网络图"></div>
-        <aside class="knowledge-detail" id="course-knowledge-detail" aria-live="polite"></aside>
-      </div>
-      <p class="network-hint">点击节点查看说明；在手机上可左右移动网络图。</p>
+      <details class="knowledge-concepts">
+        <summary>全课程核心概念关系图</summary>
+        <div class="network-controls">
+          <div class="control-group" role="group" aria-label="按节点类型筛选">
+            <span>节点</span>
+            <button class="network-filter active" type="button" data-network-filter="all" aria-pressed="true">全部</button>
+            <button class="network-filter" type="button" data-network-filter="concept" aria-pressed="false">概念</button>
+            <button class="network-filter" type="button" data-network-filter="case" aria-pressed="false">案例</button>
+            <button class="network-filter" type="button" data-network-filter="practice" aria-pressed="false">练习</button>
+          </div>
+          <div class="control-group" id="lesson-filter-controls" role="group" aria-label="按课次筛选">
+            <span>课次</span>
+            <button class="lesson-filter active" type="button" data-lesson-filter="all" aria-pressed="true">全部课次</button>
+          </div>
+        </div>
+        <div class="knowledge-shell global-knowledge-shell">
+          <div class="knowledge-canvas" id="course-knowledge-graph" aria-label="分镜头设计课程知识网络图"></div>
+          <aside class="knowledge-detail" id="course-knowledge-detail" aria-live="polite"></aside>
+        </div>
+        <p class="network-hint">点击节点查看说明；在手机上可左右移动网络图。</p>
+      </details>
     </section>
 
     <section class="archive-layout" id="course-directory" aria-label="课程复盘浏览区">
@@ -111,7 +133,7 @@
     <p>后续课次可继续追加，不改动既有记录。</p>
   </footer>
 
-  <script src="data.js?v=lesson-09"></script>
-  <script src="script.js?v=lesson-09"></script>
+  <script src="data.js?v=course-map"></script>
+  <script src="script.js?v=course-map"></script>
 </body>
 </html>

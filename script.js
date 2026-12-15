@@ -143,17 +143,124 @@
     </section>`;
   }
 
+  function renderCaseLink(item) {
+    return item.url ? `<a class="case-link" href="${escapeHtml(item.url)}">${escapeHtml(item.linkText)}</a>` : "";
+  }
+
+  function renderActivityDetails(activity) {
+    return `<p>${escapeHtml(activity.action)}</p>
+      ${activity.options ? renderList(activity.options, "activity-options") : ""}
+      <dl class="activity-evidence">
+        <dt>观察与产出</dt><dd>${escapeHtml(activity.evidence)}</dd>
+      </dl>`;
+  }
+
+  function renderMapNode(title, label, detail) {
+    return `<li><details class="map-node">
+      <summary>${escapeHtml(title)}</summary>
+      <div class="map-node-detail">
+        <p class="map-node-label">${escapeHtml(label)}</p>
+        ${detail}
+      </div>
+    </details></li>`;
+  }
+
+  function renderMapBranch(type, heading, nodes, note) {
+    return `<section class="map-branch" data-map-branch="${type}">
+      <h3>${heading} <span>${nodes.length} 项</span></h3>
+      ${note ? `<p class="map-note">${escapeHtml(note)}</p>` : ""}
+      ${nodes.length ? `<ul class="map-nodes" role="list">${nodes.join("")}</ul>` : ""}
+    </section>`;
+  }
+
+  function renderMapBranches(lesson) {
+    const cases = lesson.cases.map(item => renderMapNode(
+      item.name, item.label, `<p>${escapeHtml(item.note)}</p>${renderCaseLink(item)}`
+    ));
+    const activities = lesson.activities.map(activity => renderMapNode(
+      activity.title, activity.stage, renderActivityDetails(activity)
+    ));
+    return `<div class="map-branches">
+      ${renderMapBranch("case", "案例与资源", cases, lesson.caseNote)}
+      ${renderMapBranch("activity", "课堂活动", activities, lesson.activityNote)}
+    </div>`;
+  }
+
+  function initCourseMap() {
+    const tree = document.getElementById("course-map");
+    const lessonFilter = document.getElementById("course-map-lesson");
+    const toggle = document.getElementById("course-map-toggle");
+    const status = document.getElementById("course-map-status");
+    const typeButtons = [...document.querySelectorAll("[data-map-filter]")];
+    let filterType = "all";
+
+    lessonFilter.insertAdjacentHTML("beforeend", lessons.map(lesson =>
+      `<option value="${escapeHtml(lesson.id)}">${escapeHtml(lessonName(lesson.id))}</option>`
+    ).join(""));
+    tree.innerHTML = lessons.map((lesson, index) => `
+      <details class="map-unit" data-map-lesson="${escapeHtml(lesson.id)}"${index === 0 ? " open" : ""}>
+        <summary>
+          <span class="map-unit-number">${escapeHtml(lesson.number)}</span>
+          <strong>${escapeHtml(lesson.title)}</strong>
+          <span class="map-unit-count">${lesson.cases.length} 项案例与资源 · ${lesson.activities.length} 项活动</span>
+        </summary>
+        <div class="map-unit-body">
+          ${renderMapBranches(lesson)}
+          <a class="map-lesson-link" href="#${escapeHtml(lesson.id)}">查看${escapeHtml(lessonName(lesson.id))}正文</a>
+        </div>
+      </details>`).join("");
+
+    const units = [...tree.querySelectorAll("[data-map-lesson]")];
+    const branches = [...tree.querySelectorAll("[data-map-branch]")];
+
+    function updateToggle() {
+      toggle.textContent = units.every(unit => unit.open) ? "收起全部课次" : "展开全部课次";
+    }
+
+    function applyFilters() {
+      const filterLesson = lessonFilter.value;
+      const visibleLessons = lessons.filter(lesson => filterLesson === "all" || lesson.id === filterLesson);
+      units.forEach(unit => {
+        unit.hidden = filterLesson !== "all" && unit.dataset.mapLesson !== filterLesson;
+        if (filterLesson !== "all" && !unit.hidden) unit.open = true;
+      });
+      branches.forEach(branch => {
+        branch.hidden = filterType !== "all" && branch.dataset.mapBranch !== filterType;
+      });
+      const caseCount = visibleLessons.reduce((total, lesson) => total + lesson.cases.length, 0);
+      const activityCount = visibleLessons.reduce((total, lesson) => total + lesson.activities.length, 0);
+      const totals = [];
+      if (filterType !== "activity") totals.push(`${caseCount} 项案例与资源`);
+      if (filterType !== "case") totals.push(`${activityCount} 项课堂活动`);
+      status.textContent = [`${visibleLessons.length} 次课`, ...totals].join(" · ");
+      toggle.hidden = filterLesson !== "all";
+      updateToggle();
+    }
+
+    typeButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        filterType = button.dataset.mapFilter;
+        typeButtons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+        applyFilters();
+      });
+    });
+    lessonFilter.addEventListener("change", applyFilters);
+    units.forEach(unit => unit.addEventListener("toggle", updateToggle));
+    toggle.addEventListener("click", () => {
+      const open = units.some(unit => !unit.open);
+      units.forEach(unit => { unit.open = open; });
+      updateToggle();
+    });
+    applyFilters();
+  }
+
   function renderActivities(lesson) {
     const items = lesson.activities.map(activity => `
       <li class="route-item">
         <p class="route-time">${escapeHtml(activity.stage)}</p>
         <div>
           <h3>${escapeHtml(activity.title)}</h3>
-          <p>${escapeHtml(activity.action)}</p>
-          ${activity.options ? renderList(activity.options, "activity-options") : ""}
-          <dl class="activity-evidence">
-            <dt>观察与产出</dt><dd>${escapeHtml(activity.evidence)}</dd>
-          </dl>
+          ${renderActivityDetails(activity)}
         </div>
       </li>`).join("");
     return `<section class="content-section activity-section" aria-labelledby="activities-title">
@@ -175,11 +282,11 @@
         <p>${escapeHtml(item.label)}</p>
         <h3>${escapeHtml(item.name)}</h3>
         <span>${escapeHtml(item.note)}</span>
-        ${item.url ? `<a class="case-link" href="${escapeHtml(item.url)}">${escapeHtml(item.linkText)}</a>` : ""}
+        ${renderCaseLink(item)}
       </article>`).join("");
 
     content.innerHTML = `
-      <header class="lesson-heading">
+      <header class="lesson-heading" id="${escapeHtml(lesson.id)}">
         <div class="lesson-number">${escapeHtml(lesson.number)}</div>
         <div>
           <p class="eyebrow">${escapeHtml(lesson.subtitle)}</p>
@@ -197,13 +304,16 @@
       ${renderActivities(lesson)}
 
       <section class="content-section lesson-network-section" aria-labelledby="lesson-network-title">
-        <div class="section-heading"><p>KNOWLEDGE NETWORK</p><h2 id="lesson-network-title">本课知识网络</h2></div>
-        <p class="section-intro">从核心问题出发，查看概念、影片案例、课堂方法与学生练习之间的连接。</p>
-        <div class="knowledge-shell lesson-knowledge-shell">
-          <div class="knowledge-canvas" id="lesson-knowledge-graph" aria-label="${escapeHtml(lesson.title)}知识网络图"></div>
-          <aside class="knowledge-detail" id="lesson-knowledge-detail" aria-live="polite"></aside>
-        </div>
-        <p class="network-hint">点击节点查看说明；在手机上可左右移动网络图。</p>
+        <div class="section-heading"><p>KNOWLEDGE MAP</p><h2 id="lesson-network-title">本课知识图谱</h2></div>
+        ${renderMapBranches(lesson)}
+        ${knowledge.lessons?.[lesson.id] ? `<details class="knowledge-concepts">
+          <summary>本课核心概念关系图</summary>
+          <div class="knowledge-shell lesson-knowledge-shell">
+            <div class="knowledge-canvas" id="lesson-knowledge-graph" aria-label="${escapeHtml(lesson.title)}知识网络图"></div>
+            <aside class="knowledge-detail" id="lesson-knowledge-detail" aria-live="polite"></aside>
+          </div>
+          <p class="network-hint">点击节点查看说明；在手机上可左右移动网络图。</p>
+        </details>` : ""}
       </section>
 
       <section class="content-section">
@@ -286,6 +396,7 @@
     filterButton.className = "lesson-filter";
     filterButton.type = "button";
     filterButton.dataset.lessonFilter = lesson.id;
+    filterButton.setAttribute("aria-pressed", "false");
     filterButton.textContent = lessonName(lesson.id);
     lessonFilterControls?.appendChild(filterButton);
   });
@@ -304,26 +415,41 @@
 
   let networkTypeFilter = "all";
   let networkLessonFilter = "all";
+  initCourseMap();
   const courseGraphApi = renderKnowledgeGraph(courseGraphContainer, courseGraphDetail, knowledge.global, { showLessonMeta: true });
 
-  document.querySelectorAll(".network-filter").forEach(button => {
+  const networkFilters = document.querySelectorAll(".network-filter");
+  networkFilters.forEach(button => {
     button.addEventListener("click", () => {
       networkTypeFilter = button.dataset.networkFilter;
-      document.querySelectorAll(".network-filter").forEach(item => item.classList.toggle("active", item === button));
+      networkFilters.forEach(item => {
+        item.classList.toggle("active", item === button);
+        item.setAttribute("aria-pressed", String(item === button));
+      });
       courseGraphApi?.applyFilters(networkTypeFilter, networkLessonFilter);
     });
   });
 
-  document.querySelectorAll(".lesson-filter").forEach(button => {
+  const lessonFilters = document.querySelectorAll(".lesson-filter");
+  lessonFilters.forEach(button => {
     button.addEventListener("click", () => {
       networkLessonFilter = button.dataset.lessonFilter;
-      document.querySelectorAll(".lesson-filter").forEach(item => item.classList.toggle("active", item === button));
+      lessonFilters.forEach(item => {
+        item.classList.toggle("active", item === button);
+        item.setAttribute("aria-pressed", String(item === button));
+      });
       courseGraphApi?.applyFilters(networkTypeFilter, networkLessonFilter);
     });
   });
 
-  const initialId = window.location.hash.replace("#", "");
-  const linkedLesson = lessons.find(lesson => lesson.id === initialId);
-  setActiveLesson(linkedLesson?.id || lessons[0]?.id, false);
-  if (linkedLesson) window.requestAnimationFrame(() => content.scrollIntoView({ block: "start" }));
+  function selectLinkedLesson() {
+    const id = window.location.hash.slice(1);
+    if (!lessons.some(lesson => lesson.id === id)) return false;
+    setActiveLesson(id, false);
+    window.requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: "start" }));
+    return true;
+  }
+
+  window.addEventListener("hashchange", selectLinkedLesson);
+  if (!selectLinkedLesson()) setActiveLesson(lessons[0]?.id, false);
 })();
