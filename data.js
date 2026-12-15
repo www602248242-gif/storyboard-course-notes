@@ -534,11 +534,68 @@ window.COURSE_LESSONS = [
   {
     id: "lesson-09",
     number: "09",
+    title: "人物出场分镜设计",
+    subtitle: "从环境、行动与关系建立人物的第一印象",
+    duration: "案例与练习",
+    focus: "观众第一次看见一个角色时，先从什么线索认识他？哪些信息可以留到后面的镜头揭示？",
+    summary: "第九次课以五部影片的开头为例，分析三种人物出场的设计路径。《德州巴黎》和《西西里的美丽传说》用环境建立人物印象与悬念，《社交网络》和《银翼杀手2049》用人物的行动及反应塑造性格，《东京教父》借多人互动建立角色关系。最后，学生用少量镜头设计一个「霸道总裁」的出场。",
+    route: [
+      { time: "环境 · 反差", title: "《德州巴黎》怎样拍出一个谜一样的男人", text: "逐镜观察从荒漠航拍、老鹰到大远景中出现的男人。把人物的穿着与所处环境放在一起看，讨论这种反差怎样让观众想知道他的来处、去向以及此时出现在这里的原因。" },
+      { time: "环境 · 信息揭示", title: "《西西里的美丽传说》怎样延迟女主角的正脸", text: "从战时公共场面切入，跟随骑新自行车的男孩到海边与同伴会合。同伴烧蚂蚁的场面与女主角穿衣的局部特写穿插出现，女主角的正脸留到后面。课堂讨论这种交错怎样营造神秘感，以及周遭环境与人物的反差如何为她的命运埋下伏笔。" },
+      { time: "行动 · 对话", title: "《社交网络》怎样在餐厅对话中塑造男主角", text: "拉片观察男主角与女友在餐厅的快速交谈，辨认正反打与内、外反拍的机位变化。把交谈的节奏和女友最后愤然离席放在一起看，讨论这些行为如何显出男主角的聪明、自负与对他人感受的忽视。" },
+      { time: "行动 · 两种呈现", title: "对读教材分镜与《银翼杀手2049》里 K 的出场", text: "将课堂展示的教材分镜与成片片段并读。从人物的情感距离入手，比较教材分镜营造的冷硬感和成片中 K 出场时流露的人性温度。" },
+      { time: "关系 · 群像", title: "《东京教父》怎样让观众认识三位主角", text: "逐镜观察片头出场段落，从互动中辨认三位角色各自的处境、性格与彼此关系，看镜头怎样分配人物信息。" },
+      { time: "课堂练习", title: "用少量镜头设计「霸道总裁」的出场", text: "把案例中用到的环境、行动与关系转为自己的出场方案。先想观众第一次见到角色时要读出什么，再选择适合的入场方式并画成分镜。" }
+    ],
+    activities: [
+      { stage: "环境拉片", title: "找出《德州巴黎》中服装与环境的反差", action: "按出场顺序看荒漠、老鹰和人物，指出哪一帧让角色与环境之间的反差变得可见。", evidence: "能从具体画面说出一个由反差引发的人物疑问。" },
+      { stage: "镜头顺序分析", title: "追踪女主角何时露出正脸", action: "观察《西西里的美丽传说》如何交错男孩、同伴与女主角穿衣的局部镜头，找到第一次看清女主脸部的时机。", evidence: "能说出影片先给了哪些信息，以及推迟露面怎样影响期待。" },
+      { stage: "行动拉片", title: "从《社交网络》的快节奏对话读性格", action: "辨认餐厅里的反打机位、说话方式、听者反应与离席动作，比较两人在这场对话中的状态。", evidence: "能用一句话或一次反应支持自己对男主角第一印象的判断。" },
+      { stage: "教材与原片对照", title: "比较 K 出场的两种人物印象", action: "对照课堂使用的教材分镜和《银翼杀手2049》的成片开头，比较哪些镜头让人物显得疏离，哪些细节让观众感到人性温度。", evidence: "指出一处具体差异，说明它怎样改变观众对人物的感受。" },
+      { stage: "关系拉片", title: "从《东京教父》片头辨认三人关系", action: "随着镜头顺序记录三位主角怎样进入场面、如何回应彼此，再从互动推断他们的背景与性格。", evidence: "找出一个同时交代人物特点与关系的镜头或镜头组合。" },
+      { stage: "分镜绘制", title: "为「霸道总裁」设计出场", action: "先确定想给观众的第一印象，再从环境、行动或关系入手安排少量镜头。想清楚角色何时被看见、观众何时读懂他的身份或处境。", evidence: "一组简短的出场分镜。能指出其中最能建立人物第一印象的镜头。" }
+    ],
+    principles: [
+      "先决定观众需要多早认出人物、知道哪些信息，再安排环境镜头、局部特写与正面揭示的顺序。",
+      "环境与人物的反差可以带出身份疑问。角色说话和回应他人的方式也能显露性格。",
+      "多人出场时，互动能同时揭示角色各自的特点与彼此的关系。"
+    ],
+    cases: [
+      { label: "环境 · 荒漠与人物反差", name: "《德州巴黎》男主角荒漠出场", note: "从航拍、老鹰与大远景中的人物读环境，再观察穿着与荒野的反差如何让观众追问角色的来处与去向。" },
+      { label: "环境 · 延迟正面揭示", name: "《西西里的美丽传说》女主角出场", note: "战时背景、男孩骑车赴海边、同伴的举动与女主穿衣的特写交错出现。对照正脸出现前后观众掌握的信息。" },
+      { label: "行动 · 对话节奏与反应", name: "《社交网络》餐厅开场", note: "通过快速对话、反打机位和女友最后离席，观察言语与行动怎样带出男主角的性格。" },
+      { label: "行动 · 成片中的人物气质", name: "《银翼杀手2049》K 的出场", note: "观察成片如何在角色初次出现时给观众留下有人性温度的印象，再与课堂使用的分镜材料对照。" },
+      { label: "教材材料 · 分镜与成片对读", name: "《电影镜头设计》25 周年纪念版分镜示例", note: "课程使用后浪出品的《电影镜头设计：从构思到银幕》中的分镜材料。课堂对照的重点是不同镜头处理怎样改变观众对 K 的第一印象。" },
+      { label: "关系 · 多人物出场", name: "《东京教父》片头三位主角", note: "通过三个角色的初次亮相与互动，辨认谁和谁是什么关系，并逐步认识各自的性格和处境。" }
+    ],
+    practice: {
+      title: "「霸道总裁」人物出场分镜",
+      text: "用少量镜头把自己设想的角色带入故事。选择环境、行动或人物关系作为主要线索，安排观众在出场时先看到什么、接着知道什么。",
+      output: "一组人物出场分镜草图"
+    },
+    worked: [
+      "用环境、行动与关系对照五部影片，使学生能看见不同的出场路径。",
+      "从看片分析进入简短绘制，练习的判断集中在人物第一次被看见时观众能读出什么。"
+    ],
+    issues: [
+      "学生草图及课堂讲评情况待补记。"
+    ],
+    next: [],
+    questions: [
+      "观众第一次看见角色时，你希望他们先读出哪一项信息？",
+      "如果推迟让观众看清正脸，可以先用哪些可见的线索介绍人物？",
+      "一段对话或一个反应怎样同时交代性格与关系？",
+      "你的出场分镜里，哪一个镜头最能建立角色的第一印象？"
+    ]
+  },
+  {
+    id: "lesson-10",
+    number: "10",
     title: "静态构图与叙事",
     subtitle: "从影片画面分析到三词构图练习",
     duration: "四课时",
     focus: "怎样通过主体位置、空间层次与光色安排，让观众看懂人物关系，感受到画面的情绪？",
-    summary: "第九次课围绕静态构图展开。先比较《银翼杀手2049》和《法兰西特派》的风格化画面，再用《山河故人》和《一一》的生活场景讨论人物与环境如何被组织进画面。第三课时观看 StudioBinder 的分镜构图教程，随后开展抽卡练习，每人绘制三个构图方案并借助 AI 完善画面。第四课时集中点评学生作品。",
+    summary: "第十次课围绕静态构图展开。先比较《银翼杀手2049》和《法兰西特派》的风格化画面，再用《山河故人》和《一一》的生活场景讨论人物与环境如何被组织进画面。第三课时观看 StudioBinder 的分镜构图教程，随后开展抽卡练习，每人绘制三个构图方案并借助 AI 完善画面。第四课时集中点评学生作品。",
     route: [
       { time: "第一课时 · 复习与导入", title: "从《银翼杀手2049》进入静态构图", text: "先问学生知道哪些构图方式，再结合维伦纽瓦影片的静帧和片段，观察中心、对称和框架式构图，以及光影、纹理和比例形成的视觉秩序。课堂把古典绘画式的结构与纪念碑般的尺度作为观察线索，讨论它们怎样参与表达未来感和压迫感。" },
       { time: "第一课时 · 构图方法", title: "《法兰西特派》的对称、纵深与色彩", text: "以韦斯·安德森的画面为例，观察对称构图中前、中、后景怎样分层，人物调度和色彩怎样安排视线。由此梳理虚实空间、纵深、对称与平衡、景别与角度、形状和纹理，并把单帧判断放回前后镜头的组接中。" },
@@ -603,14 +660,14 @@ window.COURSE_KNOWLEDGE = {
     practice: "学生练习"
   },
   global: {
-    height: 1520,
+    height: 1780,
     nodes: [
-      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 5.2, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-07", "lesson-08", "lesson-09"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
+      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 5.2, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-07", "lesson-08", "lesson-09", "lesson-10"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
 
       { id: "intent", label: "表达意图", type: "concept", x: 12, y: 18.4, lessons: ["lesson-01"], description: "先明确作品想表达什么，以及希望观众获得什么感受。" },
-      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-07", "lesson-08", "lesson-09"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
-      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-09"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
-      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-08", "lesson-09"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
+      { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-07", "lesson-08", "lesson-09", "lesson-10"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
+      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-09", "lesson-10"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
+      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-08", "lesson-09", "lesson-10"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
 
       { id: "theme", label: "主题", type: "concept", x: 7, y: 31.7, lessons: ["lesson-01"], description: "故事最想讨论的经验、处境或问题，是后续选择场景与镜头的依据。" },
       { id: "emotion", label: "观众情绪", type: "concept", x: 17, y: 31.7, lessons: ["lesson-01"], description: "明确希望观众在整体叙述或具体场景中感受到什么。" },
@@ -628,18 +685,18 @@ window.COURSE_KNOWLEDGE = {
       { id: "camera-position", label: "机位", type: "concept", x: 65, y: 44.2, lessons: ["lesson-01", "lesson-02"], description: "摄影机在空间中的具体位置，决定观众从哪里理解人物、事件与空间。" },
       { id: "blocking", label: "演员与车辆调度", type: "concept", x: 60, y: 56, lessons: ["lesson-02", "lesson-04"], description: "人物、车辆和摄影机在空间中的位置与运动共同构成场面调度。" },
 
-      { id: "breakdown", label: "逐镜头拉片", type: "method", x: 81, y: 31.7, lessons: ["lesson-02", "lesson-06"], description: "逐个镜头暂停、记录与判断，观察每次变化如何推动信息和关系。" },
+      { id: "breakdown", label: "逐镜头拉片", type: "method", x: 81, y: 31.7, lessons: ["lesson-02", "lesson-06", "lesson-09"], description: "逐个镜头暂停、记录与判断，观察每次变化如何推动信息和关系。" },
       { id: "camera-map", label: "机位图", type: "method", x: 92, y: 31.7, lessons: ["lesson-01", "lesson-02"], description: "用平面图记录摄影机、人物和空间关系，使调度分析变得可见。" },
       { id: "self-check", label: "作品自查", type: "method", x: 81, y: 44.2, lessons: ["lesson-02"], description: "用新知识回看旧作品，检查景别、角度、运动、调度与叙事作用。" },
-      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 44.2, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-09"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
+      { id: "class-critique", label: "课堂讲评", type: "method", x: 92, y: 44.2, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-10"], description: "根据表达、情绪、人物关系、镜头必要性和信息取舍讨论学生作品。" },
 
       { id: "character-relations", label: "人物关系与权力", type: "concept", x: 29, y: 55.3, lessons: ["lesson-03"], description: "通过位置、距离、视线、景别和角度，让人物性格及权力差异进入画面。" },
-      { id: "shot-purpose", label: "镜头目的性", type: "concept", x: 45, y: 55.3, lessons: ["lesson-03", "lesson-05", "lesson-09"], description: "每一个镜头都应承担清楚的信息、情绪、人物或关系功能。" },
+      { id: "shot-purpose", label: "镜头目的性", type: "concept", x: 45, y: 55.3, lessons: ["lesson-03", "lesson-05", "lesson-09", "lesson-10"], description: "每一个镜头都应承担清楚的信息、情绪、人物或关系功能。" },
       { id: "aspect-ratio", label: "画幅比例", type: "concept", x: 64, y: 55.3, lessons: ["lesson-03"], description: "画幅既是统一的制作制式，也会改变空间感、人物处境和观看方式。" },
       { id: "shot-economy", label: "镜头经济性", type: "concept", x: 80, y: 55.3, lessons: ["lesson-03"], description: "用必要且克制的镜头完成叙事，减少无效设计和不必要的制作成本。" },
       { id: "scheme-comparison", label: "剧本分镜成片比较", type: "method", x: 92, y: 55.3, lessons: ["lesson-03", "lesson-05"], description: "连续比较文字剧本、学生方案、导演分镜与成片，追踪视觉判断如何形成。" },
 
-      { id: "case-yi-yi", label: "《一一》", type: "case", x: 8, y: 61.2, lessons: ["lesson-01", "lesson-09"], description: "用于观察导演如何预先设计机位、人物和空间关系。" },
+      { id: "case-yi-yi", label: "《一一》", type: "case", x: 8, y: 61.2, lessons: ["lesson-01", "lesson-10"], description: "用于观察导演如何预先设计机位、人物和空间关系。" },
       { id: "case-ran", label: "《乱》", type: "case", x: 22, y: 61.2, lessons: ["lesson-01"], description: "用于观察分镜中的色彩、构图和人物运动如何进入最终影像。" },
       { id: "case-parasite", label: "《寄生虫》", type: "case", x: 36, y: 61.2, lessons: ["lesson-02", "lesson-03"], description: "从人物性格注解进一步进入第133至134场，比较文字剧本、导演分镜与最终成片。" },
       { id: "case-paths", label: "《光荣之路》", type: "case", x: 50, y: 61.2, lessons: ["lesson-02"], description: "通过庭审戏分析固定空间中的机位变化、演员调度与权力关系。" },
@@ -657,14 +714,19 @@ window.COURSE_KNOWLEDGE = {
       { id: "character-design", label: "人物造型", type: "concept", x: 37, y: 79.2, lessons: ["lesson-07"], description: "从衣着、妆发、体态和道具读身份、生活与角色成长。" },
       { id: "space-design", label: "房间的生活痕迹", type: "concept", x: 60, y: 79.2, lessons: ["lesson-08"], description: "通过空间布局、物品位置和使用线索表现居住者。" },
       { id: "subjective-space", label: "角色的主观空间", type: "concept", x: 83, y: 79.2, lessons: ["lesson-08"], description: "用视点、情绪和处境改变同一空间在叙事中的呈现。" },
-      { id: "case-eeaao", label: "Evelyn 的造型", type: "case", x: 15, y: 88.4, lessons: ["lesson-07"], description: "从《瞬息全宇宙》片头辨认人物，可用服装设计师的访谈回看造型依据。" },
-      { id: "practice-ai-character", label: "AI 造型改造", type: "practice", x: 37, y: 88.4, lessons: ["lesson-07"], description: "按新的角色处境调整造型，在云班课分享并比较线索。" },
-      { id: "practice-room-plan", label: "房间平面图", type: "practice", x: 60, y: 88.4, lessons: ["lesson-08"], description: "从自己的房间出发，标注物品的位置和来历。" },
-      { id: "practice-room-view", label: "2.5D 房间还原", type: "practice", x: 83, y: 88.4, lessons: ["lesson-08"], description: "将 AI 生成视图与实际房间对照，检查平面图和语言描述。" },
-      { id: "static-composition", label: "静态构图", type: "concept", x: 15, y: 96, lessons: ["lesson-09"], description: "用位置、虚实、纵深、色彩和光影组织画面信息与情绪。" },
-      { id: "case-style-composition", label: "风格化与生活场景", type: "case", x: 37, y: 96, lessons: ["lesson-09"], description: "比较四部影片怎样用构图呈现空间、人物关系与氛围。" },
-      { id: "studiobinder-composition", label: "StudioBinder 构图教程", type: "method", x: 60, y: 96, lessons: ["lesson-09"], description: "第 11 集讨论电影构图与取景，用画面元素组织叙事。" },
-      { id: "practice-card-composition", label: "三词抽卡构图", type: "practice", x: 83, y: 96, lessons: ["lesson-09"], description: "用两个意象和一个风格或情绪词画三种构图，随后用 AI 辅助完善并参与讲评。" }
+      { id: "case-eeaao", label: "Evelyn 的造型", type: "case", x: 15, y: 85.4, lessons: ["lesson-07"], description: "从《瞬息全宇宙》片头辨认人物，可用服装设计师的访谈回看造型依据。" },
+      { id: "practice-ai-character", label: "AI 造型改造", type: "practice", x: 37, y: 85.4, lessons: ["lesson-07"], description: "按新的角色处境调整造型，在云班课分享并比较线索。" },
+      { id: "practice-room-plan", label: "房间平面图", type: "practice", x: 60, y: 85.4, lessons: ["lesson-08"], description: "从自己的房间出发，标注物品的位置和来历。" },
+      { id: "practice-room-view", label: "2.5D 房间还原", type: "practice", x: 83, y: 85.4, lessons: ["lesson-08"], description: "将 AI 生成视图与实际房间对照，检查平面图和语言描述。" },
+      { id: "character-entrance", label: "人物出场与第一印象", type: "concept", x: 50, y: 89.4, lessons: ["lesson-09"], description: "安排观众初见角色时先看到什么，以及何时得到进一步的信息。" },
+      { id: "entrance-environment", label: "由环境认识角色", type: "concept", x: 14, y: 93.2, lessons: ["lesson-09"], description: "通过《德州巴黎》和《西西里的美丽传说》观察环境反差与有意延迟的出场信息。" },
+      { id: "entrance-action", label: "由行动认识角色", type: "concept", x: 38, y: 93.2, lessons: ["lesson-09"], description: "用《社交网络》和《银翼杀手2049》观察对话、反应和行动如何塑造性格。" },
+      { id: "entrance-relations", label: "由关系认识角色", type: "concept", x: 62, y: 93.2, lessons: ["lesson-09"], description: "用《东京教父》开头观察三人互动怎样同时介绍个体和彼此的关系。" },
+      { id: "practice-entrance", label: "「霸道总裁」出场", type: "practice", x: 86, y: 93.2, lessons: ["lesson-09"], description: "用少量镜头把预想的人物第一印象转为可见的出场分镜。" },
+      { id: "static-composition", label: "静态构图", type: "concept", x: 15, y: 97.2, lessons: ["lesson-10"], description: "用位置、虚实、纵深、色彩和光影组织画面信息与情绪。" },
+      { id: "case-style-composition", label: "风格化与生活场景", type: "case", x: 37, y: 97.2, lessons: ["lesson-10"], description: "比较四部影片怎样用构图呈现空间、人物关系与氛围。" },
+      { id: "studiobinder-composition", label: "StudioBinder 构图教程", type: "method", x: 60, y: 97.2, lessons: ["lesson-10"], description: "第 11 集讨论电影构图与取景，用画面元素组织叙事。" },
+      { id: "practice-card-composition", label: "三词抽卡构图", type: "practice", x: 83, y: 97.2, lessons: ["lesson-10"], description: "用两个意象和一个风格或情绪词画三种构图，随后用 AI 辅助完善并参与讲评。" }
     ],
     edges: [
       ["storytelling", "intent"], ["storytelling", "translation"], ["storytelling", "shot-organization"], ["storytelling", "analysis"],
@@ -685,6 +747,9 @@ window.COURSE_KNOWLEDGE = {
       ["character-design", "case-eeaao"], ["case-eeaao", "practice-ai-character"],
       ["translation", "space-design"], ["space-design", "subjective-space"],
       ["space-design", "practice-room-plan"], ["practice-room-plan", "practice-room-view"],
+      ["shot-organization", "character-entrance"], ["character-entrance", "entrance-environment"],
+      ["character-entrance", "entrance-action"], ["character-entrance", "entrance-relations"],
+      ["character-entrance", "practice-entrance"],
       ["shot-organization", "static-composition"], ["static-composition", "case-style-composition"],
       ["static-composition", "studiobinder-composition"], ["studiobinder-composition", "practice-card-composition"],
       ["class-critique", "practice-card-composition"]
@@ -843,21 +908,44 @@ window.COURSE_KNOWLEDGE = {
       ]
     },
     "lesson-09": {
-      height: 510,
+      height: 610,
       nodes: [
-        { id: "l9-core", label: "静态构图与叙事", type: "core", x: 50, y: 9, description: "安排画面元素与视线，让观众感知人物、空间和情绪。" },
-        { id: "l9-style", label: "风格化构图", type: "case", x: 17, y: 31, description: "分析《银翼杀手2049》和《法兰西特派》的对称、秩序、纵深与色彩。" },
-        { id: "l9-life", label: "生活场景构图", type: "case", x: 48, y: 31, description: "从《山河故人》和《一一》观察场景怎样交代处境和人物关系。" },
-        { id: "l9-tutorial", label: "StudioBinder 第 11 集", type: "method", x: 81, y: 31, description: "观看分镜构图与取景教程，把画面元素和叙事作用联系起来。" },
-        { id: "l9-form", label: "位置、空间与光色", type: "concept", x: 32, y: 57, description: "观察视觉重点、虚实、纵深、平衡、纹理和影调。" },
-        { id: "l9-cards", label: "两意象加一词", type: "practice", x: 81, y: 57, description: "抽取两张意象卡和一张风格或情绪卡，构思同一题目的三个版本。" },
-        { id: "l9-compare", label: "草图与完成图讲评", type: "method", x: 33, y: 84, description: "比较画面关系，检验三个构图能否传达抽到的情绪或风格。" },
-        { id: "l9-draw", label: "三稿与 AI 完善", type: "practice", x: 73, y: 84, description: "每人先绘制三个构图，再借助 AI 完善画面。" }
+        { id: "l9-core", label: "人物出场与第一印象", type: "core", x: 50, y: 9, description: "决定角色如何进入画面，以及观众在什么时机获知身份、性格和关系。" },
+        { id: "l9-environment", label: "环境与揭示时机", type: "concept", x: 20, y: 28, description: "借助空间反差与局部镜头安排，组织观众的疑问和期待。" },
+        { id: "l9-action", label: "行动与反应", type: "concept", x: 56, y: 28, description: "观察角色怎样说话、行动、听与回应，让性格从细节中被看见。" },
+        { id: "l9-relations", label: "群像与人物关系", type: "concept", x: 85, y: 28, description: "通过多人空间和互动同时交代个体特点、彼此关系。" },
+        { id: "l9-paris", label: "《德州巴黎》", type: "case", x: 10, y: 51, description: "人物衣着与荒漠空间形成反差，留下关于身份与去向的疑问。" },
+        { id: "l9-malena", label: "《西西里的美丽传说》", type: "case", x: 30, y: 51, description: "战时环境与穿衣特写相互穿插，将女主角正脸的揭示放到后面。" },
+        { id: "l9-network", label: "《社交网络》", type: "case", x: 50, y: 51, description: "餐厅里的快速对话和听者反应让观众初步认识男主角。" },
+        { id: "l9-blade-runner", label: "《银翼杀手2049》K 的出场", type: "case", x: 70, y: 51, description: "观察 K 的举止与反应怎样给角色留下有人性温度的第一印象。" },
+        { id: "l9-tokyo", label: "《东京教父》", type: "case", x: 90, y: 51, description: "通过片头三位主角的互动认识人物性格、处境与关系。" },
+        { id: "l9-textbook", label: "教材分镜与成片对读", type: "method", x: 70, y: 68, description: "对照课堂展示的《电影镜头设计》分镜与 K 的成片片段。" },
+        { id: "l9-practice", label: "「霸道总裁」出场", type: "practice", x: 50, y: 87, description: "选择一条主要线索，用少量画格具体表现角色的第一印象。" }
       ],
       edges: [
-        ["l9-core", "l9-style"], ["l9-core", "l9-life"], ["l9-core", "l9-tutorial"],
-        ["l9-style", "l9-form"], ["l9-life", "l9-form"], ["l9-tutorial", "l9-cards"],
-        ["l9-form", "l9-compare"], ["l9-cards", "l9-draw"], ["l9-draw", "l9-compare"]
+        ["l9-core", "l9-environment"], ["l9-core", "l9-action"], ["l9-core", "l9-relations"],
+        ["l9-environment", "l9-paris"], ["l9-environment", "l9-malena"],
+        ["l9-action", "l9-network"], ["l9-action", "l9-blade-runner"], ["l9-blade-runner", "l9-textbook"],
+        ["l9-relations", "l9-tokyo"], ["l9-paris", "l9-practice"], ["l9-network", "l9-practice"],
+        ["l9-textbook", "l9-practice"], ["l9-tokyo", "l9-practice"]
+      ]
+    },
+    "lesson-10": {
+      height: 510,
+      nodes: [
+        { id: "l10-core", label: "静态构图与叙事", type: "core", x: 50, y: 9, description: "安排画面元素与视线，让观众感知人物、空间和情绪。" },
+        { id: "l10-style", label: "风格化构图", type: "case", x: 17, y: 31, description: "分析《银翼杀手2049》和《法兰西特派》的对称、秩序、纵深与色彩。" },
+        { id: "l10-life", label: "生活场景构图", type: "case", x: 48, y: 31, description: "从《山河故人》和《一一》观察场景怎样交代处境和人物关系。" },
+        { id: "l10-tutorial", label: "StudioBinder 第 11 集", type: "method", x: 81, y: 31, description: "观看分镜构图与取景教程，把画面元素和叙事作用联系起来。" },
+        { id: "l10-form", label: "位置、空间与光色", type: "concept", x: 32, y: 57, description: "观察视觉重点、虚实、纵深、平衡、纹理和影调。" },
+        { id: "l10-cards", label: "两意象加一词", type: "practice", x: 81, y: 57, description: "抽取两张意象卡和一张风格或情绪卡，构思同一题目的三个版本。" },
+        { id: "l10-compare", label: "草图与完成图讲评", type: "method", x: 33, y: 84, description: "比较画面关系，检验三个构图能否传达抽到的情绪或风格。" },
+        { id: "l10-draw", label: "三稿与 AI 完善", type: "practice", x: 73, y: 84, description: "每人先绘制三个构图，再借助 AI 完善画面。" }
+      ],
+      edges: [
+        ["l10-core", "l10-style"], ["l10-core", "l10-life"], ["l10-core", "l10-tutorial"],
+        ["l10-style", "l10-form"], ["l10-life", "l10-form"], ["l10-tutorial", "l10-cards"],
+        ["l10-form", "l10-compare"], ["l10-cards", "l10-draw"], ["l10-draw", "l10-compare"]
       ]
     }
   }
