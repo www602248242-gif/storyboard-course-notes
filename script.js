@@ -36,7 +36,8 @@
       "05": "第五次课",
       "06": "第六次课",
       "07": "第七次课",
-      "08": "第八次课"
+      "08": "第八次课",
+      "09": "第九次课"
     };
     return labels[lesson.number] || `第${Number(lesson.number)}次课`;
   }
@@ -174,6 +175,7 @@
         <p>${escapeHtml(item.label)}</p>
         <h3>${escapeHtml(item.name)}</h3>
         <span>${escapeHtml(item.note)}</span>
+        ${item.url ? `<a class="case-link" href="${escapeHtml(item.url)}">${escapeHtml(item.linkText)}</a>` : ""}
       </article>`).join("");
 
     content.innerHTML = `

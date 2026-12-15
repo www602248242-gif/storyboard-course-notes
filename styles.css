@@ -179,6 +179,7 @@ button { color: inherit; }
 .case-card p { margin: 0; color: var(--blue); font-size: .76rem; font-weight: 900; letter-spacing: .08em; }
 .case-card h3 { margin: .4rem 0; font-size: 1.45rem; }
 .case-card span { margin-top: auto; color: var(--muted); }
+.case-card .case-link { display: inline-block; align-self: flex-start; margin-top: .75rem; color: var(--blue); }
 .practice-panel { margin: 2.6rem 0; padding: clamp(1.4rem, 4vw, 2.5rem); background: var(--yellow); display: grid; grid-template-columns: 1fr 220px; gap: 2rem; align-items: end; }
 .practice-panel h2 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.5rem); }
 .practice-panel p:not(.eyebrow) { margin-bottom: 0; }
