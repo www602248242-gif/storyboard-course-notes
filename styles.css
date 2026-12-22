@@ -320,9 +320,23 @@ select.map-control { font-size: 1rem; }
 .reading-table th, .reading-table td { padding: .75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 .reading-table thead th { background: var(--paper); }
 .reading-table tbody th { width: 24%; }
+.case-study-section h2 { margin: 0 0 1.2rem; font-size: clamp(1.45rem, 3vw, 2.3rem); }
+.case-study { padding: clamp(.9rem, 2.2vw, 1.45rem); border: 1px solid var(--line); border-top: 3px solid var(--blue); }
+.case-study + .case-study { margin-top: 1rem; }
+.case-study h3 { margin: 0; font-size: clamp(1.12rem, 2.2vw, 1.5rem); line-height: 1.45; }
+.case-study > p { margin: .75rem 0; }
+.case-study .case-study-clip { color: var(--muted); }
+.case-study .reading-table { min-width: 32rem; }
+.case-study .reading-table tbody th { width: 22%; }
+.case-study-discussion { margin-top: 1rem; padding: .7rem .9rem; border-left: 3px solid var(--blue); background: #eff4ff; }
+.case-study-discussion h4 { margin: 0 0 .25rem; font-size: .95rem; }
+.case-study-discussion p { margin: 0; }
+.case-study .case-study-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .8rem 0 0; font-size: .88rem; }
+.case-study-links a { color: var(--blue-dark); text-underline-offset: .18em; }
 @media print {
-  .reading-table { min-width: 0; }
+  .reading-table, .case-study .reading-table { min-width: 0; }
   .reading-table tr { break-inside: avoid; }
+  .content-section.case-study-section { break-inside: auto; }
 }
 .numbered-list { margin: 0; padding: 0; list-style: none; counter-reset: principle; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .numbered-list li { counter-increment: principle; background: var(--white); padding: 1.2rem; min-height: 120px; }

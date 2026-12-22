@@ -648,6 +648,112 @@ window.COURSE_LESSONS = [
       "《一一》的婚礼开场怎样安排人物的出场，并让观众逐步读出他们的关系？",
       "同样是苹果和男人，怎样改变位置、距离或留白，让这张图更接近你抽到的情绪？"
     ]
+  },
+  {
+    id: "lesson-11",
+    number: "11",
+    title: "光影叙事与镜头组接",
+    subtitle: "从一张画的观看重点，到相邻镜头怎样接住视线",
+    duration: "四课时",
+    focus: "一张画里，光线让观众先看哪里？换到下一镜时，什么线索让观众跟得上，又察觉到新的信息？",
+    summary: "第十一次课承接三词构图练习。先看漫画教材的餐厅双人场景，比较光线和陈设怎样改变观众对同一场对话的判断。学生选择自己的构图或教师提供的画面，用 AI 试出三种光线。接着看今敏《红辣椒》和埃德加·赖特《热血警探》的片头，最后用 StudioBinder 的场景转场教程回顾，并留出时间推进当次课堂作业。",
+    route: [
+      { time: "光影示例", title: "对照餐厅双人画面的四种处理", text: "从两人相对而坐的普通餐厅场景出发，对照双方受光、人物背后的明暗及桌面花瓶和台灯。讨论视线先落在哪里，以及为什么相同坐姿会读出不同的交流状态。" },
+      { time: "光影练习", title: "同一构图生成三版光线", text: "学生从前次作品选一幅构图，也可选用教师提供的画面。用 AI 开展三种光线的对照，观察明暗选择怎样带出人物关系或改变画面重点。" },
+      { time: "动态镜头", title: "看《红辣椒》和《热血警探》片头", text: "课上看了两部影片的片头段落。今敏的片头引出空间变换与画面连缀，赖特的片头引出转场、节奏与喜剧效果。下方的镜头拆解可以用于回看片段和备课。" },
+      { time: "教程回顾", title: "用 StudioBinder 归纳转场方法", text: "观看场景转场教程，归纳匹配剪辑、遮挡和声音衔接等手法，为重新比较两部片头提供观察角度。" },
+      { time: "课堂收尾", title: "留时推进当次作业", text: "看片与教程之后，学生利用剩余课堂时间继续完成当次作业。" }
+    ],
+    activities: [
+      { stage: "教材观察", title: "同一餐桌的视线与人物关系", action: "对照四幅餐厅图，记录两个人的受光、桌面是否有遮挡、最强对比出现在哪一侧。结合具体线索解释交流感的变化。", evidence: "能指出一处光线变化和一处构图或陈设变化，并分别说明观看影响。" },
+      { stage: "AI 光影对照", title: "一张构图试出三种光线", action: "任选本人上次构图或教师给出的画面，生成三版光线对照。比较光从哪里来、谁或什么先被注意，以及观众可能怎样读人物处境。", evidence: "原构图和三种光线版本，可逐张指出保留的画面关系与改变的亮暗重点。" },
+      { stage: "片头观察", title: "看《红辣椒》怎样接住角色动作", action: "观察红辣椒从街景进入广告画面及其他媒介时，人物身份、动作和画框的变化。选一个接点回看前后两幅画面。", evidence: "能说出观众凭什么认出还是同一人物，接着在哪个画面意识到空间改变。" },
+      { stage: "片头观察", title: "看《热血警探》怎样压缩履历", action: "观察安吉尔亮出警证后，履历如何随旁白切到训练、毕业及社区工作。选一处快慢变化，比较它怎样同时介绍人物与形成喜剧反差。", evidence: "能用一个声音或两个相邻画面说清楚省略了什么，以及给安吉尔建立了怎样的第一印象。" },
+      { stage: "教程总结", title: "给看见的连接方式命名", action: "回到 StudioBinder《The Shot List》第 9 集关于场景转场的讲解。对照教程中用动作、图形、遮挡和声音连接画面的例子。", evidence: "能以画面或声音证据说明一处组接的作用。" },
+      { stage: "自主推进", title: "利用最后一段时间继续当次作业", action: "回到自己的画面和当次作业，检查画面的第一落点以及接续时需要保留的线索。", evidence: "当次课堂作业的推进稿及可供回看的光线对照。" }
+    ],
+    principles: [
+      "光线设计可以先确定希望观众看谁或看什么，再比较亮区、阴影边缘、局部明暗反差与画面遮挡。",
+      "检查组接时看前镜最后一刻和后镜第一刻。标清观众跟随的动作、形状、视线或声音，以及后镜新交代的空间、时间或处境。",
+      "镜头的速度、停顿和声音共同安排节奏。快速切换也要给每格明确的任务，例如交代身份、证实能力、改变期待。"
+    ],
+    cases: [
+      { label: "漫画教材 · 光影示例", name: "餐厅双人场景的四种处理", note: "围绕课堂所用漫画教材的「普通情况下的餐厅」，比较双方受光、桌面遮挡和局部反差对视线及关系判断的影响。" },
+      { label: "片头字幕段 · 动作与画面边界", name: "《红辣椒》东京街景片头", work: "《红辣椒》", note: "从摩托到卡车上的火箭贴画，再到广告牌、屏幕、镜面和 T 恤。看角色和动作怎样让观众在空间切换中保持方向感。", url: "https://www.artofthetitle.com/title/paprika/", linkText: "观看片头字幕段" },
+      { label: "片头开场 · 履历蒙太奇", name: "《热血警探》安吉尔履历片头", work: "《热血警探》", note: "从警局走近、亮证到快速切换的履历段落，观察同一段旁白怎样串起不同时间的画面，以及庄重语气与密集镜头的喜剧反差。", url: "https://www.youtube.com/watch?v=HldDy86vu9k", linkText: "观看安吉尔出场片段" },
+      { label: "教程 · 场景转场", name: "StudioBinder《The Shot List》第 9 集", note: "官方场景转场教程。可回看匹配剪辑、遮挡转场、甩移及声音先行或延续等章节。", url: "https://www.studiobinder.com/videos/scene-transitions-explained/", linkText: "观看官方场景转场教程" }
+    ],
+    caseStudies: [
+      {
+        title: "《红辣椒》｜空间在变，观众凭什么跟得上？",
+        clip: "看片头字幕里的东京街景。从红辣椒骑摩托开始，重点停在卡车贴画与餐厅外的 T 恤图案。用这些画面找段落，便于在不同版本中定位。",
+        point: "先让学生跟住红辣椒，再观察画框边界改变的时机。她穿过广告牌、屏幕或衣服图案时，形象或动作常被保留，观众可以凭其中一个线索跟到新地点。",
+        rows: [
+          ["摩托 → 卡车的火箭贴画", "她在道路上骑行，随后占据卡车车身上骑火箭女子的位置。原本静止的火箭图案开始运动。", "观察出发的动势和角色形象怎样被保留。道路变成图画可以进入的空间，观众仍然跟的是同一个人物。"],
+          ["广告牌 → 显示器和办公室", "她穿行于广告牌，之后又从电脑显示器进入办公室。广告、显示器既是场景中的物件，也构成一层可以出入的画框。", "在显示器边缘暂停，问学生何时把屏幕内的画读成了人物实际在走的空间。画框的位置决定视线何时从图像回到环境。"],
+          ["餐厅的四块镜面", "餐厅里保持同一环境与人物，镜中却同时出现她的不同反应。", "用这个短停顿讲清场面内部也能改变观看规则。同一张脸维持识别，几种互不一致的反应让熟悉的空间变得像梦。"],
+          ["轮滑者经过 → T 恤图案 → 另一条街", "餐厅外她跳向经过的轮滑者身后。轮滑者靠近时，T 恤上的红辣椒逐渐占住画框，紧接着她在另一条街上又成为行动的人物。", "回放两次。先看前景遮挡在哪一刻把她藏起来，再看衣服上的图像何时占满视野。先遮住变化，再用同一个人物形象交接，新地点因此出现得突然又可读。"]
+        ],
+        discussion: "停在遮挡发生前一格和重新出现后一格，让学生各画一条视线。问他们能认出角色，究竟靠脸、服装、位置，还是动作。再问哪一步只是在同一画面内变形，哪一步换到了另一处空间。",
+        links: [
+          { url: "https://www.artofthetitle.com/title/paprika/", linkText: "Art of the Title 片头资料" },
+          { url: "https://mubi.com/en/notebook/posts/one-shot-paprika", linkText: "MUBI Notebook 对 T 恤转场的镜头分析" }
+        ]
+      },
+      {
+        title: "《热血警探》｜快切怎样同时讲履历和制造喜感？",
+        clip: "先看警局门厅中安吉尔走近并亮出警证，直到随旁白展开履历。需要一个更容易读出重复规律的例子时，再取他离开伦敦去桑福德的行程段作补充。",
+        point: "把这段当作一次人物出场来讲。走近与亮证建立分量，接下来的短镜头逐项证明他的能干。观众在很短时间里读出一个认真到有些夸张的人，喜感也随着正式语气和证据密度一起积累。",
+        rows: [
+          ["门厅走近 → 亮出警证", "安吉尔从远处逐步走到近处，警证把注意力集中到他的身份。对照这里的等待和后面履历镜头的切换速度。", "先建立观众的期待，再加快信息抵达的速度。请学生指出从哪里开始感觉影片像在快速给人物出示证据。"],
+          ["训练 → 毕业 → 社区工作", "旁白按履历推进，画面只挑可辨认的瞬间。训练、毕业和社区工作一一接续，省掉每段经历之间的过程。", "把每组镜头写成一句事实，再问删去哪一组会少认识这个人物的一面。连续旁白提供时间线，每次切画面补一个新证据。"],
+          ["回到声音，听节奏怎样加重语气", "先静音找镜头之间的节拍，再带声音看同一小段，留意旁白跨过哪些画面、重音或音效在哪里给切点加力。", "同学很容易只说「剪得快」。让他们比较在相同的语气下连续出现这么多证明，为什么会把普通履历讲得像动作片英雄介绍。"],
+          ["延伸对照｜去桑福德的行程", "列车和出租车的画面交替，手机信号逐渐变弱，目的地景象接近。截看两次信号显示，比较哪些行程直接省略了。", "相似的画面反复出现，只有细节在递进。信号格把路途和远离城市的处境变成一个一眼可认的变化，便于学生先读到节奏，再讨论喜感。"]
+        ],
+        discussion: "用一句话交代安吉尔因表现过于突出而被调离伦敦。片头看完先请学生用一镜证明他的本事，再选一镜替换成字幕，问人物的第一印象和节奏有什么变化。行程段可停在前两次信号变化，先猜下一次，再播放验证。",
+        links: [
+          { url: "https://www.youtube.com/watch?v=HldDy86vu9k", linkText: "观看开场履历片段" },
+          { url: "https://www.youtube.com/watch?v=3FOzD4Sfgag", linkText: "Every Frame a Painting 对视觉喜剧和行程段的分析" }
+        ]
+      },
+      {
+        title: "餐厅双人例图｜把「有气氛」说成具体画面变化",
+        clip: "对照课堂漫画教材「普通情况下的餐厅」的四幅示意。两人依旧相对而坐，留意视线中间的物件、双方受光和各自背景。",
+        point: "先问谁最先被看见，再问是桌面遮挡、光照范围，还是局部明暗反差造成的。讨论中的人物关系判断需要由这些可见变化来支持。",
+        rows: [
+          ["双方受光接近，桌面开敞", "两人的姿态、手部和对看方向都容易辨认，中间区域仍保持通透。", "观众有机会同时读两边的反应，可以把它作为比较另外三幅图的起点。"],
+          ["花瓶和灯进入两人之间", "中间出现体量较大的遮挡，两人身后的明暗也变得不一样。", "桌上物件对视线的阻隔和光线共同影响交流感。在光线练习中沿用同一陈设，便于看出光本身带来的变化。"],
+          ["一侧脸部更清楚", "光集中到其中一人身上，另一人在明显较暗的位置。", "观众会较早读到受光者的表情。结合情节再讨论，这一刻更需要被理解的是谁。"],
+          ["用局部反差争取注意力", "即使背景有大面积亮区，人物身上的轮廓、暗面和亮边也能形成更集中、更显眼的反差。", "让学生指出实际的第一落点，再判断是面积大的光还是局部对比影响了阅读。"]
+        ],
+        discussion: "三版光线可以分别服务于两个平等交谈的人、一方在等另一方开口、观众先发现桌上的物件。沿用同一个构图、人物位置和道具，每版写一句「先看到什么，为什么」。"
+      }
+    ],
+    practice: {
+      title: "一张构图，三种光线",
+      text: "沿用同一个画面，比较三种照明如何让读者先看不同人物或细节。自查亮暗是否服务于明确的处境，课末按当次任务继续推进作业。",
+      output: "原构图、三版光线对照及当次课堂作业推进稿"
+    },
+    worked: [
+      "从同一餐厅场景出发，学生有可见的原型比较不同受光和交流状态，也留下了自己生成的三版光线。",
+      "先看两个片头，再用转场教程回顾，把单幅画面里的视线引导接到后一个镜头如何继续组织观看。"
+    ],
+    issues: [
+      "《红辣椒》初次讲解停留在新奇的视觉效果，片头里哪些元素持续、何时发生画框或空间变换需要通过具体接点讲清楚。",
+      "《热血警探》放映时课堂反应偏平。观众是否看清履历的压缩、是否理解安吉尔的处境，以及是否察觉声音和剪辑的搭配，可以分别用一个短问题验证。",
+      "四课时内同时做光影和片例，完整模仿高密度段落需要更多准备。课上保留了作业推进时间，后续可把镜头练习缩到相邻的少量画格。"
+    ],
+    next: [
+      "《红辣椒》集中回看轮滑者遮挡到 T 恤图案的接点，先逐格指出画框边界和持续的角色形象，再让学生重新完整看一遍。",
+      "《热血警探》先交代安吉尔的身份和调动处境。用静音、有声两遍比较同一小段，再让学生用一个镜头和一个声音举证。",
+      "若结课作品需要跨地点，可用约 6 分钟画两格，例如上一格合上教室门，下一格接电梯门合拢。标声画接点，并写清第二格新增的地点信息。"
+    ],
+    questions: [
+      "餐厅四幅画里，你先看见的是谁或什么？画面的哪一处可见变化让你这样看？",
+      "《红辣椒》由 T 恤跳到另一条街时，上一镜留下了什么线索？你在哪一格意识到地点已经改变？",
+      "《热血警探》的履历旁白连着几次画面，你实际看到了哪些证据？故事时间中间省略了什么？",
+      "你的结课分镜里有没有两格需要跨地点或跨时间？前一格留什么、后一格新增什么？"
+    ]
   }
 ];
 
@@ -660,14 +766,14 @@ window.COURSE_KNOWLEDGE = {
     practice: "学生练习"
   },
   global: {
-    height: 1780,
+    height: 1970,
     nodes: [
-      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 5.2, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-07", "lesson-08", "lesson-09", "lesson-10"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
+      { id: "storytelling", label: "用分镜讲故事", type: "core", x: 50, y: 5.2, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-07", "lesson-08", "lesson-09", "lesson-10", "lesson-11"], description: "整门课程的中心：分镜不是画面清单，而是用镜头组织信息、情绪、人物关系、空间和观看顺序。" },
 
       { id: "intent", label: "表达意图", type: "concept", x: 12, y: 18.4, lessons: ["lesson-01"], description: "先明确作品想表达什么，以及希望观众获得什么感受。" },
       { id: "translation", label: "视觉转化", type: "concept", x: 37, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-07", "lesson-08", "lesson-09", "lesson-10"], description: "把抽象主题和文字信息转化为可以被观看的场景、动作、人物关系、空间与镜头。" },
-      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-09", "lesson-10"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
-      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-08", "lesson-09", "lesson-10"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
+      { id: "shot-organization", label: "镜头组织", type: "concept", x: 63, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-09", "lesson-10", "lesson-11"], description: "使用景别、角度、机位、运动、调度和画幅建立镜头之间的叙事关系。" },
+      { id: "analysis", label: "分析与修正", type: "concept", x: 88, y: 18.4, lessons: ["lesson-01", "lesson-02", "lesson-03", "lesson-04", "lesson-05", "lesson-06", "lesson-08", "lesson-09", "lesson-10", "lesson-11"], description: "通过拉片、比较、自查和课堂讲评判断镜头是否真正有效。" },
 
       { id: "theme", label: "主题", type: "concept", x: 7, y: 31.7, lessons: ["lesson-01"], description: "故事最想讨论的经验、处境或问题，是后续选择场景与镜头的依据。" },
       { id: "emotion", label: "观众情绪", type: "concept", x: 17, y: 31.7, lessons: ["lesson-01"], description: "明确希望观众在整体叙述或具体场景中感受到什么。" },
@@ -714,19 +820,24 @@ window.COURSE_KNOWLEDGE = {
       { id: "character-design", label: "人物造型", type: "concept", x: 37, y: 79.2, lessons: ["lesson-07"], description: "从衣着、妆发、体态和道具读身份、生活与角色成长。" },
       { id: "space-design", label: "房间的生活痕迹", type: "concept", x: 60, y: 79.2, lessons: ["lesson-08"], description: "通过空间布局、物品位置和使用线索表现居住者。" },
       { id: "subjective-space", label: "角色的主观空间", type: "concept", x: 83, y: 79.2, lessons: ["lesson-08"], description: "用视点、情绪和处境改变同一空间在叙事中的呈现。" },
-      { id: "case-eeaao", label: "Evelyn 的造型", type: "case", x: 15, y: 85.4, lessons: ["lesson-07"], description: "从《瞬息全宇宙》片头辨认人物，可用服装设计师的访谈回看造型依据。" },
-      { id: "practice-ai-character", label: "AI 造型改造", type: "practice", x: 37, y: 85.4, lessons: ["lesson-07"], description: "按新的角色处境调整造型，在云班课分享并比较线索。" },
-      { id: "practice-room-plan", label: "房间平面图", type: "practice", x: 60, y: 85.4, lessons: ["lesson-08"], description: "从自己的房间出发，标注物品的位置和来历。" },
-      { id: "practice-room-view", label: "2.5D 房间还原", type: "practice", x: 83, y: 85.4, lessons: ["lesson-08"], description: "将 AI 生成视图与实际房间对照，检查平面图和语言描述。" },
-      { id: "character-entrance", label: "人物出场与第一印象", type: "concept", x: 50, y: 89.4, lessons: ["lesson-09"], description: "安排观众初见角色时先看到什么，以及何时得到进一步的信息。" },
-      { id: "entrance-environment", label: "由环境认识角色", type: "concept", x: 14, y: 93.2, lessons: ["lesson-09"], description: "通过《德州巴黎》和《西西里的美丽传说》观察环境反差与有意延迟的出场信息。" },
-      { id: "entrance-action", label: "由行动认识角色", type: "concept", x: 38, y: 93.2, lessons: ["lesson-09"], description: "用《社交网络》和《银翼杀手2049》观察对话、反应和行动如何塑造性格。" },
-      { id: "entrance-relations", label: "由关系认识角色", type: "concept", x: 62, y: 93.2, lessons: ["lesson-09"], description: "用《东京教父》开头观察三人互动怎样同时介绍个体和彼此的关系。" },
-      { id: "practice-entrance", label: "「霸道总裁」出场", type: "practice", x: 86, y: 93.2, lessons: ["lesson-09"], description: "用少量镜头把预想的人物第一印象转为可见的出场分镜。" },
-      { id: "static-composition", label: "静态构图", type: "concept", x: 15, y: 97.2, lessons: ["lesson-10"], description: "用位置、虚实、纵深、色彩和光影组织画面信息与情绪。" },
-      { id: "case-style-composition", label: "风格化与生活场景", type: "case", x: 37, y: 97.2, lessons: ["lesson-10"], description: "比较四部影片怎样用构图呈现空间、人物关系与氛围。" },
-      { id: "studiobinder-composition", label: "StudioBinder 构图教程", type: "method", x: 60, y: 97.2, lessons: ["lesson-10"], description: "第 11 集讨论电影构图与取景，用画面元素组织叙事。" },
-      { id: "practice-card-composition", label: "三词抽卡构图", type: "practice", x: 83, y: 97.2, lessons: ["lesson-10"], description: "用两个意象和一个风格或情绪词画三种构图，随后用 AI 辅助完善并参与讲评。" }
+      { id: "case-eeaao", label: "Evelyn 的造型", type: "case", x: 15, y: 83.1, lessons: ["lesson-07"], description: "从《瞬息全宇宙》片头辨认人物，可用服装设计师的访谈回看造型依据。" },
+      { id: "practice-ai-character", label: "AI 造型改造", type: "practice", x: 37, y: 83.1, lessons: ["lesson-07"], description: "按新的角色处境调整造型，在云班课分享并比较线索。" },
+      { id: "practice-room-plan", label: "房间平面图", type: "practice", x: 60, y: 83.1, lessons: ["lesson-08"], description: "从自己的房间出发，标注物品的位置和来历。" },
+      { id: "practice-room-view", label: "2.5D 房间还原", type: "practice", x: 83, y: 83.1, lessons: ["lesson-08"], description: "将 AI 生成视图与实际房间对照，检查平面图和语言描述。" },
+      { id: "character-entrance", label: "人物出场与第一印象", type: "concept", x: 50, y: 86.5, lessons: ["lesson-09"], description: "安排观众初见角色时先看到什么，以及何时得到进一步的信息。" },
+      { id: "entrance-environment", label: "由环境认识角色", type: "concept", x: 14, y: 90, lessons: ["lesson-09"], description: "通过《德州巴黎》和《西西里的美丽传说》观察环境反差与有意延迟的出场信息。" },
+      { id: "entrance-action", label: "由行动认识角色", type: "concept", x: 38, y: 90, lessons: ["lesson-09"], description: "用《社交网络》和《银翼杀手2049》观察对话、反应和行动如何塑造性格。" },
+      { id: "entrance-relations", label: "由关系认识角色", type: "concept", x: 62, y: 90, lessons: ["lesson-09"], description: "用《东京教父》开头观察三人互动怎样同时介绍个体和彼此的关系。" },
+      { id: "practice-entrance", label: "「霸道总裁」出场", type: "practice", x: 86, y: 90, lessons: ["lesson-09"], description: "用少量镜头把预想的人物第一印象转为可见的出场分镜。" },
+      { id: "static-composition", label: "静态构图", type: "concept", x: 15, y: 93.5, lessons: ["lesson-10", "lesson-11"], description: "用位置、虚实、纵深、色彩和光影组织画面信息与情绪。" },
+      { id: "case-style-composition", label: "风格化与生活场景", type: "case", x: 37, y: 93.5, lessons: ["lesson-10"], description: "比较四部影片怎样用构图呈现空间、人物关系与氛围。" },
+      { id: "studiobinder-composition", label: "StudioBinder 构图教程", type: "method", x: 60, y: 93.5, lessons: ["lesson-10"], description: "第 11 集讨论电影构图与取景，用画面元素组织叙事。" },
+      { id: "practice-card-composition", label: "三词抽卡构图", type: "practice", x: 83, y: 93.5, lessons: ["lesson-10"], description: "用两个意象和一个风格或情绪词画三种构图，随后用 AI 辅助完善并参与讲评。" },
+      { id: "light-storytelling", label: "光影叙事", type: "concept", x: 10, y: 97, lessons: ["lesson-11"], description: "用明暗分配与局部反差决定观众先看谁、先知道哪些关系。" },
+      { id: "practice-light-versions", label: "同构图三种光线", type: "practice", x: 30, y: 97, lessons: ["lesson-11"], description: "以同一个构图比较三种照明方案，记录视线与人物处境的变化。" },
+      { id: "shot-transitions", label: "镜头组接", type: "concept", x: 50, y: 97, lessons: ["lesson-11"], description: "用动作、形状、遮挡或声音联系相邻画面，并让后镜新增信息。" },
+      { id: "case-paprika-opening", label: "《红辣椒》片头", type: "case", x: 70, y: 97, lessons: ["lesson-11"], description: "追踪同一人物怎样越过街景、广告图案和屏幕的边界。" },
+      { id: "case-hot-fuzz-opening", label: "《热血警探》片头", type: "case", x: 90, y: 97, lessons: ["lesson-11"], description: "看连续旁白和快速镜头怎样压缩履历，并以反差塑造角色。" }
     ],
     edges: [
       ["storytelling", "intent"], ["storytelling", "translation"], ["storytelling", "shot-organization"], ["storytelling", "analysis"],
@@ -752,7 +863,9 @@ window.COURSE_KNOWLEDGE = {
       ["character-entrance", "practice-entrance"],
       ["shot-organization", "static-composition"], ["static-composition", "case-style-composition"],
       ["static-composition", "studiobinder-composition"], ["studiobinder-composition", "practice-card-composition"],
-      ["class-critique", "practice-card-composition"]
+      ["class-critique", "practice-card-composition"],
+      ["static-composition", "light-storytelling"], ["light-storytelling", "practice-light-versions"],
+      ["shot-organization", "shot-transitions"], ["shot-transitions", "case-paprika-opening"], ["shot-transitions", "case-hot-fuzz-opening"]
     ]
   },
   lessons: {
@@ -946,6 +1059,26 @@ window.COURSE_KNOWLEDGE = {
         ["l10-core", "l10-style"], ["l10-core", "l10-life"], ["l10-core", "l10-tutorial"],
         ["l10-style", "l10-form"], ["l10-life", "l10-form"], ["l10-tutorial", "l10-cards"],
         ["l10-form", "l10-compare"], ["l10-cards", "l10-draw"], ["l10-draw", "l10-compare"]
+      ]
+    },
+    "lesson-11": {
+      height: 610,
+      nodes: [
+        { id: "l11-core", label: "画面怎样接住视线", type: "core", x: 50, y: 10, description: "组织观众在一幅画中的注视点，以及进入下一镜时的判断。" },
+        { id: "l11-light", label: "光影与人物关系", type: "concept", x: 25, y: 30, description: "用受光、明暗反差和遮挡使画面的观看重点更具体。" },
+        { id: "l11-editing", label: "接点与新信息", type: "concept", x: 75, y: 30, description: "在前后镜头间辨认保留的视觉或听觉线索，再判断后镜增加了什么。" },
+        { id: "l11-diner", label: "餐厅光影对照", type: "case", x: 13, y: 55, description: "对照两人相对而坐时的受光差异、陈设遮挡和视觉重心。" },
+        { id: "l11-variants", label: "AI 三版光线", type: "practice", x: 36, y: 55, description: "用同一个构图尝试三种光线，比较先看到什么。" },
+        { id: "l11-paprika", label: "《红辣椒》片头", type: "case", x: 64, y: 55, description: "动作和角色形象延续，街道、广告和衣服图案可以在相邻画面间相互进入。" },
+        { id: "l11-hot-fuzz", label: "《热血警探》片头", type: "case", x: 88, y: 55, description: "旁白、切换速度与信息累积共同塑造一本正经的安吉尔。" },
+        { id: "l11-tutorial", label: "StudioBinder 第 9 集", type: "method", x: 75, y: 79, description: "用场景转场教程回看匹配剪辑、遮挡和声音衔接。" },
+        { id: "l11-work", label: "课堂作业推进", type: "practice", x: 34, y: 86, description: "把光影方案用到自己的画面，并留意相邻画格的观看顺序。" }
+      ],
+      edges: [
+        ["l11-core", "l11-light"], ["l11-core", "l11-editing"],
+        ["l11-light", "l11-diner"], ["l11-light", "l11-variants"], ["l11-variants", "l11-work"],
+        ["l11-editing", "l11-paprika"], ["l11-editing", "l11-hot-fuzz"], ["l11-paprika", "l11-tutorial"],
+        ["l11-hot-fuzz", "l11-tutorial"], ["l11-tutorial", "l11-work"]
       ]
     }
   }

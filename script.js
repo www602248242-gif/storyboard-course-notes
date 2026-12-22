@@ -38,7 +38,8 @@
       "07": "第七次课",
       "08": "第八次课",
       "09": "第九次课",
-      "10": "第十次课"
+      "10": "第十次课",
+      "11": "第十一次课"
     };
     return labels[lesson.number] || `第${Number(lesson.number)}次课`;
   }
@@ -119,8 +120,8 @@
     };
   }
 
-  function renderReadingTable(headers, rows) {
-    return `<div class="reading-table-scroll" tabindex="0" role="region" aria-label="${escapeHtml(headers.join("、"))}">
+  function renderReadingTable(headers, rows, label = headers.join("、")) {
+    return `<div class="reading-table-scroll" tabindex="0" role="region" aria-label="${escapeHtml(label)}">
       <table class="reading-table">
         <thead><tr>${headers.map(header => `<th scope="col">${escapeHtml(header)}</th>`).join("")}</tr></thead>
         <tbody>${rows.map(([label, ...cells]) => `<tr>
@@ -146,6 +147,24 @@
 
   function renderCaseLink(item) {
     return item.url ? `<a class="case-link" href="${escapeHtml(item.url)}">${escapeHtml(item.linkText)}</a>` : "";
+  }
+
+  function renderCaseStudies(studies) {
+    if (!studies?.length) return "";
+    return `<section class="content-section case-study-section" aria-labelledby="case-study-title">
+      <h2 id="case-study-title">案例精读</h2>
+      ${studies.map(study => `<article class="case-study">
+        <h3>${escapeHtml(study.title)}</h3>
+        <p class="case-study-clip">${escapeHtml(study.clip)}</p>
+        <p>${escapeHtml(study.point)}</p>
+        ${renderReadingTable(["停看位置", "画面与声音", "讲解要点"], study.rows, study.title)}
+        <div class="case-study-discussion">
+          <h4>课堂对照</h4>
+          <p>${escapeHtml(study.discussion)}</p>
+        </div>
+        ${study.links?.length ? `<p class="case-study-links">${study.links.map(renderCaseLink).join("")}</p>` : ""}
+      </article>`).join("")}
+    </section>`;
   }
 
   function initCaseDirectory() {
@@ -500,6 +519,8 @@
         <blockquote>${escapeHtml(lesson.focus)}</blockquote>
         <span>${escapeHtml(lesson.duration)}</span>
       </section>
+
+      ${renderCaseStudies(lesson.caseStudies)}
 
       ${renderActivities(lesson)}
 
